@@ -1,0 +1,56 @@
+# MNCA — Lab & exam fixture specification v0.1
+
+What the labs and the exam run against. Fixtures are ordinary repositories
+built from the org template pattern; nothing in them is product code.
+
+## Fixture A — `mnca-doc` (document repo, labs M1–M7, M9)
+
+A document repository in the standard layout:
+
+```
+metanorma.yml            # collection config (single doc)
+metanorma.release.yml    # routing stub (unused by MNCA; present for realism)
+sources/
+  cc-18011.adoc          # partially authored document (header complete, body stubs)
+  sections/*.adoc        # include stubs
+  data.yaml              # dataset for the yaml2text lab
+  data.json              # dataset for the json2text lab
+taste/                   # the org taste, consumed read-only
+```
+
+Labs state which stubs to complete; the pristine build must pass *before* the
+first lab instruction ("toolchain builds the pristine fixture").
+
+## Fixture B — `legacy-draft.docx` (conversion corpus, lab M8, exam task)
+
+A deliberately realistic Word draft containing: 6+ pages; 2 tables (one with
+spanning cells and a footnote); 1 figure with caption; 3 footnotes; 5
+bibliographic references (2 with localities cited in text); prose requirements
+not yet in ModSpec form; one bilingual passage; at least two conversion traps
+(mis-styled headings, an unstyled cross-reference). Generated once, versioned,
+checksum-pinned — candidates must not regenerate it.
+
+## Fixture C — `mnca-broken` (break-fix corpus, lab M9)
+
+The fixture A document with five seeded defects, one per top validation-failure
+class (unresolved Xref, unresolved reference, malformed terms section,
+requirement missing from extraction, undeclared language pair). The lab is
+"make it build and explain each fix".
+
+## Exam environment
+
+- GitHub Codespace (or local pinned toolchain) from the **exam fixture repo**:
+  Fixture A variant with the exam drafts, plus Fixture B.
+- Devcontainer: Metanorma toolchain image, required fonts pre-provisioned
+  (Fontist), git identity configured, no network dependencies beyond the toolchain.
+- Deliverables: a pushed branch containing sources, build outputs, and the
+  conversion report; graded against [blueprint.md](blueprint.md) rubrics.
+
+## Build status
+
+| Item | Status |
+|---|---|
+| Fixture A repo | TODO (generate from template; checksum-pinned) |
+| Fixture B DOCX | TODO (author once from a realistic sample; pin) |
+| Fixture C defects | TODO (script the five seedings) |
+| Devcontainer | TODO (base image + Fontist provisioning) |
