@@ -30,11 +30,11 @@ timed mode, review mode (explanation per option), section drills, and
 
 | Credential | Blueprint | Learning path | Labs | Practice set | Cram sheet |
 |---|---|---|---|---|---|
-| MNCA — Author | **v1.0** (`certifications/mnca/blueprint.md`) | **v0.1** (`certifications/mnca/syllabus.md`) | fixture TODO | TODO | **v0.1** (`certifications/mnca/cram-sheet.md`) |
-| MNCP — Publisher | TODO | — | — | — | — |
-| MNCM — Model-driven Engineer | TODO | — | — | — | — |
-| MNCD — Developer | TODO | — | — | — | — |
-| MNCX — Expert | capstone; inherits the four | — | — | — | — |
+| MNCA — Author | **v1.0** | **v0.1** (`syllabus.md`) | spec v0.1 (`fixtures.md`); repos TODO | **v0.1** (20 items, `practice-questions.md`); mock TODO | **v0.2** (syntax verified 2026-09-30) |
+| MNCP — Publisher | **v1.0** (incl. learning-path summary) | in blueprint | fixture = miniature registry TODO | TODO | TODO |
+| MNCM — Model-driven Engineer | **v1.0** (incl. learning-path summary) | in blueprint | model fixture TODO | TODO | TODO |
+| MNCD — Developer | **v1.0** (incl. learning-path summary) | in blueprint | brand-brief fixture TODO | TODO | TODO |
+| MNCX — Expert | **v1.0** capstone spec | — (assessment-only) | inherits the four | — | — |
 
 ## Delivery renderings
 

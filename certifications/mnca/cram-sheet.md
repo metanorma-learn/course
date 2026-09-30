@@ -1,14 +1,14 @@
-# MNCA — Cram sheet v0.1
+# MNCA — Cram sheet v0.2
 
 The last-day review (the Pearson *Exam Cram* artifact): everything below is
-assumed at exam time. Syntax snippets marked ⚠ are to be verified against the
-current flavor docs during review of this PR.
+assumed at exam time. Syntax verified against the metanorma.org author docs
+(automation/yaml-to-text, blocks/requirements-modspec) on 2026-09-30.
 
 ## Build
 
 ```sh
-metanorma compile -t <flavor> -x html,pdf,docx,xml document.adoc   # multi-format
-metanorma compile --continue-with-failure document.adoc            # keep going past errors
+metanorma compile -t <flavor> -x html,pdf,docx,xml document.adoc
+metanorma compile --continue-with-failure document.adoc   # keep going past errors
 ```
 
 Read errors bottom-up: the first parse error cascades — fix the earliest, rebuild.
@@ -27,27 +27,75 @@ Scope → Normative references → Terms & definitions → Body → Annexes
 
 ## Terms & definitions
 
-- term + definition + (optional) source entry
-- sourced terms link the definition to its reference — hand-typed duplicates are wrong
-- abbreviations section follows terms
+- term + definition; sourced terms carry a source block:
+
+```
+=== term
+definition text
+
+[.source]
+<<iso123,clause=3.1>>
+```
+
+- hand-typed duplicates of sourced definitions are wrong; abbreviations follow terms
 
 ## Bibliography & citations
 
-- normative references cited in the body; everything else informative
-- references carry identifiers resolvable through Relaton — resolve, don't free-type
-- cite with localities (clause/table/figure) where the claim needs precision
+- entry + anchor + display form:
 
-## ModSpec (requirements)
+```
+* [[[iso123,ISO 123:2020]]], _Standard title_
+```
 
-- three directives: requirement / permission / recommendation
-- every requirement: subject + statement; conformance classes group testable targets
-- cross-reference requirements by id, never by prose
+- cite `<<iso123>>`; with locality `<<iso123,clause=5.2>>`
+- normative = compliance requires it; everything else informative
+
+## ModSpec (requirements) — verified form
+
+```
+[requirement]
+====
+[%metadata]
+identifier:: /req/world/hello
+====
+
+The system shall …
+```
+
+- three directive types: `[requirement]`, `[recommendation]`, `[permission]`
+- richer types via attribute: `[requirement,type=conformance_test]`
+- conformance classes are their own block:
+
+```
+[conformance_class]
+====
+[%metadata]
+identifier:: /conf/world/hello
+target:: /req/world/hello
+classification:: Target Type:Web API
+conformance-test:: /conf/world/some-test
+====
+```
+
+- rich-text fields (`part`, `conditions`, `guidance`) encode as
+  `[.component,class=part]` blocks inside the requirement
+- cross-reference requirements by identifier, never by prose
 - the machine-readable extraction is the truth — generate it and diff against intent
 
-## Data-driven content
+## Data-driven content — verified form
 
-- yaml2text / json2text: point at the source file, bind a tag, iterate nested attributes
-- data lives outside the document — a data change regenerates the table on rebuild
+```
+[yaml2text,data.yaml,data]
+----
+{% for item in data.items %}
+| {{ item.name }} | {{ item.value }}
+{% endfor %}
+----
+```
+
+- full Liquid syntax: variables, `if/case`, filters, loops
+- `json2text` is the JSON equivalent; data lives outside the document — a data
+  change regenerates the table on rebuild
 
 ## Localization
 
@@ -67,7 +115,7 @@ Scope → Normative references → Terms & definitions → Body → Annexes
 | unresolved Xref | id typo / reference before definition |
 | missing reference resolution | identifier not in Relaton form |
 | terms section rejected | term without definition, or unsourced reuse |
-| requirement not in extraction | missing subject/directive attributes |
+| requirement not in extraction | identifier missing / not a ModSpec block |
 | bilingual renders wrong | language pair not declared at header level |
 
 ## Exam-day checklist
