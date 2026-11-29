@@ -1,0 +1,135 @@
+= Programme 1 — General GitHub and Metanorma for IHO Member States
+:status: draft outline for M1 (2026-12)
+:audience: IHO Member States' hydrographic offices — document producers new to GitHub/Metanorma
+:platform: IHO e-Learning Centre (CourseMos v2 Moodle)
+:co_dev: IHO-nominated co-development personnel (kick-off request 7)
+
+== Purpose and outcomes
+
+Learners can take an IHO document from a working branch to a published,
+release-managed artifact on the IHO GitHub organization: author in
+Metanorma AsciiDoc, collaborate through branches/pull requests/reviews,
+build and validate automatically with GitHub Actions, and execute a
+publication release (metanorma-release, Publisher-track tailoring per the
+2026-10-07 co-development decision).
+
+On completion the learner can:
+
+. explain the repository anatomy of an IHO document repo (sources/,
+  metanorma.yml, outputs) and the role of each file;
+. create a branch, author changes in Metanorma AsciiDoc, and open a PR
+  that builds green;
+. read validation output, fix common authoring errors, and respond to
+  review comments;
+. run and interpret an automated document build (GitHub Actions);
+. execute and verify a publication release end to end.
+
+== Modules, units, labs
+
+Delivery model per the platform assessment: one `ubstopics` topic per
+module, one VOD video lesson per unit (5–10 min), knowledge check = one
+Exam-module quiz per module, one lab per module. Units map unit-by-unit to
+the MNCA syllabus (certifications/mnca/syllabus.md) and
+metanorma.org/learn lesson content, contextualized to IHO repositories
+(`iho-ohi/S-100-Standard-Development`, `iho-ohi/mn-templates-IHO`).
+
+=== Module 1 — Git version-control concepts (~75 min) → MNCA M1
+[cols="2,1,1"]
+|===
+|Unit (one video lesson each) |Lab |Knowledge check
+
+|Version control for document work: repositories, commits, history
+|— |KC 1
+|Cloning and the working tree: what lives in an IHO document repo
+|— |(shared)
+|Branches: why document work branches (isolated drafts, review units)
+|— |(shared)
+|The commit discipline: messages, scope, reviewability
+|Lab 1: clone an IHO template repo, create a branch, commit a text edit
+|(shared)
+|===
+
+=== Module 2 — GitHub collaboration workflow (~90 min) → MNCA M1/M9
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|Pull requests: opening, describing, scoping a document change
+|Lab 2: open a PR from Lab 1's branch against the template repo
+|KC 2
+|Reviews: requesting, giving, and addressing review comments
+|(continues Lab 2) |
+|CI on PRs: what a green build means; required checks in iho-ohi
+|— |
+|Merging: squash vs merge; keeping main releasable
+|— |
+|===
+
+=== Module 3 — Metanorma AsciiDoc authoring (~150 min) → MNCA M2/M3/M4
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|Document header anatomy: identifier, docnumber, edition, language,
+  flavor attributes (IHO examples) |Lab 3a: complete an IHO document
+  header |KC 3
+|Sections, clause structure, cross-references and anchors |Lab 3b: author
+  a clause set with xrefs |
+|Tables, figures, formulas (stem) |
+|Terms and definitions clauses |
+|Bibliography and citations with Relaton |
+|===
+
+=== Module 4 — Automated document generation with GitHub Actions (~75 min) → MNCA M9
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|The build pipeline in iho-ohi repos: triggers, artifacts, where PDFs land
+|Lab 4: trigger a build, download and verify the artifacts |KC 4
+|Reading validation errors and fixing them (break-fix method) |
+|Document collections and site generation (metanorma.yml) |
+|===
+
+=== Module 5 — Publication release management (~90 min) → Publisher-track tailoring
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|Release management on GitHub: tags, releases, and what "publication"
+  means for IHO documents |Lab 5: execute a metanorma-release run on a
+  training repo and verify the published artifacts |KC 5
+|The metanorma-release workflow: inputs, version selection, gates |
+|Versioning policy: editions, amendments, what never changes (anchors,
+  identifiers) |
+|Release verification: content assertions before publish |
+|===
+
+== Assessment and records
+
+- Per-module knowledge check (5 items, per-option explanations; MNCA
+  practice-set style), pass mark 70%, retake allowed — tracked by the
+  platform watch-time + quiz results (D3 training records).
+- Labs graded against the same rubric as MNCA labs; submissions via PRs on
+  the training repositories (sandbox repos agreed with the TPOC; live IHO
+  content is not used for training without agreement).
+- Completion evidence: all modules watched + quizzes passed + labs
+  submitted (per-agreement "training records" scope).
+
+== Co-development points (to resolve with IHO personnel)
+
+. Sandbox repository naming and location for labs (request to TPOC).
+. Publisher-track tailoring: which release gates are IHO-mandatory.
+. Real-repo examples: confirm S-100-Standard-Development and
+  mn-templates-IHO may appear in lessons.
+. EN primary; EN/ES exam localization available on the platform if wanted.
+
+== Mapping to sources
+
+|===
+|MNCA syllabus module |Programme 1 module
+|MNCA M1 (orientation/toolchain) |M1, M2
+|MNCA M2/M3/M4 (structure/authoring/bibliography) |M3
+|MNCA M9 (outputs/validation) |M4
+|Publisher-track material (metanorma-release) |M5
+|===

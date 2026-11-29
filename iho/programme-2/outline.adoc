@@ -1,0 +1,150 @@
+= Programme 2 — Editorial skills for Product Specification maintenance (IHO WGs/PTs)
+:status: draft outline for M1 (2026-12)
+:audience: IHO Working Group and Project Team editors maintaining Product Specifications (S-100 family) in Metanorma
+:platform: IHO e-Learning Centre (CourseMos v2 Moodle)
+:co_dev: IHO-nominated co-development personnel (kick-off request 7)
+:manual: IHO deliverable development manual, ed 0.2.0 (metanorma/iho-standards-manual)
+
+== Purpose and outcomes
+
+Editorial staff can maintain a real IHO Product Specification through a
+change cycle — branch, edit, validate, PR, review — without breaking the
+document's structure, cross-references, or build. The programme is keyed
+clause-by-clause to the deliverable development manual (ed 0.2.0), and
+every lab operates on real PS repositories (S-102, S-411 working repos)
+with seeded defects fixed by the learner and reviewed by Ribose
+(proposal §4).
+
+On completion the learner can:
+
+. navigate and edit all document elements the manual defines (clauses,
+  terms, tables, figures, formulas, notes, examples, amendments);
+. edit terms and definitions clauses without breaking term sources or
+  adaptive-text rendering;
+. write and repair cross-references (clauses, tables, figures, external
+  documents);
+. author tables and figures that pass validation first time;
+. resolve build validation warnings using the build log and the manual;
+. run the full change workflow: branch → edit → build → PR → review →
+  merge.
+
+== Modules, units, labs
+
+One `ubstopics` topic per module, one VOD lesson per unit, one Exam-module
+quiz per module, one lab per module on a real PS repo (seeded-defect
+model; defects documented per lab in `labs/` when produced in Task 3).
+
+=== Module 1 — The deliverable development manual as the editing contract (~60 min)
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|How the manual maps to Metanorma structure: clause hierarchy, document
+  elements, mandatory elements |Lab 1: annotate a real PS (S-102) against
+  the manual's element checklist |KC 1
+|The IHO flavor: what `:mn-document-class: iho` adds (labels, branding,
+  document types) |
+|===
+
+=== Module 2 — Clause structure and document elements (~90 min)
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|Clauses and levels: numbering conventions, anchors, and why IHO
+  identities never renumber |Lab 2: restructure a mis-leveled clause set
+  with anchors intact |KC 2
+|Foreword, introduction, scope: editing the boilerplate safely |
+|Notes, examples, admonitions: when each applies |
+|Amendments and change marks: how revisions are expressed |
+|===
+
+=== Module 3 — Terms and definitions (~75 min)
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|Anatomy of a term entry: term, abbreviation, source, definition,
+  examples |Lab 3: add a new term with a Relaton source; repair a broken
+  source in the same repo |KC 3
+|Term sources: citing other standards correctly |
+|Adaptive text and nested terms: what the renderer does with what you
+  write |
+|===
+
+=== Module 4 — Cross-references (~75 min)
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|Anchors and xrefs: clause, table, figure, and external references |Lab
+  4: fix the seeded broken-xref set in the working repo |KC 4
+|External citations: referencing S-100 family parts and other standards |
+|The build as the xref validator: resolving "unresolved reference"
+  errors |
+|===
+
+=== Module 5 — Tables and figures (~90 min)
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|Table anatomy: headers, spanning, footnotes, styles that IHO documents
+  use |Lab 5: author the seeded table set (header styles, spanning,
+  footnote) in the working repo |KC 5
+|Figures: images, captions, numbering, placement |
+|Data-driven tables (yaml2text) for repeating PS content |
+|===
+
+=== Module 6 — Resolving build validation warnings (~60 min)
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|The validation workflow: build log, warning classes, triage order |Lab
+  6: clear all seeded warnings in the sabotaged working copy |KC 6
+|Common warning families in PS maintenance and their fixes |
+|When to ask: escalating genuine flavor/tooling defects (issue pattern) |
+|===
+
+=== Module 7 — The change workflow end to end (~90 min)
+[cols="2,1,1"]
+|===
+|Unit |Lab |KC
+
+|Branch → edit → build → PR → review: the full cycle on a real PS |Lab 7
+  (capstone): execute a complete change — seeded defect fix through
+  merged PR reviewed by Ribose |KC 7
+|Review etiquette: responding to editorial review comments |
+|Release-awareness: how your edit reaches the published edition |
+|===
+
+== Assessment and records
+
+- Per-module knowledge check (5 items, explanations, pass 70%, retake).
+- Labs are PRs on real PS repos, reviewed by Ribose; capstone lab (M7)
+  requires a merged, review-approved PR — this is the programme's
+  practical qualification.
+- Completion evidence feeds the D3 training records (platform watch-time
+  + quiz results + lab PR list).
+
+== Co-development points (to resolve with IHO personnel)
+
+. Working-repo selection: S-102/S-411 maintenance branches usable for
+  training PRs (request to TPOC; proposal §4 commits to Ribose review).
+. Seeded-defect procedure: who seeds, when, and repo-freeze windows.
+. Manual coverage check: confirm ed 0.2.0 clause list against the module
+  set above (kick-off input request).
+. EN primary; ES exam localization available if wanted.
+
+== Mapping to sources
+
+|===
+|Manual (ed 0.2.0) area |Programme 2 module
+|Document elements and clause structure |M1, M2
+|Terms and definitions clauses |M3
+|Cross-references |M4
+|Tables and figures |M5
+|Validation and build |M6
+|Change/PR workflow |M7
+|===
