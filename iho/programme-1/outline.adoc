@@ -1,8 +1,21 @@
 = Programme 1 — General GitHub and Metanorma for IHO Member States
+
+:deliverable: D1 — Ribose 25027 Metanorma Project-2
 :status: draft outline for M1 (2026-12)
 :audience: IHO Member States' hydrographic offices — document producers new to GitHub/Metanorma
 :platform: IHO e-Learning Centre (CourseMos v2 Moodle)
 :co_dev: IHO-nominated co-development personnel (kick-off request 7)
+
+== Programme at a glance
+
+[cols="1,3"]
+|===
+|Audience | IHO Member States' hydrographic offices — document producers new to GitHub/Metanorma
+|Format | Self-paced course on the IHO e-Learning Centre, with live online sessions and hands-on labs
+|Length | 5 modules · 20 units (video lessons) · about 8 hours
+|Assessment | Per-module knowledge checks + lab submissions
+|Records | IHO e-Learning Centre records (D3 training records)
+|===
 
 == Purpose and outcomes
 
@@ -24,14 +37,39 @@ On completion the learner can:
 . run and interpret an automated document build (GitHub Actions);
 . execute and verify a publication release end to end.
 
-== Modules, units, labs
+== Prerequisites
 
-Delivery model per the platform assessment: one `ubstopics` topic per
-module, one VOD video lesson per unit (5–10 min), knowledge check = one
-Exam-module quiz per module, one lab per module. Units map unit-by-unit to
-the MNCA syllabus (certifications/mnca/syllabus.md) and
-metanorma.org/learn lesson content, contextualized to IHO repositories
+* a GitHub account;
+* a web browser and a text editor;
+* no prior Git, GitHub or Metanorma experience is required.
+
+== Delivery model
+
+The programme combines the course on the IHO e-Learning Centre with live online sessions:
+
+* *e-Learning Centre course* — one `ubstopics` topic per module, one VOD video lesson per unit (5–10 min), one Exam-module quiz per module, and one lab per module; the platform records watch time and quiz results.
+* *Live online sessions* — two sessions per programme (course orientation and closing Q&A), recorded and published with the course.
+* *Labs* — completed in the training sandbox repositories agreed with the TPOC; live IHO content is not used for training without agreement.
+
+Units map unit-by-unit to the MNCA syllabus (certifications/mnca/syllabus.md)
+and metanorma.org/learn lesson content, contextualized to IHO repositories
 (`iho-ohi/S-100-Standard-Development`, `iho-ohi/mn-templates-IHO`).
+
+== Programme structure
+
+[cols="5,1,1,1,1"]
+|===
+|Module |Duration |Units |Lab |Knowledge check
+
+|1. Git version-control concepts |75 min |4 |Lab 1 |KC 1
+|2. GitHub collaboration workflow |90 min |4 |Lab 2 |KC 2
+|3. Metanorma AsciiDoc authoring |150 min |5 |Labs 3a, 3b |KC 3
+|4. Automated document generation with GitHub Actions |75 min |3 |Lab 4 |KC 4
+|5. Publication release management |90 min |4 |Lab 5 |KC 5
+|*Total* |*~8 h* |*20* |*6* |*5*
+|===
+
+== Modules, units and labs
 
 === Module 1 — Git version-control concepts (~75 min) → MNCA M1
 [cols="2,1,1"]
@@ -75,9 +113,9 @@ metanorma.org/learn lesson content, contextualized to IHO repositories
   header |KC 3
 |Sections, clause structure, cross-references and anchors |Lab 3b: author
   a clause set with xrefs |
-|Tables, figures, formulas (stem) |
-|Terms and definitions clauses |
-|Bibliography and citations with Relaton |
+|Tables, figures, formulas (stem) | |
+|Terms and definitions clauses | |
+|Bibliography and citations with Relaton | |
 |===
 
 === Module 4 — Automated document generation with GitHub Actions (~75 min) → MNCA M9
@@ -87,8 +125,8 @@ metanorma.org/learn lesson content, contextualized to IHO repositories
 
 |The build pipeline in iho-ohi repos: triggers, artifacts, where PDFs land
 |Lab 4: trigger a build, download and verify the artifacts |KC 4
-|Reading validation errors and fixing them (break-fix method) |
-|Document collections and site generation (metanorma.yml) |
+|Reading validation errors and fixing them (break-fix method) | |
+|Document collections and site generation (metanorma.yml) | |
 |===
 
 === Module 5 — Publication release management (~90 min) → Publisher-track tailoring
@@ -99,10 +137,10 @@ metanorma.org/learn lesson content, contextualized to IHO repositories
 |Release management on GitHub: tags, releases, and what "publication"
   means for IHO documents |Lab 5: execute a metanorma-release run on a
   training repo and verify the published artifacts |KC 5
-|The metanorma-release workflow: inputs, version selection, gates |
+|The metanorma-release workflow: inputs, version selection, gates | |
 |Versioning policy: editions, amendments, what never changes (anchors,
-  identifiers) |
-|Release verification: content assertions before publish |
+  identifiers) | |
+|Release verification: content assertions before publish | |
 |===
 
 == Assessment and records
@@ -115,6 +153,23 @@ metanorma.org/learn lesson content, contextualized to IHO repositories
   content is not used for training without agreement).
 - Completion evidence: all modules watched + quizzes passed + labs
   submitted (per-agreement "training records" scope).
+
+.Completion criteria
+[cols="1,3"]
+|===
+|Component |Requirement
+|Video lessons |All units watched (platform watch time)
+|Knowledge checks |Each module quiz passed at 70% or more; retake allowed
+|Labs |All lab submissions accepted against the rubric
+|Live sessions |Attendance recorded (orientation and closing Q&A)
+|===
+
+Training records are held on the IHO e-Learning Centre (D3).
+
+== Accessibility and localization
+
+* Every video lesson carries captions and a transcript; lab instructions are text-based.
+* The course is delivered in English; an ES exam localization is available on the platform if wanted.
 
 == Co-development points (to resolve with IHO personnel)
 
@@ -133,3 +188,7 @@ metanorma.org/learn lesson content, contextualized to IHO repositories
 |MNCA M9 (outputs/validation) |M4
 |Publisher-track material (metanorma-release) |M5
 |===
+
+== Status and next steps
+
+This document is the M1 deliverable (draft curriculum outline) for confirmation by the IHO Technical Point of Contact. Following confirmation, the video lessons, quizzes and labs are produced and deployed on the IHO e-Learning Centre.
