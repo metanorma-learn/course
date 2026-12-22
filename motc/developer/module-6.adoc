@@ -1,0 +1,118 @@
+= MOTC — Developer track — Module 6 — Versioning, distribution and upgrade QA
+
+:duration: 60 min
+:units: 3
+:lab: Lab 6
+:knowledge-check: KC 6
+
+== Module outcomes
+
+* version the taste package
+* distribute it with instructions
+* survive a base-flavor upgrade
+
+== Units
+
+=== Unit 6.1 — Versioning the taste
+
+*Video lesson — 10 min*
+
+A taste package is versioned: the version names the state of the brand
+configuration. Consumers pin the version they use; a change is a new version.
+
+==== Key points
+
+* Version the taste package.
+* Consumers pin the version.
+* A change is a new version.
+
+=== Unit 6.2 — Distribution and consuming-repo instructions
+
+*Video lesson — 10 min*
+
+Publish the package where consumers can reference it, with instructions:
+how a repository declares the taste, which base it needs, how to update.
+
+==== Key points
+
+* Publish with consuming-repo instructions.
+* State the base and the update path.
+
+=== Unit 6.3 — Surviving a base-flavor upgrade
+
+*Video lesson — 10 min*
+
+A base flavor gets a minor upgrade; the taste must still build the corpus.
+Test the upgrade: build the corpus against the new base, fix what breaks in
+the taste only — a taste that survives an upgrade is a delivery.
+
+==== Key points
+
+* Test the corpus against the upgraded base.
+* Fix only in the taste.
+* Surviving the upgrade is the delivery criterion.
+
+== Knowledge check 6
+
+. *What does the taste package's version name?*
++
+* A. the state of the brand configuration
+* B. the font size
+* C. the document count
+* D. the exam score
++
+*Answer: A.* The version names the brand configuration state.
+
+. *What must accompany the distributed package?*
++
+* A. consuming-repo instructions
+* B. a password
+* C. a certificate
+* D. a license key
++
+*Answer: A.* Consumers need instructions: base, declaration, update path.
+
+. *What is the upgrade QA?*
++
+* A. building the corpus against an upgraded base flavor
+* B. renaming the taste
+* C. deleting old versions
+* D. changing the color
++
+*Answer: A.* Test the corpus with the base-flavor minor upgrade.
+
+. *Where must an upgrade fix go?*
++
+* A. in the taste only
+* B. in the flavor
+* C. in the document
+* D. in the product code
++
+*Answer: A.* Fix in the taste; the base flavor is not ours.
+
+. *A taste that survives a base-flavor upgrade demonstrates what?*
++
+* A. a delivered, maintainable extension package
+* B. a new standard
+* C. a font
+* D. a registry
++
+*Answer: A.* Surviving the upgrade is the delivery criterion.
+
+== Lab 6 — Version the taste, distribute it, and survive a base upgrade
+
+*Objective.* Package and version the taste, and pass the upgrade test.
+
+*Steps.*
+
+. Set the taste package version and publish it with consuming-repo instructions.
+. Build the corpus against an upgraded base flavor.
+. Fix any breakage in the taste only.
+. Record the QA outcome.
+
+*Acceptance criteria.*
+
+* package versioned and documented
+* the corpus builds against the upgraded base
+* no change outside the taste
+

@@ -1,0 +1,145 @@
+= MOTC — Publisher track — Module 7 — Registry sites and display categories
+
+:duration: 90 min
+:units: 4
+:lab: Lab 7
+:knowledge-check: KC 7
+
+== Module outcomes
+
+* explain the registry file tree and index.json
+* define display categories
+* configure file routing and pass the schema gate
+
+== Units
+
+=== Unit 7.1 — The registry: index.json and the file tree
+
+*Video lesson — 10 min*
+
+The aggregate writes a *registry*: a directory of the published document files
+plus an `index.json` that describes every entry — identifier, title, edition,
+stage, channels, formats, links.
+
+A site generator reads only the registry: it renders the catalogue from the
+index, without knowing the source repositories.
+
+==== Key points
+
+* The registry is a file tree plus index.json.
+* index.json describes every entry.
+* The site reads the registry only.
+
+=== Unit 7.2 — Display categories
+
+*Video lesson — 10 min*
+
+A registry site groups documents into *display categories* by doctype or
+other metadata (standards, reports, guides). The category configuration maps
+doctypes to the sections of the site and names them.
+
+Categories are a site concern: the same registry can be presented under
+different category sets.
+
+==== Key points
+
+* Display categories group documents for a site.
+* Categories map doctypes or metadata to sections.
+* Categories are site-side.
+
+=== Unit 7.3 — File routing and output layout
+
+*Video lesson — 10 min*
+
+File routing decides where each published file lands in the registry tree:
+`by-document` (one directory per document) or `flat`. Choose the layout the site
+expects, and keep it stable: links rely on it.
+
+Output layout includes `output_dir` and the relative paths the site's links use.
+
+==== Key points
+
+* File routing: by-document, flat, by-format.
+* The layout is a contract for the site's links.
+* Declare output_dir and stay stable.
+
+=== Unit 7.4 — The schema validation gate
+
+*Video lesson — 10 min*
+
+The registry index is validated against a JSON Schema: `validate_schema`. The
+gate is *critical*: a registry that does not validate does not ship.
+
+When validation fails, read the schema message: a missing property, a wrong
+type, a missing mandatory field. Fix the config or metadata, then re-aggregate.
+
+==== Key points
+
+* validate_schema is a critical gate.
+* Read the schema message and fix metadata or config.
+* A non-validating registry does not ship.
+
+== Knowledge check 7
+
+. *What does the aggregate write?*
++
+* A. a registry: a file tree plus index.json
+* B. only a PDF
+* C. a git repository
+* D. a spreadsheet
++
+*Answer: A.* The registry is the aggregate output.
+
+. *What are display categories?*
++
+* A. site groupings of documents by metadata
+* B. git branches
+* C. flavor gems
+* D. document chapters
++
+*Answer: A.* Display categories group documents for the site's sections.
+
+. *Which is a file routing mode?*
++
+* A. by-document
+* B. by-author
+* C. by-font
+* D. by-mail
++
+*Answer: A.* File routing modes include by-document, flat, by-format.
+
+. *What does validate_schema check?*
++
+* A. index.json against the registry JSON Schema
+* B. PDF fonts
+* C. commit signatures
+* D. release notes
++
+*Answer: A.* validate_schema validates the registry index against the schema.
+
+. *What happens if the registry does not validate?*
++
+* A. it does not ship — the gate fails
+* B. it ships anyway
+* C. the site ignores it
+* D. only a warning is printed
++
+*Answer: A.* Schema validation is a critical gate.
+
+== Lab 7 — Build a registry site with categories and pass the schema gate
+
+*Objective.* Configure display categories and file routing, then pass validate_schema.
+
+*Steps.*
+
+. Set display categories for the fixture doctypes.
+. Choose a file routing mode and an output layout.
+. Run the aggregate and validate the index against the schema.
+. Break one entry deliberately, read the schema message, and fix it.
+
+*Acceptance criteria.*
+
+* index.json passes schema validation
+* display categories match the site sections
+* file layout matches the declared routing
+

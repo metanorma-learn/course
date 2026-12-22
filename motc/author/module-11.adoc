@@ -4,6 +4,7 @@
 :units: 3
 :lab: Lab 11 (capstone)
 :lab-note: the full mock is the lab
+:knowledge-check: KC 11
 
 == Module outcomes
 
@@ -63,6 +64,53 @@ signal to book the exam.
 * Score critical items first, then points.
 * Record where you lost points; fix before booking.
 * All critical items + points threshold = ready.
+
+== Knowledge check 11
+
+. *How many tasks does the MNCA exam have?*
++
+* A. 5
+* B. 7
+* C. 9
+* D. 12
++
+*Answer: B.* The MNCA exam is 7 performance tasks in one 4-hour session.
+
+. *What does a pass require?*
++
+* A. all critical items and at least 80% of rubric points
+* B. any one task
+* C. 50% of points
+* D. course attendance
++
+*Answer: A.* All critical items must pass, and the rubric points must reach 80%.
+
+. *How long is the exam session?*
++
+* A. 1 hour
+* B. 2 hours
+* C. 4 hours
+* D. all day
++
+*Answer: C.* One session, 4 hours.
+
+. *What is the exam graded on?*
++
+* A. the artifacts produced — a performance-based rubric
+* B. multiple choice only
+* C. an essay
+* D. attendance
++
+*Answer: A.* The exam is performance-based and graded on the artifacts.
+
+. *How long is an MNCA credential valid?*
++
+* A. 1 year
+* B. 2 years
+* C. 5 years
+* D. forever
++
+*Answer: B.* Two years; renewal uses the current blueprint.
 
 == Lab 11 (capstone) — Full mock exam
 

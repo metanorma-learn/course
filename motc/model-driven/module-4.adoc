@@ -1,0 +1,118 @@
+= MOTC — Model-driven track — Module 4 — Glossarist: concepts, datasets and integration
+
+:duration: 90 min
+:units: 3
+:lab: Lab 4
+:knowledge-check: KC 4
+
+== Module outcomes
+
+* explain Glossarist concept sets
+* work with datasets and vocabularies
+* integrate a concept set into a document
+
+== Units
+
+=== Unit 4.1 — Glossarist concept sets
+
+*Video lesson — 10 min*
+
+Glossarist manages vocabularies as concepts: a term, its definition, sources,
+and relations. A concept set is a managed vocabulary — not a hand-kept
+terms clause.
+
+==== Key points
+
+* Glossarist: concepts — term, definition, sources, relations.
+* A concept set is a managed vocabulary.
+
+=== Unit 4.2 — Datasets and vocabularies
+
+*Video lesson — 10 min*
+
+A Glossarist dataset carries the concepts of a vocabulary in a portable
+data form. One vocabulary is ready for several documents and standards.
+
+==== Key points
+
+* A dataset is the portable form of a vocabulary.
+* One vocabulary feeds several documents.
+
+=== Unit 4.3 — Integrating a concept set into a document
+
+*Video lesson — 10 min*
+
+The document's terms resolve from the managed concept set: the term entry
+renders from the concept, with its definition and source. The document does
+not duplicate the vocabulary; it references the concepts it uses.
+
+==== Key points
+
+* Terms resolve from the managed concept set.
+* The document references concepts — no duplication.
+* Definitions and sources come from the dataset.
+
+== Knowledge check 4
+
+. *What is a Glossarist concept set?*
++
+* A. a managed vocabulary of concepts with definitions and sources
+* B. a font collection
+* C. a CI workflow
+* D. a release channel
++
+*Answer: A.* A concept set is a managed vocabulary.
+
+. *What does a Glossarist dataset carry?*
++
+* A. the concepts of a vocabulary in portable data form
+* B. rendered PDFs
+* C. release tags
+* D. exam answers
++
+*Answer: A.* The dataset is the portable form of the vocabulary.
+
+. *How does a document use a managed vocabulary?*
++
+* A. its terms resolve from the concept set
+* B. by copying definitions by hand
+* C. by screenshot
+* D. it cannot
++
+*Answer: A.* The terms resolve from the managed concept set.
+
+. *What comes from the concept for a term entry?*
++
+* A. definition and source
+* B. the font
+* C. the page number
+* D. the color
++
+*Answer: A.* Definition and source come from the concept.
+
+. *Why manage a vocabulary centrally?*
++
+* A. one vocabulary serves several documents consistently
+* B. it makes PDFs smaller
+* C. it avoids fonts
+* D. it signs commits
++
+*Answer: A.* A managed vocabulary serves several documents consistently.
+
+== Lab 4 — Integrate the Glossarist dataset
+
+*Objective.* Resolve document terms from the managed concept set.
+
+*Steps.*
+
+. Open the fixture Glossarist dataset.
+. Integrate the concept set into the document terms.
+. Build; verify the terms resolve with definition and source.
+. Add a concept and rebuild.
+
+*Acceptance criteria.*
+
+* terms resolve from the dataset
+* definitions and sources appear
+* the build is green
+

@@ -1,0 +1,131 @@
+= MOTC — Publisher track — Module 4 — Lifecycle: stages, routing, errata and withdrawal
+
+:duration: 90 min
+:units: 3
+:lab: Lab 4
+:knowledge-check: KC 4
+
+== Module outcomes
+
+* route documents by stage
+* release errata and amendments
+* execute a withdrawal
+
+== Units
+
+=== Unit 4.1 — Stage-based routing: drafts to standards
+
+*Video lesson — 10 min*
+
+Documents move through stages — from a working draft to a published standard
+to a withdrawn document. Routing follows the stage: a draft goes to a non-public
+channel; a standard at stage 60 goes to `public/standards`.
+
+Write the stage rule once in the release manifest: every document's stage is in
+the RXL metadata, so the rule routes the document without a hand edit.
+
+==== Key points
+
+* Stage is part of the metadata; routing reads it.
+* Published standards route to the public channel, drafts to internal.
+* One stage rule covers the corpus.
+
+=== Unit 4.2 — Errata, amendments and corrigenda releases
+
+*Video lesson — 10 min*
+
+A correction is a release of its own: an errata, an amendment or a
+corrigendum releases the corrected document under the same document identifier
+and the next version.
+
+The release records the relation to the document it corrects. The aggregate
+reads that relation and shows the correction beside — or in place of — the
+original.
+
+==== Key points
+
+* Errata/amendments are releases with their own version.
+* The relationship to the original is recorded in the release.
+* The registry shows amendments beside their documents.
+
+=== Unit 4.3 — Withdrawal and obsolescence
+
+*Video lesson — 10 min*
+
+Withdrawal is a lifecycle event, not a deletion. The document stays in the
+registry as a withdrawn entry — an identifier that was once published is not
+silently reused.
+
+The withdrawal flow records the decision in the release record; the site
+renders the withdrawn state in its own category.
+
+==== Key points
+
+* Withdrawal is recorded, not deleted.
+* A withdrawn identifier is not reused silently.
+* The registry displays withdrawn documents in their own category.
+
+== Knowledge check 4
+
+. *How are documents routed by stage?*
++
+* A. by hand, per document
+* B. by a stage rule in the release manifest reading the stage in the metadata
+* C. by the branch name
+* D. by the filename
++
+*Answer: B.* A routing rule matches the stage carried in the RXL metadata.
+
+. *How is an amendment released?*
++
+* A. by editing the original release
+* B. as a release of its own, with its version and relation to the original
+* C. by a comment
+* D. by deleting the original
++
+*Answer: B.* An amendment is its own release, related to the original it corrects.
+
+. *What happens to a published identifier on withdrawal?*
++
+* A. it may be reused immediately
+* B. the document remains as a withdrawn entry; the identifier is not silently reused
+* C. it is deleted
+* D. nothing is recorded
++
+*Answer: B.* Withdrawal is recorded — a published identifier is not silently reused.
+
+. *Where does the aggregate read an amendment's relationship to the original?*
++
+* A. the release record
+* B. the document body
+* C. the commit message
+* D. the PDF metadata only
++
+*Answer: A.* The release carries the relation the aggregate reads.
+
+. *What does the registry show for a withdrawn document?*
++
+* A. nothing
+* B. a withdrawn entry in its own category
+* C. only the title
+* D. a random replacement
++
+*Answer: B.* The withdrawn document stays visible in the withdrawn category.
+
+== Lab 4 — Process an errata release and a withdrawal
+
+*Objective.* Exercise the lifecycle events on the fixture corpus.
+
+*Steps.*
+
+. Route a draft and a published standard by stage rule.
+. Release an errata/amendment for a fixture document.
+. Execute the withdrawal flow for another fixture document.
+. Aggregate; verify both appear correctly in the registry.
+
+*Acceptance criteria.*
+
+* stage routing correct
+* the errata release references its original
+* the withdrawn document appears in the withdrawn category
+

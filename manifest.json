@@ -943,7 +943,63 @@
               "minutes": 10
             }
           ],
-          "knowledge_check": [],
+          "knowledge_check": [
+            {
+              "question": "How many tasks does the MNCA exam have?",
+              "options": [
+                "5",
+                "7",
+                "9",
+                "12"
+              ],
+              "answer": "B",
+              "explanation": "The MNCA exam is 7 performance tasks in one 4-hour session."
+            },
+            {
+              "question": "What does a pass require?",
+              "options": [
+                "all critical items and at least 80% of rubric points",
+                "any one task",
+                "50% of points",
+                "course attendance"
+              ],
+              "answer": "A",
+              "explanation": "All critical items must pass, and the rubric points must reach 80%."
+            },
+            {
+              "question": "How long is the exam session?",
+              "options": [
+                "1 hour",
+                "2 hours",
+                "4 hours",
+                "all day"
+              ],
+              "answer": "C",
+              "explanation": "One session, 4 hours."
+            },
+            {
+              "question": "What is the exam graded on?",
+              "options": [
+                "the artifacts produced — a performance-based rubric",
+                "multiple choice only",
+                "an essay",
+                "attendance"
+              ],
+              "answer": "A",
+              "explanation": "The exam is performance-based and graded on the artifacts."
+            },
+            {
+              "question": "How long is an MNCA credential valid?",
+              "options": [
+                "1 year",
+                "2 years",
+                "5 years",
+                "forever"
+              ],
+              "answer": "B",
+              "explanation": "Two years; renewal uses the current blueprint."
+            }
+          ],
           "labs": [
             {
               "id": "11",
@@ -1566,6 +1622,2035 @@
             }
           ],
           "source": "motc/editorial/module-7.adoc"
+        }
+      ]
+    },
+    {
+      "id": "publisher",
+      "title": "Publisher track",
+      "modules": [
+        {
+          "id": "publisher/1",
+          "number": 1,
+          "title": "Publication architecture: the release lifecycle, platforms, CLI",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "1.1",
+              "title": "The release lifecycle: compile → package → release → aggregate",
+              "minutes": 10
+            },
+            {
+              "id": "1.2",
+              "title": "The `metanorma-release` CLI: package, release, aggregate",
+              "minutes": 10
+            },
+            {
+              "id": "1.3",
+              "title": "The two config files: `metanorma.release.yml` and `metanorma.aggregate.yml`",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is the order of the publication lifecycle?",
+              "options": [
+                "aggregate → compile → release → package",
+                "compile → package → release → aggregate",
+                "compile → aggregate → release",
+                "package → compile → release"
+              ],
+              "answer": "B",
+              "explanation": "Compile the document, package the outputs, release, then aggregate the releases into the registry."
+            },
+            {
+              "question": "Which command publishes a release?",
+              "options": [
+                "`metanorma-release package`",
+                "`metanorma-release release`",
+                "`metanorma-release aggregate`",
+                "`metanorma compile`"
+              ],
+              "answer": "B",
+              "explanation": "`release` publishes the packaged document to the platform."
+            },
+            {
+              "question": "Which file declares a repository's routing rules?",
+              "options": [
+                "`metanorma.yml`",
+                "`metanorma.release.yml`",
+                "`metanorma.aggregate.yml`",
+                "`metanorma.release`"
+              ],
+              "answer": "B",
+              "explanation": "The release manifest holds the repository-level routing rules."
+            },
+            {
+              "question": "What is the output of `metanorma-release aggregate`?",
+              "options": [
+                "a PDF",
+                "a registry: a file tree plus `index.json`",
+                "a git tag",
+                "a ZIP only"
+              ],
+              "answer": "B",
+              "explanation": "Aggregation writes the registry file tree and `index.json`."
+            },
+            {
+              "question": "What does the per-site aggregate manifest declare?",
+              "options": [
+                "discovery, channel subscription, display categories, file routing",
+                "the document's text",
+                "the flavor gems",
+                "the exam questions"
+              ],
+              "answer": "A",
+              "explanation": "The aggregate manifest is the site's discovery and display configuration."
+            }
+          ],
+          "labs": [
+            {
+              "id": "1",
+              "title": "Lab 1 — Run the release lifecycle on a fixture repository"
+            }
+          ],
+          "source": "motc/publisher/module-1.adoc"
+        },
+        {
+          "id": "publisher/2",
+          "number": 2,
+          "title": "Channels and distribution governance",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "2.1",
+              "title": "Channels and their labels",
+              "minutes": 10
+            },
+            {
+              "id": "2.2",
+              "title": "Routing rules: slug pattern, stage, doctype",
+              "minutes": 10
+            },
+            {
+              "id": "2.3",
+              "title": "Members-only channels and draft visibility",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is a channel?",
+              "options": [
+                "a distribution label that says who may see the release",
+                "a git branch",
+                "a flavor",
+                "a document chapter"
+              ],
+              "answer": "A",
+              "explanation": "Channel = distribution target label."
+            },
+            {
+              "question": "Which fields can a routing rule match?",
+              "options": [
+                "slug pattern, stage, doctype",
+                "page count",
+                "the author's name",
+                "the PDF font size"
+              ],
+              "answer": "A",
+              "explanation": "Routing rules match slug pattern, stage or doctype."
+            },
+            {
+              "question": "Where should a draft be routed?",
+              "options": [
+                "public/standards",
+                "a non-public channel",
+                "nowhere — drafts cannot be released",
+                "public/reports"
+              ],
+              "answer": "B",
+              "explanation": "Drafts belong to a non-public channel."
+            },
+            {
+              "question": "What does `include_drafts: false` do in aggregation?",
+              "options": [
+                "excludes draft releases",
+                "deletes drafts",
+                "publishes drafts",
+                "ignores channels"
+              ],
+              "answer": "A",
+              "explanation": "It keeps draft releases out of the aggregation."
+            },
+            {
+              "question": "How does a site ensure a members-only channel is not shown publicly?",
+              "options": [
+                "its aggregate subscription does not include that channel",
+                "the channel is renamed",
+                "the PDF is password-protected",
+                "nothing can be done"
+              ],
+              "answer": "A",
+              "explanation": "The site subscribes only to the channels it may show."
+            }
+          ],
+          "labs": [
+            {
+              "id": "2",
+              "title": "Lab 2 — Write routing rules and apply channel governance"
+            }
+          ],
+          "source": "motc/publisher/module-2.adoc"
+        },
+        {
+          "id": "publisher/3",
+          "number": 3,
+          "title": "Identifiers and slug strategies",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "3.1",
+              "title": "Identifiers in the bibliographic record",
+              "minutes": 8
+            },
+            {
+              "id": "3.2",
+              "title": "Slug strategies: default and the version strategy",
+              "minutes": 8
+            },
+            {
+              "id": "3.3",
+              "title": "Non-default publisher documents",
+              "minutes": 8
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Where does a release's document identifier come from?",
+              "options": [
+                "the tag name typed by the release manager",
+                "the bibliographic record compiled from the document header",
+                "the repository name",
+                "the release notes"
+              ],
+              "answer": "B",
+              "explanation": "The identifier comes from the metadata (RXL) compiled from the document header."
+            },
+            {
+              "question": "What does a slug strategy do?",
+              "options": [
+                "turns the document identifier into tag and release names",
+                "sets the PDF filename",
+                "chooses the flavor",
+                "sets the document language"
+              ],
+              "answer": "A",
+              "explanation": "The slug strategy derives the tag and release names from the identifier."
+            },
+            {
+              "question": "When do you use the version strategy?",
+              "options": [
+                "every time",
+                "when the identifier alone does not identify the release — a versioned publisher document",
+                "never",
+                "for internal drafts only"
+              ],
+              "answer": "B",
+              "explanation": "The version strategy adds the version component for versioned publisher documents."
+            },
+            {
+              "question": "What proves the identifier and slug strategy are configured right?",
+              "options": [
+                "the release tag name conforms to the strategy",
+                "the PDF builds",
+                "the commit is signed",
+                "the branch name"
+              ],
+              "answer": "A",
+              "explanation": "The conformance of the tag name to the slug strategy is the observable proof."
+            },
+            {
+              "question": "Where is a repository's slug strategy configured?",
+              "options": [
+                "in the document body",
+                "in the release configuration",
+                "in the README",
+                "in the commit message"
+              ],
+              "answer": "B",
+              "explanation": "The release configuration of the repository holds the routing and slug rules."
+            }
+          ],
+          "labs": [
+            {
+              "id": "3",
+              "title": "Lab 3 — Configure slug strategies and verify the tag names"
+            }
+          ],
+          "source": "motc/publisher/module-3.adoc"
+        },
+        {
+          "id": "publisher/4",
+          "number": 4,
+          "title": "Lifecycle: stages, routing, errata and withdrawal",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "4.1",
+              "title": "Stage-based routing: drafts to standards",
+              "minutes": 10
+            },
+            {
+              "id": "4.2",
+              "title": "Errata, amendments and corrigenda releases",
+              "minutes": 10
+            },
+            {
+              "id": "4.3",
+              "title": "Withdrawal and obsolescence",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "How are documents routed by stage?",
+              "options": [
+                "by hand, per document",
+                "by a stage rule in the release manifest reading the stage in the metadata",
+                "by the branch name",
+                "by the filename"
+              ],
+              "answer": "B",
+              "explanation": "A routing rule matches the stage carried in the RXL metadata."
+            },
+            {
+              "question": "How is an amendment released?",
+              "options": [
+                "by editing the original release",
+                "as a release of its own, with its version and relation to the original",
+                "by a comment",
+                "by deleting the original"
+              ],
+              "answer": "B",
+              "explanation": "An amendment is its own release, related to the original it corrects."
+            },
+            {
+              "question": "What happens to a published identifier on withdrawal?",
+              "options": [
+                "it may be reused immediately",
+                "the document remains as a withdrawn entry; the identifier is not silently reused",
+                "it is deleted",
+                "nothing is recorded"
+              ],
+              "answer": "B",
+              "explanation": "Withdrawal is recorded — a published identifier is not silently reused."
+            },
+            {
+              "question": "Where does the aggregate read an amendment's relationship to the original?",
+              "options": [
+                "the release record",
+                "the document body",
+                "the commit message",
+                "the PDF metadata only"
+              ],
+              "answer": "A",
+              "explanation": "The release carries the relation the aggregate reads."
+            },
+            {
+              "question": "What does the registry show for a withdrawn document?",
+              "options": [
+                "nothing",
+                "a withdrawn entry in its own category",
+                "only the title",
+                "a random replacement"
+              ],
+              "answer": "B",
+              "explanation": "The withdrawn document stays visible in the withdrawn category."
+            }
+          ],
+          "labs": [
+            {
+              "id": "4",
+              "title": "Lab 4 — Process an errata release and a withdrawal"
+            }
+          ],
+          "source": "motc/publisher/module-4.adoc"
+        },
+        {
+          "id": "publisher/5",
+          "number": 5,
+          "title": "Adoption and co-publication",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "5.1",
+              "title": "Adopting an external standard: embed, declared mode",
+              "minutes": 10
+            },
+            {
+              "id": "5.2",
+              "title": "Cross-SDO co-publication",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does an adoption's declared mode state?",
+              "options": [
+                "the file format",
+                "whether the adopted text is embedded, referenced or co-published",
+                "the license price",
+                "the PDF page count"
+              ],
+              "answer": "B",
+              "explanation": "The mode declares how the adopted standard is included."
+            },
+            {
+              "question": "Whose identifier does an adopted standard keep?",
+              "options": [
+                "the external standard's own identifier",
+                "a new local one only",
+                "none",
+                "a random identifier"
+              ],
+              "answer": "A",
+              "explanation": "The external identifier stays; the adopted edition records provenance."
+            },
+            {
+              "question": "What does a co-publication record?",
+              "options": [
+                "both identifiers and the shared channel",
+                "only the title",
+                "only the author",
+                "nothing"
+              ],
+              "answer": "A",
+              "explanation": "Co-publication records both parties' identifiers and the shared channel."
+            },
+            {
+              "question": "Where is the co-publication agreement recorded?",
+              "options": [
+                "in the release metadata",
+                "in the footnotes only",
+                "in a private email",
+                "in the commit message"
+              ],
+              "answer": "A",
+              "explanation": "The release metadata carries the co-publication relation."
+            },
+            {
+              "question": "What is an adoption in the registry?",
+              "options": [
+                "a collection entry with a declared mode",
+                "a duplicate document",
+                "a deleted document",
+                "an unregistered draft"
+              ],
+              "answer": "A",
+              "explanation": "Adoption is a collection entry with its declared mode."
+            }
+          ],
+          "labs": [
+            {
+              "id": "5",
+              "title": "Lab 5 — Adopt an external standard into a collection"
+            }
+          ],
+          "source": "motc/publisher/module-5.adoc"
+        },
+        {
+          "id": "publisher/6",
+          "number": 6,
+          "title": "Collections and cross-linking",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "6.1",
+              "title": "Collections and cross-links",
+              "minutes": 10
+            },
+            {
+              "id": "6.2",
+              "title": "Aggregate discovery: organisations and topics",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is a collection?",
+              "options": [
+                "a group of related documents that cross-reference each other",
+                "a single PDF",
+                "a git branch",
+                "a theme"
+              ],
+              "answer": "A",
+              "explanation": "A collection groups related documents and their cross-links."
+            },
+            {
+              "question": "How does aggregation discover repositories?",
+              "options": [
+                "by organisation and topic",
+                "by manual list only",
+                "by file name",
+                "by commit hash"
+              ],
+              "answer": "A",
+              "explanation": "Discovery scans organisations filtered by a topic."
+            },
+            {
+              "question": "What does an explicit repository list do?",
+              "options": [
+                "overrides discovery",
+                "breaks the registry",
+                "disables validation",
+                "deletes releases"
+              ],
+              "answer": "A",
+              "explanation": "A repo list overrides the discovery configuration."
+            },
+            {
+              "question": "What happens when a new repository is added with the topic?",
+              "options": [
+                "it joins the registry on the next aggregate",
+                "the site must be edited",
+                "it is rejected",
+                "nothing"
+              ],
+              "answer": "A",
+              "explanation": "Discovery picks the new repository up automatically."
+            },
+            {
+              "question": "What does the collection manifest declare?",
+              "options": [
+                "the members and their order",
+                "the font",
+                "the license price",
+                "the exam tasks"
+              ],
+              "answer": "A",
+              "explanation": "The manifest names member documents and the ordering."
+            }
+          ],
+          "labs": [
+            {
+              "id": "6",
+              "title": "Lab 6 — Build a collection and configure discovery"
+            }
+          ],
+          "source": "motc/publisher/module-6.adoc"
+        },
+        {
+          "id": "publisher/7",
+          "number": 7,
+          "title": "Registry sites and display categories",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "7.1",
+              "title": "The registry: index.json and the file tree",
+              "minutes": 10
+            },
+            {
+              "id": "7.2",
+              "title": "Display categories",
+              "minutes": 10
+            },
+            {
+              "id": "7.3",
+              "title": "File routing and output layout",
+              "minutes": 10
+            },
+            {
+              "id": "7.4",
+              "title": "The schema validation gate",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does the aggregate write?",
+              "options": [
+                "a registry: a file tree plus index.json",
+                "only a PDF",
+                "a git repository",
+                "a spreadsheet"
+              ],
+              "answer": "A",
+              "explanation": "The registry is the aggregate output."
+            },
+            {
+              "question": "What are display categories?",
+              "options": [
+                "site groupings of documents by metadata",
+                "git branches",
+                "flavor gems",
+                "document chapters"
+              ],
+              "answer": "A",
+              "explanation": "Display categories group documents for the site's sections."
+            },
+            {
+              "question": "Which is a file routing mode?",
+              "options": [
+                "by-document",
+                "by-author",
+                "by-font",
+                "by-mail"
+              ],
+              "answer": "A",
+              "explanation": "File routing modes include by-document, flat, by-format."
+            },
+            {
+              "question": "What does validate_schema check?",
+              "options": [
+                "index.json against the registry JSON Schema",
+                "PDF fonts",
+                "commit signatures",
+                "release notes"
+              ],
+              "answer": "A",
+              "explanation": "validate_schema validates the registry index against the schema."
+            },
+            {
+              "question": "What happens if the registry does not validate?",
+              "options": [
+                "it does not ship — the gate fails",
+                "it ships anyway",
+                "the site ignores it",
+                "only a warning is printed"
+              ],
+              "answer": "A",
+              "explanation": "Schema validation is a critical gate."
+            }
+          ],
+          "labs": [
+            {
+              "id": "7",
+              "title": "Lab 7 — Build a registry site with categories and pass the schema gate"
+            }
+          ],
+          "source": "motc/publisher/module-7.adoc"
+        },
+        {
+          "id": "publisher/8",
+          "number": 8,
+          "title": "CI automation and caching",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "8.1",
+              "title": "The reusable release workflow: triggers, permissions, secrets",
+              "minutes": 10
+            },
+            {
+              "id": "8.2",
+              "title": "The aggregate cache and incremental runs",
+              "minutes": 10
+            },
+            {
+              "id": "8.3",
+              "title": "Proving the loop: push → release → registry → site",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What are the three configuration points of a release workflow?",
+              "options": [
+                "triggers, permissions, secrets",
+                "fonts, colours, logos",
+                "pages, margins, headers",
+                "tags, branches, commits"
+              ],
+              "answer": "A",
+              "explanation": "Triggers, permissions and secrets."
+            },
+            {
+              "question": "What makes aggregation incremental?",
+              "options": [
+                "a cache that skips unchanged repositories",
+                "a smaller file",
+                "a faster network",
+                "deleting old releases"
+              ],
+              "answer": "A",
+              "explanation": "The aggregate cache skips unchanged repositories."
+            },
+            {
+              "question": "How do you observe that incremental aggregation worked?",
+              "options": [
+                "the log reports unchanged repositories as skipped",
+                "the file size grows",
+                "the time stays the same",
+                "there is no way"
+              ],
+              "answer": "A",
+              "explanation": "The log reports the skipped repositories."
+            },
+            {
+              "question": "What does a path trigger do?",
+              "options": [
+                "fires the workflow when the document path changes",
+                "deletes old releases",
+                "sets the font",
+                "validates the schema"
+              ],
+              "answer": "A",
+              "explanation": "Path triggers tie the workflow to the document's change."
+            },
+            {
+              "question": "What is the proof of a publishing pipeline?",
+              "options": [
+                "the full loop runs without manual steps",
+                "the config looks good",
+                "one command works",
+                "a release note"
+              ],
+              "answer": "A",
+              "explanation": "The loop push → release → aggregate → site is the proof."
+            }
+          ],
+          "labs": [
+            {
+              "id": "8",
+              "title": "Lab 8 — Wire the release workflow and prove the loop"
+            }
+          ],
+          "source": "motc/publisher/module-8.adoc"
+        },
+        {
+          "id": "publisher/9",
+          "number": 9,
+          "title": "Rehearsal: full 8-task mock",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "9.1",
+              "title": "The 8 exam tasks",
+              "minutes": 10
+            },
+            {
+              "id": "9.2",
+              "title": "The critical gates",
+              "minutes": 10
+            },
+            {
+              "id": "9.3",
+              "title": "Self-score against the rubric",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "How many tasks does the MNCP exam have?",
+              "options": [
+                "8",
+                "7",
+                "6",
+                "5"
+              ],
+              "answer": "A",
+              "explanation": "The MNCP exam has 8 tasks."
+            },
+            {
+              "question": "Which of these is a critical gate for MNCP?",
+              "options": [
+                "registry passes schema validation",
+                "the PDF is under 1 MB",
+                "the cover uses a logo",
+                "the commit message is long"
+              ],
+              "answer": "A",
+              "explanation": "Schema-valid registry with the expected document set is critical."
+            },
+            {
+              "question": "What else is critical for MNCP?",
+              "options": [
+                "CI loop green end-to-end with cache persisted",
+                "a certain number of commits",
+                "a signed tag",
+                "a specific font"
+              ],
+              "answer": "A",
+              "explanation": "The CI loop must be green end to end with cache persisted."
+            },
+            {
+              "question": "What is the scoring rule?",
+              "options": [
+                "all critical gates AND at least 80% of points",
+                "any one task",
+                "50% of points",
+                "a reviewer's opinion"
+              ],
+              "answer": "A",
+              "explanation": "All critical gates plus at least 80% of points."
+            },
+            {
+              "question": "What do you do with the points lost in a mock?",
+              "options": [
+                "make them the revision list",
+                "ignore them",
+                "hide them",
+                "delete the report"
+              ],
+              "answer": "A",
+              "explanation": "The lost points name what to revise before the exam."
+            }
+          ],
+          "labs": [
+            {
+              "id": "9",
+              "title": "Lab 9 — Full MNCP mock exam"
+            }
+          ],
+          "source": "motc/publisher/module-9.adoc"
+        }
+      ]
+    },
+    {
+      "id": "model-driven",
+      "title": "Model-driven track",
+      "modules": [
+        {
+          "id": "model-driven/1",
+          "number": 1,
+          "title": "The LutaML platform: models, LML DSL, path queries",
+          "duration_min": 120,
+          "units": [
+            {
+              "id": "1.1",
+              "title": "Model-driven documents: what generated from models means",
+              "minutes": 10
+            },
+            {
+              "id": "1.2",
+              "title": "lutaml-model: the model layer",
+              "minutes": 10
+            },
+            {
+              "id": "1.3",
+              "title": "LML: the modelling DSL",
+              "minutes": 10
+            },
+            {
+              "id": "1.4",
+              "title": "Path queries with lutaml-path",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What makes a document model-driven?",
+              "options": [
+                "its content is generated from a model and regenerates on change",
+                "it uses a word processor",
+                "it has diagrams",
+                "it is written in Markdown"
+              ],
+              "answer": "A",
+              "explanation": "Generated from the model; regeneration is the proof."
+            },
+            {
+              "question": "What is lutaml-model?",
+              "options": [
+                "the typed model layer with serialization mappings",
+                "a web server",
+                "a PDF renderer",
+                "a font manager"
+              ],
+              "answer": "A",
+              "explanation": "lutaml-model provides typed model classes and mappings."
+            },
+            {
+              "question": "What is LML?",
+              "options": [
+                "a modelling DSL",
+                "a database",
+                "a flavor",
+                "a browser"
+              ],
+              "answer": "A",
+              "explanation": "LML is the modelling DSL of the LutaML platform."
+            },
+            {
+              "question": "What is lutaml-path for?",
+              "options": [
+                "querying a model by path",
+                "drawing diagrams",
+                "setting fonts",
+                "releasing"
+              ],
+              "answer": "A",
+              "explanation": "lutaml-path queries model nodes."
+            },
+            {
+              "question": "What is the proof that a document is model-driven?",
+              "options": [
+                "regeneration after a model change",
+                "page count",
+                "a cover image",
+                "a spell check"
+              ],
+              "answer": "A",
+              "explanation": "The regeneration delta on model change is the proof."
+            }
+          ],
+          "labs": [
+            {
+              "id": "1",
+              "title": "Lab 1 — Query a model with LutaML"
+            }
+          ],
+          "source": "motc/model-driven/module-1.adoc"
+        },
+        {
+          "id": "model-driven/2",
+          "number": 2,
+          "title": "lutaml/ea: native QEA/EAP, XMI legacy, lutaml-uml bridge",
+          "duration_min": 120,
+          "units": [
+            {
+              "id": "2.1",
+              "title": "Enterprise Architect and the native .qea format",
+              "minutes": 10
+            },
+            {
+              "id": "2.2",
+              "title": "Parsing QEA/EAP with lutaml/ea",
+              "minutes": 10
+            },
+            {
+              "id": "2.3",
+              "title": "XMI as legacy interop",
+              "minutes": 10
+            },
+            {
+              "id": "2.4",
+              "title": "The lutaml-uml bridge",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What format is an Enterprise Architect native model?",
+              "options": [
+                ".qea (or .eap)",
+                ".docx",
+                ".pdf",
+                ".adoc"
+              ],
+              "answer": "A",
+              "explanation": "EA stores its model natively in .qea/.eap."
+            },
+            {
+              "question": "What does lutaml/ea do?",
+              "options": [
+                "parses native .qea/.eap models",
+                "renders PDFs",
+                "manages fonts",
+                "runs a registry"
+              ],
+              "answer": "A",
+              "explanation": "lutaml/ea reads the native EA model."
+            },
+            {
+              "question": "What status does XMI have?",
+              "options": [
+                "legacy interop",
+                "the only format",
+                "unsupported",
+                "a flavor"
+              ],
+              "answer": "A",
+              "explanation": "XMI is supported as legacy interop."
+            },
+            {
+              "question": "What does lutaml-uml bridge?",
+              "options": [
+                "UML models to the LutaML model layer",
+                "PDF to HTML",
+                "YAML to JSON",
+                "the exam to the course"
+              ],
+              "answer": "A",
+              "explanation": "lutaml-uml bridges UML models."
+            },
+            {
+              "question": "What does the parsed EA model provide to the document?",
+              "options": [
+                "diagrams, tables and definitions",
+                "fonts",
+                "flavor gems",
+                "release channels"
+              ],
+              "answer": "A",
+              "explanation": "The model supplies the generated diagrams, tables and definitions."
+            }
+          ],
+          "labs": [
+            {
+              "id": "2",
+              "title": "Lab 2 — Parse the EA fixture and generate a diagram"
+            }
+          ],
+          "source": "motc/model-driven/module-2.adoc"
+        },
+        {
+          "id": "model-driven/3",
+          "number": 3,
+          "title": "EXPRESS and Expressir",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "3.1",
+              "title": "EXPRESS: schemas and the data model",
+              "minutes": 10
+            },
+            {
+              "id": "3.2",
+              "title": "Expressir: parsing and querying a schema",
+              "minutes": 10
+            },
+            {
+              "id": "3.3",
+              "title": "From schema to document: definitions and tables",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is EXPRESS?",
+              "options": [
+                "a data-modelling language",
+                "a PDF template",
+                "a flavor",
+                "a font"
+              ],
+              "answer": "A",
+              "explanation": "EXPRESS is the data-modelling language of information standards."
+            },
+            {
+              "question": "What does Expressir do?",
+              "options": [
+                "parses and queries EXPRESS schemas",
+                "renders HTML",
+                "publishes releases",
+                "manages fonts"
+              ],
+              "answer": "A",
+              "explanation": "Expressir parses and queries EXPRESS schemas."
+            },
+            {
+              "question": "What do you generate from an EXPRESS schema?",
+              "options": [
+                "definitions and tables",
+                "release channels",
+                "fonts",
+                "exam tasks"
+              ],
+              "answer": "A",
+              "explanation": "Term definitions, attribute tables, rules are generated from the schema."
+            },
+            {
+              "question": "What is the source of truth for schema-derived content?",
+              "options": [
+                "the schema",
+                "the generated PDF",
+                "the README",
+                "the commit message"
+              ],
+              "answer": "A",
+              "explanation": "The schema is the source; the document is generated."
+            },
+            {
+              "question": "What happens when the schema changes?",
+              "options": [
+                "the generated content is regenerated",
+                "nothing",
+                "the document is deleted",
+                "a footnote is added"
+              ],
+              "answer": "A",
+              "explanation": "The document's generated tables regenerate from the schema."
+            }
+          ],
+          "labs": [
+            {
+              "id": "3",
+              "title": "Lab 3 — Integrate the EXPRESS schema into the document"
+            }
+          ],
+          "source": "motc/model-driven/module-3.adoc"
+        },
+        {
+          "id": "model-driven/4",
+          "number": 4,
+          "title": "Glossarist: concepts, datasets and integration",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "4.1",
+              "title": "Glossarist concept sets",
+              "minutes": 10
+            },
+            {
+              "id": "4.2",
+              "title": "Datasets and vocabularies",
+              "minutes": 10
+            },
+            {
+              "id": "4.3",
+              "title": "Integrating a concept set into a document",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is a Glossarist concept set?",
+              "options": [
+                "a managed vocabulary of concepts with definitions and sources",
+                "a font collection",
+                "a CI workflow",
+                "a release channel"
+              ],
+              "answer": "A",
+              "explanation": "A concept set is a managed vocabulary."
+            },
+            {
+              "question": "What does a Glossarist dataset carry?",
+              "options": [
+                "the concepts of a vocabulary in portable data form",
+                "rendered PDFs",
+                "release tags",
+                "exam answers"
+              ],
+              "answer": "A",
+              "explanation": "The dataset is the portable form of the vocabulary."
+            },
+            {
+              "question": "How does a document use a managed vocabulary?",
+              "options": [
+                "its terms resolve from the concept set",
+                "by copying definitions by hand",
+                "by screenshot",
+                "it cannot"
+              ],
+              "answer": "A",
+              "explanation": "The terms resolve from the managed concept set."
+            },
+            {
+              "question": "What comes from the concept for a term entry?",
+              "options": [
+                "definition and source",
+                "the font",
+                "the page number",
+                "the color"
+              ],
+              "answer": "A",
+              "explanation": "Definition and source come from the concept."
+            },
+            {
+              "question": "Why manage a vocabulary centrally?",
+              "options": [
+                "one vocabulary serves several documents consistently",
+                "it makes PDFs smaller",
+                "it avoids fonts",
+                "it signs commits"
+              ],
+              "answer": "A",
+              "explanation": "A managed vocabulary serves several documents consistently."
+            }
+          ],
+          "labs": [
+            {
+              "id": "4",
+              "title": "Lab 4 — Integrate the Glossarist dataset"
+            }
+          ],
+          "source": "motc/model-driven/module-4.adoc"
+        },
+        {
+          "id": "model-driven/5",
+          "number": 5,
+          "title": "metanorma-plugin-lutaml: document integration patterns",
+          "duration_min": 150,
+          "units": [
+            {
+              "id": "5.1",
+              "title": "The plugin: blocks that generate content from a model",
+              "minutes": 10
+            },
+            {
+              "id": "5.2",
+              "title": "Diagram generation",
+              "minutes": 10
+            },
+            {
+              "id": "5.3",
+              "title": "Table generation",
+              "minutes": 10
+            },
+            {
+              "id": "5.4",
+              "title": "Document integration patterns",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does metanorma-plugin-lutaml do?",
+              "options": [
+                "connects a document to a model and generates content from it",
+                "renders fonts",
+                "publishes releases",
+                "runs the registry"
+              ],
+              "answer": "A",
+              "explanation": "The plugin integrates model-driven content into a document."
+            },
+            {
+              "question": "What does a diagram block render?",
+              "options": [
+                "a UML view of the queried entities",
+                "a font list",
+                "a release history",
+                "a table of contents"
+              ],
+              "answer": "A",
+              "explanation": "A diagram block renders the queried entities."
+            },
+            {
+              "question": "What determines a generated table's columns?",
+              "options": [
+                "the model entities' attributes",
+                "the flavor",
+                "the page size",
+                "the reviewer"
+              ],
+              "answer": "A",
+              "explanation": "The entity attributes become the table columns."
+            },
+            {
+              "question": "What happens to generated content when the model changes?",
+              "options": [
+                "it is regenerated on rebuild",
+                "it stays fixed",
+                "it is deleted",
+                "it becomes a footnote"
+              ],
+              "answer": "A",
+              "explanation": "Generated content regenerates from the model."
+            },
+            {
+              "question": "In the integration pattern, what is authored and what is declared?",
+              "options": [
+                "prose is authored, generated parts are declared",
+                "everything is hand-written",
+                "everything is generated",
+                "nothing is authored"
+              ],
+              "answer": "A",
+              "explanation": "Prose is authored; generated parts are declared as blocks."
+            }
+          ],
+          "labs": [
+            {
+              "id": "5",
+              "title": "Lab 5 — Generate diagrams and tables with the lutaml plugin"
+            }
+          ],
+          "source": "motc/model-driven/module-5.adoc"
+        },
+        {
+          "id": "model-driven/6",
+          "number": 6,
+          "title": "Change management: regeneration and diff discipline",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "6.1",
+              "title": "Regeneration: change the model and rebuild",
+              "minutes": 10
+            },
+            {
+              "id": "6.2",
+              "title": "The regeneration delta",
+              "minutes": 10
+            },
+            {
+              "id": "6.3",
+              "title": "Diff discipline and change management",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is the regeneration loop?",
+              "options": [
+                "change the model, rebuild the document, the document follows",
+                "edit the PDF by hand",
+                "copy the diagram",
+                "re-run the exam"
+              ],
+              "answer": "A",
+              "explanation": "Change the model, rebuild, the document follows."
+            },
+            {
+              "question": "What is the regeneration delta?",
+              "options": [
+                "the before/after difference in the document after a model change",
+                "a git branch",
+                "a font metric",
+                "a release channel"
+              ],
+              "answer": "A",
+              "explanation": "The delta is the document difference caused by the model change."
+            },
+            {
+              "question": "Why is the regeneration delta important?",
+              "options": [
+                "it is the proof of model-drivenness and a critical gate",
+                "it makes PDFs smaller",
+                "it signs commits",
+                "it sets the language"
+              ],
+              "answer": "A",
+              "explanation": "It proves the document really regenerates from the model."
+            },
+            {
+              "question": "A document change appears with no model reason. What is it?",
+              "options": [
+                "a defect",
+                "a feature",
+                "a release",
+                "a credential"
+              ],
+              "answer": "A",
+              "explanation": "An unexplained document change is a defect."
+            },
+            {
+              "question": "A model change produces no document change. What does that indicate?",
+              "options": [
+                "a missed regeneration",
+                "a typo",
+                "a font issue",
+                "a valid result"
+              ],
+              "answer": "A",
+              "explanation": "The document failed to regenerate — a missed regeneration."
+            }
+          ],
+          "labs": [
+            {
+              "id": "6",
+              "title": "Lab 6 — Mutate the model and verify the regeneration delta"
+            }
+          ],
+          "source": "motc/model-driven/module-6.adoc"
+        },
+        {
+          "id": "model-driven/7",
+          "number": 7,
+          "title": "Rehearsal: full 6-task mock",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "7.1",
+              "title": "The 6 exam tasks",
+              "minutes": 10
+            },
+            {
+              "id": "7.2",
+              "title": "The critical gates",
+              "minutes": 10
+            },
+            {
+              "id": "7.3",
+              "title": "Self-score against the rubric",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "How many tasks does the MNCM exam have?",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "5"
+              ],
+              "answer": "A",
+              "explanation": "The MNCM exam has 6 tasks."
+            },
+            {
+              "question": "Which is a critical gate for MNCM?",
+              "options": [
+                "the regeneration delta after a model mutation",
+                "PDF page count",
+                "font licensing",
+                "commit signing"
+              ],
+              "answer": "A",
+              "explanation": "The regeneration delta is the critical gate."
+            },
+            {
+              "question": "What else is critical for MNCM?",
+              "options": [
+                "Glossarist integration resolves terms from the concept set",
+                "the cover image",
+                "the release tag",
+                "the color scheme"
+              ],
+              "answer": "A",
+              "explanation": "Glossarist integration is a critical gate."
+            },
+            {
+              "question": "How is MNCM scored?",
+              "options": [
+                "all critical gates and at least 80% of points",
+                "any task",
+                "50% of points",
+                "reviewer opinion"
+              ],
+              "answer": "A",
+              "explanation": "All critical gates plus 80% of points."
+            },
+            {
+              "question": "What is the model fixture for MNCM?",
+              "options": [
+                "an EA .qea model, an EXPRESS schema, a document skeleton",
+                "a PDF",
+                "a Word document",
+                "a font"
+              ],
+              "answer": "A",
+              "explanation": "The fixture is an EA .qea + EXPRESS + document skeleton."
+            }
+          ],
+          "labs": [
+            {
+              "id": "7",
+              "title": "Lab 7 — Full MNCM mock exam"
+            }
+          ],
+          "source": "motc/model-driven/module-7.adoc"
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "title": "Developer track",
+      "modules": [
+        {
+          "id": "developer/1",
+          "number": 1,
+          "title": "The customization tier map: what a taste can and cannot change",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "1.1",
+              "title": "The three tiers: flavor, taste, theme",
+              "minutes": 10
+            },
+            {
+              "id": "1.2",
+              "title": "The boundary: no product code",
+              "minutes": 10
+            },
+            {
+              "id": "1.3",
+              "title": "Decisioning a brief: taste vs theme vs escalate",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is a taste?",
+              "options": [
+                "an organisation's configuration overlay on a base flavor",
+                "a new document model",
+                "a CSS file only",
+                "a fork of Metanorma"
+              ],
+              "answer": "A",
+              "explanation": "A taste is a configuration overlay on a base flavor."
+            },
+            {
+              "question": "What can a taste change?",
+              "options": [
+                "configuration: attributes, labels, notices, stylesheets",
+                "document structure and validation",
+                "the product code",
+                "the standard's clauses"
+              ],
+              "answer": "A",
+              "explanation": "A taste changes configuration, not structure or validation."
+            },
+            {
+              "question": "What is the boundary of the MNCD extension surface?",
+              "options": [
+                "no product code — taste and theme only",
+                "flavor gems allowed",
+                "XSLT allowed",
+                "processors allowed"
+              ],
+              "answer": "A",
+              "explanation": "MNCD covers the extension surface without product code."
+            },
+            {
+              "question": "A brief needs a new clause structure. What do you do?",
+              "options": [
+                "escalate — beyond a taste",
+                "write a taste anyway",
+                "change the CSS",
+                "ignore it"
+              ],
+              "answer": "A",
+              "explanation": "New structure escapes the taste surface: escalate to upstream or engagement."
+            },
+            {
+              "question": "What is the first exam task of MNCD?",
+              "options": [
+                "a decision memo choosing the tier",
+                "a font manifest",
+                "a PDF",
+                "a registry"
+              ],
+              "answer": "A",
+              "explanation": "The decision memo is the first task and a critical gate."
+            }
+          ],
+          "labs": [
+            {
+              "id": "1",
+              "title": "Lab 1 — Write the tier decision memo"
+            }
+          ],
+          "source": "motc/developer/module-1.adoc"
+        },
+        {
+          "id": "developer/2",
+          "number": 2,
+          "title": "metanorma-taste deep dive: config, inheritance, packaging",
+          "duration_min": 150,
+          "units": [
+            {
+              "id": "2.1",
+              "title": "TasteConfig: attributes and defaults",
+              "minutes": 10
+            },
+            {
+              "id": "2.2",
+              "title": "Inheritance: base-flavor and base-taste chains",
+              "minutes": 10
+            },
+            {
+              "id": "2.3",
+              "title": "Packaging the taste",
+              "minutes": 10
+            },
+            {
+              "id": "2.4",
+              "title": "Testing the taste on the corpus",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What declares a taste?",
+              "options": [
+                "TasteConfig — the attributes and defaults",
+                "a PDF template",
+                "a flavor gem",
+                "a processor"
+              ],
+              "answer": "A",
+              "explanation": "TasteConfig declares the taste's overrides and defaults."
+            },
+            {
+              "question": "What does base-taste mean?",
+              "options": [
+                "a taste chained on another taste",
+                "a separate flavor",
+                "a font",
+                "a release channel"
+              ],
+              "answer": "A",
+              "explanation": "base-taste chains a taste on another taste."
+            },
+            {
+              "question": "In an inheritance chain, which value wins?",
+              "options": [
+                "the nearest declared value",
+                "the first ever declared",
+                "the oldest",
+                "the default always"
+              ],
+              "answer": "A",
+              "explanation": "The nearest declaration wins."
+            },
+            {
+              "question": "How is a taste consumed?",
+              "options": [
+                "as a referenced package",
+                "by copying into each repo",
+                "by editing the flavor",
+                "by a commit message"
+              ],
+              "answer": "A",
+              "explanation": "Consumers reference the taste package."
+            },
+            {
+              "question": "Where is the taste tested?",
+              "options": [
+                "on the whole fixture corpus",
+                "on one document only",
+                "never",
+                "in the exam only"
+              ],
+              "answer": "A",
+              "explanation": "Rendering QA runs on the whole corpus."
+            }
+          ],
+          "labs": [
+            {
+              "id": "2",
+              "title": "Lab 2 — Implement a TasteConfig and test it on the corpus"
+            }
+          ],
+          "source": "motc/developer/module-2.adoc"
+        },
+        {
+          "id": "developer/3",
+          "number": 3,
+          "title": "HTML theming: CSS and the theme layer",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "3.1",
+              "title": "The HTML theme layer",
+              "minutes": 10
+            },
+            {
+              "id": "3.2",
+              "title": "Templates and components",
+              "minutes": 10
+            },
+            {
+              "id": "3.3",
+              "title": "Rendering QA checklist",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is the theme layer?",
+              "options": [
+                "the presentation: CSS tokens, typography, colours",
+                "the document model",
+                "the release process",
+                "the exam"
+              ],
+              "answer": "A",
+              "explanation": "The theme is the presentation layer of the HTML output."
+            },
+            {
+              "question": "What should the theme change?",
+              "options": [
+                "design tokens and presentation",
+                "document structure",
+                "validation rules",
+                "the flavor"
+              ],
+              "answer": "A",
+              "explanation": "The theme changes presentation only."
+            },
+            {
+              "question": "What belongs on the rendering QA checklist?",
+              "options": [
+                "covers, headers/footers, labels, stage styling",
+                "commit messages",
+                "the exam score",
+                "the font license"
+              ],
+              "answer": "A",
+              "explanation": "Rendering QA covers cover, headers/footers, labels and stage styling."
+            },
+            {
+              "question": "How is theming delivered?",
+              "options": [
+                "configuration and templates, no product code",
+                "a processor plugin",
+                "a flavor gem",
+                "XSLT changes"
+              ],
+              "answer": "A",
+              "explanation": "Theme via configuration and templates."
+            },
+            {
+              "question": "When does a checklist item fail?",
+              "options": [
+                "it is a defect until fixed or justified",
+                "never",
+                "only on Fridays",
+                "it is ignored"
+              ],
+              "answer": "A",
+              "explanation": "A failed item is a defect until it is fixed or justified."
+            }
+          ],
+          "labs": [
+            {
+              "id": "3",
+              "title": "Lab 3 — Implement the brand in the HTML theme layer"
+            }
+          ],
+          "source": "motc/developer/module-3.adoc"
+        },
+        {
+          "id": "developer/4",
+          "number": 4,
+          "title": "Presentation assets and i18n dictionaries",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "4.1",
+              "title": "Presentation assets: covers, notices",
+              "minutes": 10
+            },
+            {
+              "id": "4.2",
+              "title": "i18n dictionaries",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What presentation assets does a taste carry?",
+              "options": [
+                "covers, notices, logos, copyright block",
+                "fonts only",
+                "exam tasks",
+                "release channels"
+              ],
+              "answer": "A",
+              "explanation": "Covers, notices, logos and the copyright block are presentation assets."
+            },
+            {
+              "question": "What is an i18n dictionary in a taste?",
+              "options": [
+                "the mapping of label keys to localized wording",
+                "a font file",
+                "a template",
+                "a release"
+              ],
+              "answer": "A",
+              "explanation": "It maps label keys to the organization's localized wording."
+            },
+            {
+              "question": "How should a label be customized?",
+              "options": [
+                "add a dictionary key",
+                "branch the code",
+                "edit the flavor",
+                "change the document"
+              ],
+              "answer": "A",
+              "explanation": "Add keys to the i18n dictionary — data, not code."
+            },
+            {
+              "question": "Where are presentation assets configured?",
+              "options": [
+                "in the taste package",
+                "in each document body",
+                "in the exam",
+                "in the registry"
+              ],
+              "answer": "A",
+              "explanation": "Assets belong to the taste package."
+            },
+            {
+              "question": "What happens when a locale has a dictionary entry?",
+              "options": [
+                "its labels render in the localized wording",
+                "the document is deleted",
+                "the theme changes color",
+                "nothing"
+              ],
+              "answer": "A",
+              "explanation": "Localized labels follow the dictionary."
+            }
+          ],
+          "labs": [
+            {
+              "id": "4",
+              "title": "Lab 4 — Add presentation assets and an i18n dictionary"
+            }
+          ],
+          "source": "motc/developer/module-4.adoc"
+        },
+        {
+          "id": "developer/5",
+          "number": 5,
+          "title": "Fontist: manifests, licensing and embedding",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "5.1",
+              "title": "Fontist manifests",
+              "minutes": 10
+            },
+            {
+              "id": "5.2",
+              "title": "Licensing and embedding",
+              "minutes": 10
+            },
+            {
+              "id": "5.3",
+              "title": "Verify the font in outputs",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does a Fontist manifest declare?",
+              "options": [
+                "the fonts a document needs — family, styles, source",
+                "the document text",
+                "the release channel",
+                "the exam"
+              ],
+              "answer": "A",
+              "explanation": "Fontist declares fonts and styles, and the build provisions them."
+            },
+            {
+              "question": "What must be recorded with a brand font?",
+              "options": [
+                "its license and embedding permission",
+                "the author name",
+                "the page count",
+                "the color"
+              ],
+              "answer": "A",
+              "explanation": "The font license and embedding permission must be recorded."
+            },
+            {
+              "question": "How do you verify the font is in the PDF?",
+              "options": [
+                "check that the PDF embeds it in the document properties",
+                "look at page 1 only",
+                "trust the build machine",
+                "ask the reviewer"
+              ],
+              "answer": "A",
+              "explanation": "Verify embedding in the PDF document properties."
+            },
+            {
+              "question": "What is a failed delivery in font terms?",
+              "options": [
+                "a font that is not embedded in the output",
+                "a font that is too small",
+                "an italic used",
+                "a serif font"
+              ],
+              "answer": "A",
+              "explanation": "A non-embedded font is a failed delivery."
+            },
+            {
+              "question": "Why use a manifest instead of installing fonts by hand?",
+              "options": [
+                "the build provisions the fonts reproducibly",
+                "it is prettier",
+                "it is faster",
+                "it is required by PDF"
+              ],
+              "answer": "A",
+              "explanation": "The manifest makes font provisioning reproducible."
+            }
+          ],
+          "labs": [
+            {
+              "id": "5",
+              "title": "Lab 5 — Declare a Fontist manifest and verify font embedding"
+            }
+          ],
+          "source": "motc/developer/module-5.adoc"
+        },
+        {
+          "id": "developer/6",
+          "number": 6,
+          "title": "Versioning, distribution and upgrade QA",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "6.1",
+              "title": "Versioning the taste",
+              "minutes": 10
+            },
+            {
+              "id": "6.2",
+              "title": "Distribution and consuming-repo instructions",
+              "minutes": 10
+            },
+            {
+              "id": "6.3",
+              "title": "Surviving a base-flavor upgrade",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does the taste package's version name?",
+              "options": [
+                "the state of the brand configuration",
+                "the font size",
+                "the document count",
+                "the exam score"
+              ],
+              "answer": "A",
+              "explanation": "The version names the brand configuration state."
+            },
+            {
+              "question": "What must accompany the distributed package?",
+              "options": [
+                "consuming-repo instructions",
+                "a password",
+                "a certificate",
+                "a license key"
+              ],
+              "answer": "A",
+              "explanation": "Consumers need instructions: base, declaration, update path."
+            },
+            {
+              "question": "What is the upgrade QA?",
+              "options": [
+                "building the corpus against an upgraded base flavor",
+                "renaming the taste",
+                "deleting old versions",
+                "changing the color"
+              ],
+              "answer": "A",
+              "explanation": "Test the corpus with the base-flavor minor upgrade."
+            },
+            {
+              "question": "Where must an upgrade fix go?",
+              "options": [
+                "in the taste only",
+                "in the flavor",
+                "in the document",
+                "in the product code"
+              ],
+              "answer": "A",
+              "explanation": "Fix in the taste; the base flavor is not ours."
+            },
+            {
+              "question": "A taste that survives a base-flavor upgrade demonstrates what?",
+              "options": [
+                "a delivered, maintainable extension package",
+                "a new standard",
+                "a font",
+                "a registry"
+              ],
+              "answer": "A",
+              "explanation": "Surviving the upgrade is the delivery criterion."
+            }
+          ],
+          "labs": [
+            {
+              "id": "6",
+              "title": "Lab 6 — Version the taste, distribute it, and survive a base upgrade"
+            }
+          ],
+          "source": "motc/developer/module-6.adoc"
+        },
+        {
+          "id": "developer/7",
+          "number": 7,
+          "title": "Rehearsal: full 6-task mock",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "7.1",
+              "title": "The 6 exam tasks",
+              "minutes": 10
+            },
+            {
+              "id": "7.2",
+              "title": "The critical gates",
+              "minutes": 10
+            },
+            {
+              "id": "7.3",
+              "title": "Self-score against the rubric",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "How many tasks does the MNCD exam have?",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "5"
+              ],
+              "answer": "A",
+              "explanation": "The MNCD exam has 6 tasks."
+            },
+            {
+              "question": "Which is a critical gate for MNCD?",
+              "options": [
+                "rendering QA green across the corpus",
+                "PDF page count",
+                "the exam score",
+                "commit signing"
+              ],
+              "answer": "A",
+              "explanation": "Rendering QA green across the corpus is critical."
+            },
+            {
+              "question": "Which other gate is critical for MNCD?",
+              "options": [
+                "the product-code diff is empty",
+                "the cover image",
+                "the release tag",
+                "the page color"
+              ],
+              "answer": "A",
+              "explanation": "An empty product-code diff proves the work stayed on the extension surface."
+            },
+            {
+              "question": "How is MNCD scored?",
+              "options": [
+                "all critical gates and at least 80% of points",
+                "any task",
+                "50% of points",
+                "reviewer opinion"
+              ],
+              "answer": "A",
+              "explanation": "All critical gates plus 80% of points."
+            },
+            {
+              "question": "What is the MNCD exam fixture?",
+              "options": [
+                "a brand brief and a fixture corpus",
+                "a .qea model",
+                "a DOCX only",
+                "a registry"
+              ],
+              "answer": "A",
+              "explanation": "The fixture is a brand brief and a fixture corpus."
+            }
+          ],
+          "labs": [
+            {
+              "id": "7",
+              "title": "Lab 7 — Full MNCD mock exam"
+            }
+          ],
+          "source": "motc/developer/module-7.adoc"
         }
       ]
     }

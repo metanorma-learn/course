@@ -1,0 +1,121 @@
+= MOTC — Model-driven track — Module 7 — Rehearsal: full 6-task mock
+
+:duration: 90 min
+:units: 3
+:lab: Lab 7
+:knowledge-check: KC 7
+
+== Module outcomes
+
+* rehearse the 6 MNCM exam tasks
+* explain the critical gates
+* self-score against the rubric
+
+== Units
+
+=== Unit 7.1 — The 6 exam tasks
+
+*Video lesson — 10 min*
+
+The MNCM exam has 6 tasks on a model fixture (EA .qea + EXPRESS schema +
+document skeleton): EA integration; EXPRESS integration; Glossarist
+integration (critical); connecting prose; mutate the model and regenerate
+(critical gate); build and validation.
+
+==== Key points
+
+* 6 tasks on the model fixture.
+* Glossarist integration and regeneration delta are critical.
+* Each task names its artifacts.
+
+=== Unit 7.2 — The critical gates
+
+*Video lesson — 10 min*
+
+The Glossarist integration must resolve terms from the concept set, and the
+regeneration delta must show the model change propagated. A critical gate
+fails the attempt regardless of points.
+
+==== Key points
+
+* Critical: Glossarist integration.
+* Critical: regeneration delta after mutation.
+* Critical failure fails the attempt.
+
+=== Unit 7.3 — Self-score against the rubric
+
+*Video lesson — 10 min*
+
+Score the mock artifacts against the rubric — critical gates first, then the
+points (≥80%). The lost points are the revision list before booking.
+
+==== Key points
+
+* Critical gates first, then points.
+* ≥80% threshold.
+* Lost points = revision list.
+
+== Knowledge check 7
+
+. *How many tasks does the MNCM exam have?*
++
+* A. 6
+* B. 7
+* C. 8
+* D. 5
++
+*Answer: A.* The MNCM exam has 6 tasks.
+
+. *Which is a critical gate for MNCM?*
++
+* A. the regeneration delta after a model mutation
+* B. PDF page count
+* C. font licensing
+* D. commit signing
++
+*Answer: A.* The regeneration delta is the critical gate.
+
+. *What else is critical for MNCM?*
++
+* A. Glossarist integration resolves terms from the concept set
+* B. the cover image
+* C. the release tag
+* D. the color scheme
++
+*Answer: A.* Glossarist integration is a critical gate.
+
+. *How is MNCM scored?*
++
+* A. all critical gates and at least 80% of points
+* B. any task
+* C. 50% of points
+* D. reviewer opinion
++
+*Answer: A.* All critical gates plus 80% of points.
+
+. *What is the model fixture for MNCM?*
++
+* A. an EA .qea model, an EXPRESS schema, a document skeleton
+* B. a PDF
+* C. a Word document
+* D. a font
++
+*Answer: A.* The fixture is an EA .qea + EXPRESS + document skeleton.
+
+== Lab 7 — Full MNCM mock exam
+
+*Objective.* Complete the 6 MNCM tasks under the clock and self-score.
+
+*Steps.*
+
+. In the model fixture, create your working branch.
+. Complete the 6 tasks under the time limit.
+. Stop at the clock; push the branch.
+. Score the artifacts against the rubric, critical gates first.
+
+*Acceptance criteria.*
+
+* the 6 tasks attempted in the time limit
+* the regeneration delta is captured
+* a self-score with the revision list
+

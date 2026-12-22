@@ -16,7 +16,7 @@
 | Scoring | Rubric checklist: all **critical** items must pass AND ≥80% of rubric points |
 | Terminology gate | Optional, for delivery at scale: ≤30 MCQ, ≥70%, LMS-hostable. The rubric is the credential |
 | Prerequisites | None |
-| Validity | TODO (owner decision, issue #12) |
+| Validity | 2 years |
 
 ## Domains and weightings
 

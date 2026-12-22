@@ -1,0 +1,130 @@
+= MOTC — Publisher track — Module 8 — CI automation and caching
+
+:duration: 90 min
+:units: 3
+:lab: Lab 8
+:knowledge-check: KC 8
+
+== Module outcomes
+
+* wire the reusable release workflow
+* explain the aggregate cache
+* prove the full push → release → registry → site loop
+
+== Units
+
+=== Unit 8.1 — The reusable release workflow: triggers, permissions, secrets
+
+*Video lesson — 10 min*
+
+The release runs in GitHub Actions: a reusable workflow called from the
+repository's workflow file. Its parts: the triggers (push, dispatch, PR close),
+permissions (contents: write for tags and releases), and secrets (the token).
+
+Declare the trigger path so a release fires when a document changes — or on
+dispatch when the version is chosen by a person.
+
+==== Key points
+
+* The release runs as a reusable Action workflow.
+* Triggers, permissions, secrets are the three configuration points.
+* Path triggers tie the release to the document.
+
+=== Unit 8.2 — The aggregate cache and incremental runs
+
+*Video lesson — 10 min*
+
+Aggregation is incremental: a cache remembers the previous state, and a run
+skips repositories whose releases have not changed. The second run is fast
+because it does not redo unchanged work.
+
+The behaviour is observable in the log: unchanged repositories are reported as
+skipped.
+
+==== Key points
+
+* The aggregate cache makes runs incremental.
+* Unchanged repos are skipped — visible in the log.
+* Persist the cache between runs.
+
+=== Unit 8.3 — Proving the loop: push → release → registry → site
+
+*Video lesson — 10 min*
+
+The proof of a publishing programme is a loop that runs without manual
+steps: push the document, the workflow builds and releases it, the aggregate
+picks it up, the site shows it.
+
+Demonstrate the loop, not the parts: change the document, wait for the
+pipeline, verify the registry and the site.
+
+==== Key points
+
+* The proof is the loop, not the parts.
+* No manual steps between push and site.
+* Verify registry and site after the change.
+
+== Knowledge check 8
+
+. *What are the three configuration points of a release workflow?*
++
+* A. triggers, permissions, secrets
+* B. fonts, colours, logos
+* C. pages, margins, headers
+* D. tags, branches, commits
++
+*Answer: A.* Triggers, permissions and secrets.
+
+. *What makes aggregation incremental?*
++
+* A. a cache that skips unchanged repositories
+* B. a smaller file
+* C. a faster network
+* D. deleting old releases
++
+*Answer: A.* The aggregate cache skips unchanged repositories.
+
+. *How do you observe that incremental aggregation worked?*
++
+* A. the log reports unchanged repositories as skipped
+* B. the file size grows
+* C. the time stays the same
+* D. there is no way
++
+*Answer: A.* The log reports the skipped repositories.
+
+. *What does a path trigger do?*
++
+* A. fires the workflow when the document path changes
+* B. deletes old releases
+* C. sets the font
+* D. validates the schema
++
+*Answer: A.* Path triggers tie the workflow to the document's change.
+
+. *What is the proof of a publishing pipeline?*
++
+* A. the full loop runs without manual steps
+* B. the config looks good
+* C. one command works
+* D. a release note
++
+*Answer: A.* The loop push → release → aggregate → site is the proof.
+
+== Lab 8 — Wire the release workflow and prove the loop
+
+*Objective.* Configure the release CI workflow and run the loop end to end.
+
+*Steps.*
+
+. Add the reusable release workflow with triggers, permissions and secrets.
+. Push a document change and watch the pipeline.
+. Persist the aggregate cache and run aggregate twice.
+. Confirm the change reaches the registry and the site.
+
+*Acceptance criteria.*
+
+* workflow green end to end
+* second aggregate run skips unchanged repos
+* the pushed change appears on the site
+

@@ -51,9 +51,10 @@ The programme combines the course on the IHO e-Learning Centre with live online 
 * *Live online sessions* — two sessions per programme (course orientation and closing Q&A), recorded and published with the course.
 * *Labs* — completed in the training sandbox repositories agreed with the TPOC; live IHO content is not used for training without agreement.
 
-Units map unit-by-unit to the MNCA syllabus (certifications/mnca/syllabus.md)
-and metanorma.org/learn lesson content, contextualized to IHO repositories
-(`iho-ohi/S-100-Standard-Development`, `iho-ohi/mn-templates-IHO`).
+The units are the MOTC author track (motc/author/, modules 1–5) — the official
+learning path for MNCA (certifications/mnca/syllabus.md) — contextualized to
+IHO repositories (`iho-ohi/S-100-Standard-Development`,
+`iho-ohi/mn-templates-IHO`).
 
 == Programme structure
 
@@ -190,12 +191,17 @@ Training records are held on the IHO e-Learning Centre (D3).
 == Mapping to sources
 
 |===
-|MNCA syllabus module |Programme 1 module
-|MNCA M1 (orientation/toolchain) |M1, M2
-|MNCA M2/M3/M4 (structure/authoring/bibliography) |M3
-|MNCA M9 (outputs/validation) |M4
-|Publisher-track material (metanorma-release) |M5
+|MOTC author track (source) |Programme 1 module
+|Module 1 — Git version-control concepts |M1
+|Module 2 — GitHub collaboration workflow |M2
+|Module 3 — Metanorma AsciiDoc authoring |M3
+|Module 4 — Automated document generation with GitHub Actions |M4
+|Module 5 — Publication release management |M5
 |===
+
+The remaining author-track modules (6–11: orientation, ModSpec, data-driven,
+localization, legacy conversion, exam rehearsal) are in the MOTC and the MNCA
+learning path but are not part of this IHO delivery.
 
 [[motc-rendering]]
 == MOTC rendering

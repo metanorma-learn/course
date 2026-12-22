@@ -1,0 +1,120 @@
+= MOTC — Developer track — Module 3 — HTML theming: CSS and the theme layer
+
+:duration: 90 min
+:units: 3
+:lab: Lab 3
+:knowledge-check: KC 3
+
+== Module outcomes
+
+* implement the theme layer
+* customize templates and components
+* run the rendering QA checklist
+
+== Units
+
+=== Unit 3.1 — The HTML theme layer
+
+*Video lesson — 10 min*
+
+The theme is the presentation layer: CSS tokens, typography, colours — the
+brand applied to the HTML output without touching the document model.
+
+Tokens over overrides: set design tokens, not ad-hoc declarations.
+
+==== Key points
+
+* Theme = presentation: CSS tokens, typography, colours.
+* Apply the brand in the theme layer.
+* Tokens, not ad-hoc overrides.
+
+=== Unit 3.2 — Templates and components
+
+*Video lesson — 10 min*
+
+Templates and components shape the page: header, footer, TOC, callouts. Theme them the same way — configuration and templates, no product code.
+
+==== Key points
+
+* Templates and components shape the page.
+* Theme via configuration and templates.
+* No product code.
+
+=== Unit 3.3 — Rendering QA checklist
+
+*Video lesson — 10 min*
+
+The rendering QA checklist: covers, headers and footers, bilingual labels,
+stage and doctype styling. Walk it on the corpus; a failed item is a defect
+until it is fixed or justified.
+
+==== Key points
+
+* Covers, headers, footers, labels, stage styling.
+* Walk the checklist on the corpus.
+* A failed item is a defect.
+
+== Knowledge check 3
+
+. *What is the theme layer?*
++
+* A. the presentation: CSS tokens, typography, colours
+* B. the document model
+* C. the release process
+* D. the exam
++
+*Answer: A.* The theme is the presentation layer of the HTML output.
+
+. *What should the theme change?*
++
+* A. design tokens and presentation
+* B. document structure
+* C. validation rules
+* D. the flavor
++
+*Answer: A.* The theme changes presentation only.
+
+. *What belongs on the rendering QA checklist?*
++
+* A. covers, headers/footers, labels, stage styling
+* B. commit messages
+* C. the exam score
+* D. the font license
++
+*Answer: A.* Rendering QA covers cover, headers/footers, labels and stage styling.
+
+. *How is theming delivered?*
++
+* A. configuration and templates, no product code
+* B. a processor plugin
+* C. a flavor gem
+* D. XSLT changes
++
+*Answer: A.* Theme via configuration and templates.
+
+. *When does a checklist item fail?*
++
+* A. it is a defect until fixed or justified
+* B. never
+* C. only on Fridays
+* D. it is ignored
++
+*Answer: A.* A failed item is a defect until it is fixed or justified.
+
+== Lab 3 — Implement the brand in the HTML theme layer
+
+*Objective.* Apply the brand tokens and templates and run the QA checklist.
+
+*Steps.*
+
+. Set the theme tokens (colours, typography) for the brand.
+. Apply a template change (header/footer).
+. Build the corpus and walk the QA checklist.
+. Record any failed item and fix it.
+
+*Acceptance criteria.*
+
+* the theme tokens apply to the corpus
+* the QA checklist is walked and passed
+* no product code changed
+

@@ -13,7 +13,7 @@
 | Tasks | 6 (below) |
 | Scoring | Rubric; the **regeneration delta** (task 5) is the critical gate — the proof of model-drivenness |
 | Prerequisites | MNCA |
-| Validity | TODO (issue #12) |
+| Validity | 2 years |
 
 ## Domains and weightings
 

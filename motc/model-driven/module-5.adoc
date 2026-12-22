@@ -1,0 +1,132 @@
+= MOTC — Model-driven track — Module 5 — metanorma-plugin-lutaml: document integration patterns
+
+:duration: 150 min
+:units: 4
+:lab: Lab 5
+:knowledge-check: KC 5
+
+== Module outcomes
+
+* use the lutaml plugin blocks
+* generate diagrams and tables from a model
+* apply the integration patterns
+
+== Units
+
+=== Unit 5.1 — The plugin: blocks that generate content from a model
+
+*Video lesson — 10 min*
+
+`metanorma-plugin-lutaml` connects a document to a model: blocks in the
+document declare what to generate from the model — a diagram, a table, a
+definition — and the build fills them in.
+
+==== Key points
+
+* The plugin connects a document to a model.
+* Blocks declare what is generated.
+* The build fills them.
+
+=== Unit 5.2 — Diagram generation
+
+*Video lesson — 10 min*
+
+A diagram block takes a model query and renders the diagram: the UML view of
+the queried entities. Change the model; rebuild; the diagram follows.
+
+==== Key points
+
+* A diagram block renders a model query.
+* Change the model, rebuild, the diagram follows.
+
+=== Unit 5.3 — Table generation
+
+*Video lesson — 10 min*
+
+A table block renders model entities as a table: one row per entity, the
+columns from its attributes. Table and model stay in step through regeneration.
+
+==== Key points
+
+* A table block renders entities as rows.
+* Columns come from attributes.
+* Regeneration keeps table and model in step.
+
+=== Unit 5.4 — Document integration patterns
+
+*Video lesson — 10 min*
+
+The integration pattern: the document's prose is authored, the generated
+parts are declared; both share the same clause structure. Text cites the
+generated entities by anchor; the model provides the content they describe.
+
+==== Key points
+
+* Prose authored, generated parts declared.
+* Text cites generated entities by anchor.
+* One clause structure for both.
+
+== Knowledge check 5
+
+. *What does metanorma-plugin-lutaml do?*
++
+* A. connects a document to a model and generates content from it
+* B. renders fonts
+* C. publishes releases
+* D. runs the registry
++
+*Answer: A.* The plugin integrates model-driven content into a document.
+
+. *What does a diagram block render?*
++
+* A. a UML view of the queried entities
+* B. a font list
+* C. a release history
+* D. a table of contents
++
+*Answer: A.* A diagram block renders the queried entities.
+
+. *What determines a generated table's columns?*
++
+* A. the model entities' attributes
+* B. the flavor
+* C. the page size
+* D. the reviewer
++
+*Answer: A.* The entity attributes become the table columns.
+
+. *What happens to generated content when the model changes?*
++
+* A. it is regenerated on rebuild
+* B. it stays fixed
+* C. it is deleted
+* D. it becomes a footnote
++
+*Answer: A.* Generated content regenerates from the model.
+
+. *In the integration pattern, what is authored and what is declared?*
++
+* A. prose is authored, generated parts are declared
+* B. everything is hand-written
+* C. everything is generated
+* D. nothing is authored
++
+*Answer: A.* Prose is authored; generated parts are declared as blocks.
+
+== Lab 5 — Generate diagrams and tables with the lutaml plugin
+
+*Objective.* Wire the plugin into the fixture document and generate content from the model.
+
+*Steps.*
+
+. Add a diagram block and a table block querying the fixture model.
+. Build and inspect the generated content.
+. Reference a generated entity from the prose.
+. Change the model and rebuild; verify the change propagates.
+
+*Acceptance criteria.*
+
+* diagram and table are generated from the model
+* the prose references the generated entity
+* the model change propagates on rebuild
+

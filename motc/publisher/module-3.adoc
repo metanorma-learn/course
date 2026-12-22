@@ -1,0 +1,133 @@
+= MOTC — Publisher track — Module 3 — Identifiers and slug strategies
+
+:duration: 60 min
+:units: 3
+:lab: Lab 3
+:knowledge-check: KC 3
+
+== Module outcomes
+
+* explain how the document identifier reaches the release
+* configure slug strategies, including the version strategy
+* handle a non-default publisher document
+
+== Units
+
+=== Unit 3.1 — Identifiers in the bibliographic record
+
+*Video lesson — 8 min*
+
+The document identifier is not typed on the release: it comes from the
+bibliographic record — the metadata compiled from the document header (docnumber,
+part, edition, date). That metadata is written to the RXL and travels into the
+release.
+
+The publisher's job is to keep the identifier correct at the source: the header
+drives everything downstream — tag names, registry entries, citations.
+
+==== Key points
+
+* The identifier comes from the document header, via the compiled metadata.
+* RXL is the metadata record the release carries.
+* Fix the identifier at the source, not in the release.
+
+=== Unit 3.2 — Slug strategies: default and the version strategy
+
+*Video lesson — 8 min*
+
+A *slug strategy* turns the document identifier into tag and release names.
+The default strategy covers the ordinary case: one document per identifier.
+
+The `version` strategy is for documents whose identifier alone does not
+identify the release: it adds the version component to the slug across
+channels. The strategy is configured per repository; the name of the resulting
+tag is the visible proof that the strategy is right.
+
+==== Key points
+
+* A slug strategy turns the identifier into tag/release names.
+* The default strategy covers one document per identifier.
+* Use the `version` strategy for versioned publisher documents.
+
+=== Unit 3.3 — Non-default publisher documents
+
+*Video lesson — 8 min*
+
+Occasionally a repository carries a document that does not follow the house
+convention — an internal report, a translated edition, a second publisher's
+document. It gets its own routing rule and its own slug strategy: the rule
+names it, and the strategy makes its tag take the right shape.
+
+The test is the tag name: if it conforms to the strategy, the identifier was
+configured right.
+
+==== Key points
+
+* Non-default documents get their own rule and strategy.
+* The tag name is the observable proof the identifier is right.
+* One wrong tag fails the critical gate.
+
+== Knowledge check 3
+
+. *Where does a release's document identifier come from?*
++
+* A. the tag name typed by the release manager
+* B. the bibliographic record compiled from the document header
+* C. the repository name
+* D. the release notes
++
+*Answer: B.* The identifier comes from the metadata (RXL) compiled from the document header.
+
+. *What does a slug strategy do?*
++
+* A. turns the document identifier into tag and release names
+* B. sets the PDF filename
+* C. chooses the flavor
+* D. sets the document language
++
+*Answer: A.* The slug strategy derives the tag and release names from the identifier.
+
+. *When do you use the version strategy?*
++
+* A. every time
+* B. when the identifier alone does not identify the release — a versioned publisher document
+* C. never
+* D. for internal drafts only
++
+*Answer: B.* The version strategy adds the version component for versioned publisher documents.
+
+. *What proves the identifier and slug strategy are configured right?*
++
+* A. the release tag name conforms to the strategy
+* B. the PDF builds
+* C. the commit is signed
+* D. the branch name
++
+*Answer: A.* The conformance of the tag name to the slug strategy is the observable proof.
+
+. *Where is a repository's slug strategy configured?*
++
+* A. in the document body
+* B. in the release configuration
+* C. in the README
+* D. in the commit message
++
+*Answer: B.* The release configuration of the repository holds the routing and slug rules.
+
+== Lab 3 — Configure slug strategies and verify the tag names
+
+*Objective.* Configure identifier-derived tag names for default and versioned documents.
+
+*Steps.*
+
+. Configure a slug strategy for the fixture repository.
+. Add a non-default publisher document and give it the version strategy.
+. Run the release; read the tag names.
+. Compare the tag names with the strategy and fix the configuration until they conform.
+
+*Acceptance criteria.*
+
+* tag names conform to the configured slug strategies
+* the non-default document carries its version strategy
+* the run is green
+

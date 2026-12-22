@@ -164,16 +164,18 @@ live inside `course` until a separate repository is justified.
 * Visibility: all `metanorma-learn` repositories are private; nothing becomes
   public without an explicit owner decision.
 
-== Current state (2026-12-22) and roadmap
+== Current state (2026-12-22)
 
-Have: MOTC author and editorial tracks; MNC MNCA kit and the four credential
-blueprints; the IHO delivery spec and programme outlines.
+Have: MOTC tracks — author (11 modules), editorial (7), publisher (9),
+model-driven (7), developer (7); `manifest.json` and `capability-map.yml`
+(4 credentials); the MNCA certification artifacts (blueprint, handbook, exam
+tasks, practice set, cram sheet) and the other credential blueprints;
+credentials (Open Badges 3.0 definition, registry schema); instructor kit and
+RC- trainer; versioning, governance and records policies; the labs model; the
+IHO delivery rendering; learn-site (self-serve site, practice engine).
 
-. Capability map (MOTC ↔ MNC blueprint); grow the author track to the full
-  MNCA syllabus.
-. Self-serve v0: site from MOTC (learning paths, knowledge checks, progress,
-  completion certificate); labs and Actions graders.
-. Certification v1: candidate handbook, MNCA exam tasks and rubric, exam
-  delivery, Open Badges 3.0 issuance and registry.
-. Instructor-led v1: author-track instructor kit, RC- trainer, pilot bootcamp.
-. Scale: remaining credentials and tracks; CIE delivery (#15); IHO production.
+Next:
+
+. Labs fixtures and automated graders (issue #20).
+. CIE delivery (issue #15); IHO production.
+. Publish learn-site once visibility is decided.

@@ -1,0 +1,105 @@
+= MOTC — Developer track — Module 4 — Presentation assets and i18n dictionaries
+
+:duration: 60 min
+:units: 2
+:lab: Lab 4
+:knowledge-check: KC 4
+
+== Module outcomes
+
+* package presentation assets
+* write i18n dictionaries for a taste
+
+== Units
+
+=== Unit 4.1 — Presentation assets: covers, notices
+
+*Video lesson — 10 min*
+
+A taste carries the organisation's presentation assets: the cover image,
+notices, logos, the copyright block. Assets are configured in the package and
+followed through the build.
+
+==== Key points
+
+* Assets: cover, notices, logos, copyright block.
+* Assets live in the taste package.
+* The build follows the configured asset.
+
+=== Unit 4.2 — i18n dictionaries
+
+*Video lesson — 10 min*
+
+A taste localizes the organization's own labels: the i18n dictionary maps a
+label key to the organization's wording and language. The dictionary is data:
+add a key, not a code branch.
+
+==== Key points
+
+* i18n dictionaries map label keys to the organization's wording.
+* Add keys; do not code.
+
+== Knowledge check 4
+
+. *What presentation assets does a taste carry?*
++
+* A. covers, notices, logos, copyright block
+* B. fonts only
+* C. exam tasks
+* D. release channels
++
+*Answer: A.* Covers, notices, logos and the copyright block are presentation assets.
+
+. *What is an i18n dictionary in a taste?*
++
+* A. the mapping of label keys to localized wording
+* B. a font file
+* C. a template
+* D. a release
++
+*Answer: A.* It maps label keys to the organization's localized wording.
+
+. *How should a label be customized?*
++
+* A. add a dictionary key
+* B. branch the code
+* C. edit the flavor
+* D. change the document
++
+*Answer: A.* Add keys to the i18n dictionary — data, not code.
+
+. *Where are presentation assets configured?*
++
+* A. in the taste package
+* B. in each document body
+* C. in the exam
+* D. in the registry
++
+*Answer: A.* Assets belong to the taste package.
+
+. *What happens when a locale has a dictionary entry?*
++
+* A. its labels render in the localized wording
+* B. the document is deleted
+* C. the theme changes color
+* D. nothing
++
+*Answer: A.* Localized labels follow the dictionary.
+
+== Lab 4 — Add presentation assets and an i18n dictionary
+
+*Objective.* Package the cover/notice assets and a localized label dictionary.
+
+*Steps.*
+
+. Configure the cover image and a notice asset in the taste.
+. Add an i18n dictionary entry for one label in the second language.
+. Build; verify the asset and localized label.
+. Check the label in both languages.
+
+*Acceptance criteria.*
+
+* assets configured and rendered
+* the localized label resolves from the dictionary
+* the build is green
+

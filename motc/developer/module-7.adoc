@@ -1,0 +1,120 @@
+= MOTC — Developer track — Module 7 — Rehearsal: full 6-task mock
+
+:duration: 60 min
+:units: 3
+:lab: Lab 7
+:knowledge-check: KC 7
+
+== Module outcomes
+
+* rehearse the 6 MNCD exam tasks
+* explain the critical gates
+* self-score against the rubric
+
+== Units
+
+=== Unit 7.1 — The 6 exam tasks
+
+*Video lesson — 10 min*
+
+The MNCD exam has 6 tasks on a brand brief and fixture corpus: decision
+memo (critical); TasteConfig; theme; Fontist manifest; apply and QA
+(critical); package and version.
+
+==== Key points
+
+* 6 tasks on a brand brief + corpus.
+* Decision memo and QA are critical.
+* Each task names its artifacts.
+
+=== Unit 7.2 — The critical gates
+
+*Video lesson — 10 min*
+
+Two critical gates: the rendering QA is green across the corpus, and the
+product-code diff is empty — objective proof the work stayed on the extension
+surface.
+
+==== Key points
+
+* Critical: rendering QA green across the corpus.
+* Critical: product-code diff is empty.
+* Critical failure fails the attempt.
+
+=== Unit 7.3 — Self-score against the rubric
+
+*Video lesson — 10 min*
+
+Score the artifacts: critical gates first, then the points (≥80%). The lost
+points are the revision list before booking.
+
+==== Key points
+
+* Critical gates first, then points.
+* ≥80% threshold.
+* Lost points = revision list.
+
+== Knowledge check 7
+
+. *How many tasks does the MNCD exam have?*
++
+* A. 6
+* B. 7
+* C. 8
+* D. 5
++
+*Answer: A.* The MNCD exam has 6 tasks.
+
+. *Which is a critical gate for MNCD?*
++
+* A. rendering QA green across the corpus
+* B. PDF page count
+* C. the exam score
+* D. commit signing
++
+*Answer: A.* Rendering QA green across the corpus is critical.
+
+. *Which other gate is critical for MNCD?*
++
+* A. the product-code diff is empty
+* B. the cover image
+* C. the release tag
+* D. the page color
++
+*Answer: A.* An empty product-code diff proves the work stayed on the extension surface.
+
+. *How is MNCD scored?*
++
+* A. all critical gates and at least 80% of points
+* B. any task
+* C. 50% of points
+* D. reviewer opinion
++
+*Answer: A.* All critical gates plus 80% of points.
+
+. *What is the MNCD exam fixture?*
++
+* A. a brand brief and a fixture corpus
+* B. a .qea model
+* C. a DOCX only
+* D. a registry
++
+*Answer: A.* The fixture is a brand brief and a fixture corpus.
+
+== Lab 7 — Full MNCD mock exam
+
+*Objective.* Complete the 6 MNCD tasks under the clock and self-score.
+
+*Steps.*
+
+. In the fixture corpus, create your working branch.
+. Complete the 6 tasks under the time limit.
+. Stop at the clock; push the branch.
+. Score the artifacts against the rubric, critical gates first.
+
+*Acceptance criteria.*
+
+* the 6 tasks attempted in the time limit
+* the product-code diff is empty
+* a self-score with the revision list
+

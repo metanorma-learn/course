@@ -2,8 +2,8 @@
 
 Free on-ramp (AWS Skill Builder pattern). Domain-scored diagnostics: each item
 maps to a blueprint domain; review mode shows the answer + per-option
-explanation immediately; timed mode simulates the gate. A full 30-item mock
-(timed, domain-scored) ships alongside — see TODOs in the README.
+explanation immediately; the timed mock (30 min, domain-scored) runs on the
+learn-site practice page.
 
 ## D1 — Fundamentals, toolchain & collaboration
 

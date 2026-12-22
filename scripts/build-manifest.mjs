@@ -11,8 +11,14 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outArg = process.argv.indexOf('--out');
 const outFile = outArg > 0 ? process.argv[outArg + 1] : join(root, 'manifest.json');
 
-const TRACK_TITLES = { author: 'Author track', editorial: 'Editorial track' };
-const TRACK_ORDER = ['author', 'editorial'];
+const TRACK_TITLES = {
+  author: 'Author track',
+  editorial: 'Editorial track',
+  publisher: 'Publisher track',
+  'model-driven': 'Model-driven track',
+  developer: 'Developer track',
+};
+const TRACK_ORDER = Object.keys(TRACK_TITLES);
 
 const num = (s) => Number(String(s).trim().split(/\s+/)[0]);
 
