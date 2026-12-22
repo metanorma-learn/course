@@ -76,7 +76,7 @@ live inside `course` until a separate repository is justified.
 * `motc/<track>/module-N.adoc` — module content: unit lesson texts (one video
   lesson per unit), a knowledge check (5 items, per-option explanations) and
   a lab.
-* Tracks today: `author` (Programme 1 rendering) and `editorial` (Programme 2).
+* Tracks: `author` (MNCA — 11 modules), `editorial` (IHO Programme 2 delivery — 7), `publisher` (MNCP — 9), `model-driven` (MNCM — 7), `developer` (MNCD — 7). The editorial track is delivery-specific and is not mapped to an MNC credential.
 * A *capability map* links the MNC blueprint domains to MOTC units, so
   practice diagnostics can point back to the units to revise.
 * Units carry stable IDs (`motc/<track>/<module>.<unit>`) that deliveries and
