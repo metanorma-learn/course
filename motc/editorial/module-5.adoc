@@ -7,17 +7,17 @@
 
 == Module outcomes
 
-* author IHO-style tables: headers, spanning, footnotes, cell styles;
+* author standard table shapes: headers, spanning, footnotes, cell styles;
 * place and caption figures correctly;
 * generate repeating tables from YAML with yaml2text.
 
 == Units
 
-=== Unit 5.1 — Table anatomy: headers, spanning, footnotes, styles that IHO documents use
+=== Unit 5.1 — Table anatomy: headers, spanning, footnotes, styles that publications use
 
 *Video lesson — 10 min*
 
-An IHO table is an AsciiDoc delimited block, declared with its columns and its
+A table is an AsciiDoc delimited block, declared with its columns and its
 anchor:
 
 ----
@@ -135,7 +135,7 @@ Edit the data, then rebuild — not the rendered table.
 +
 *Answer: B.* The caption supplies the figure number; the anchor gives identity.
 
-. *A table repeats one structure for many rows. What is the IHO way?*
+. *A table repeats one structure for many rows. What is the standard way?*
 +
 * A. copy-paste the rows
 * B. yaml2text from a YAML data file
@@ -155,7 +155,7 @@ Edit the data, then rebuild — not the rendered table.
 
 == Lab 5 — Author the seeded table set in the working repo
 
-*Objective.* Author the standard table shapes an IHO PS uses.
+*Objective.* Author the standard table shapes a Product Specification uses.
 
 *Steps.*
 

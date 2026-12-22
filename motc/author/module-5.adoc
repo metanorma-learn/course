@@ -7,21 +7,21 @@
 
 == Module outcomes
 
-* explain what a publication release is for an IHO document on GitHub;
+* explain what a publication release is for a Metanorma document on GitHub;
 * run the metanorma-release workflow: inputs, version selection, gates;
 * apply the versioning policy: editions, amendments, and what never changes;
 * verify a release before publishing.
 
 == Units
 
-=== Unit 5.1 — Release management on GitHub: tags, releases, and what "publication" means for IHO documents
+=== Unit 5.1 — Release management on GitHub: tags, releases, and what "publication" means for standards documents
 
 *Video lesson — 7 min*
 
 A *tag* marks a point in the history: the exact sources of an edition. A GitHub
 *release* attaches the built outputs (HTML, PDF, XML, RXL) to a tag, with notes.
 
-For an IHO document, a release is the *publication*: the edition the world sees,
+For a Metanorma document, a release is the *publication*: the edition the world sees,
 reproducible from its tag. The release carries the compiled outputs — not the
 sources alone.
 
@@ -63,7 +63,7 @@ and read its result.
 
 *Video lesson — 7 min*
 
-An IHO publication has an edition (e.g. 6.3.0) and amendments. The version tells
+A standards publication has an edition (e.g. 6.3.0) and amendments. The version tells
 readers which document they hold.
 
 Rules that never change:

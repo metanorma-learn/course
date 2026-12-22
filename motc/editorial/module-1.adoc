@@ -9,7 +9,7 @@
 
 * read the deliverable development manual as the editing contract for a Product Specification;
 * map the manual's document elements to Metanorma structure;
-* explain what the IHO flavor adds to a document.
+* explain what the flavor adds to a document.
 
 == Units
 
@@ -17,8 +17,8 @@
 
 *Video lesson — 8 min*
 
-The IHO deliverable development manual is the contract between the editor and
-the published document: it defines the document elements an IHO publication
+The deliverable development manual is the contract between the editor and
+the published document: it defines the document elements a publication
 must have and how they are written.
 
 The manual moves from principles to elements to workflow:
@@ -44,15 +44,15 @@ Metanorma expresses it.
 * Guidance text has a defined set of types: NOTE, Example, Editorial Note,
   Table note, Footnote.
 
-=== Unit 1.2 — The IHO flavor: what `:mn-document-class: iho` adds (labels, branding, document types)
+=== Unit 1.2 — The flavor: what `:mn-document-class:` adds (labels, branding, document types)
 
 *Video lesson — 7 min*
 
-An IHO document is a Metanorma document with the IHO flavor:
-`:mn-document-class: iho` in the header.
+A document is a Metanorma document with a flavor, selected by
+`:mn-document-class:` in the header.
 
-The flavor supplies what an IHO publication carries by convention: the cover
-and branding, the IHO labels (Foreword, Introduction, Terms and definitions),
+The flavor supplies what a publication carries by convention: the cover
+and branding, the labels (Foreword, Introduction, Terms and definitions),
 the document types (standard, specification, guide), the PDF template, and the
 generated parts — document history, contents, bibliography.
 
@@ -62,13 +62,13 @@ flavor generates them, so that every document reads the same.
 
 ==== Key points
 
-* `:mn-document-class: iho` selects the IHO flavor.
+* `:mn-document-class:` selects the flavor.
 * The flavor supplies labels, branding, document types and generated parts.
 * Write the content; never hand-type numbering or reference text.
 
 == Knowledge check 1
 
-. *Which part of the manual defines the element types an IHO publication uses?*
+. *Which part of the manual defines the element types a publication uses?*
 +
 * A. the principles
 * B. the structure of document elements
@@ -78,7 +78,7 @@ flavor generates them, so that every document reads the same.
 *Answer: B.* The manual's "Structure of document elements" section defines
 version, references, terms, guidance text and cross-references.
 
-. *Which header attribute selects the IHO flavor?*
+. *Which header attribute selects the flavor?*
 +
 * A. `:docnumber:`
 * B. `:edition:`
@@ -119,7 +119,7 @@ collaboration, automated publication, validation and handover.
 
 == Lab 1 — Annotate a real PS against the manual's element checklist
 
-*Objective.* Read a real IHO Product Specification against the manual.
+*Objective.* Read a real Product Specification against the manual.
 
 *Steps.*
 

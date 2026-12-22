@@ -7,7 +7,7 @@
 
 == Module outcomes
 
-* read and complete a Metanorma document header for an IHO document;
+* read and complete a Metanorma document header for a Metanorma document;
 * write sections, clauses, anchors and cross-references;
 * author tables, figures and formulas;
 * author terms and definitions entries;
@@ -15,14 +15,14 @@
 
 == Units
 
-=== Unit 3.1 — Document header anatomy: identifier, docnumber, edition, language, flavor attributes (IHO examples)
+=== Unit 3.1 — Document header anatomy: identifier, docnumber, edition, language, flavor attributes (examples)
 
 *Video lesson — 8 min*
 
 Every Metanorma document opens with a header: the title line (`= …`) and a block
 of attributes that identify the document.
 
-An IHO document header carries:
+A document header carries:
 
 ----
 = IHO Standards for Hydrographic Surveys
@@ -39,15 +39,15 @@ An IHO document header carries:
 ----
 
 The identifier (`series` + `docnumber`), edition and dates go into the document
-bibliography automatically. `:mn-document-class: iho` selects the IHO flavor —
-the branding, labels and document elements an IHO publication uses. The
+bibliography automatically. `:mn-document-class: iho` selects the flavor —
+the branding, labels and document elements that flavor's publications use. The
 `:mn-output-extensions:` line lists the outputs the build produces.
 
 ==== Key points
 
 * The header is the title line plus the attribute block; attributes identify the
   document (identifier, edition, language, status).
-* `:mn-document-class: iho` selects the IHO flavor.
+* `:mn-document-class:` selects the flavor (e.g. `iho`).
 * Some attributes produce the cover and the bibliographic record — fill them in,
   don't duplicate them in text.
 
@@ -165,8 +165,8 @@ Relaton, given an identifier.
 
 In text: `<<iso19115>>` cites the entry. Mark the bibliography normative or
 informative, and use an in-text citation (or a footnote) for anything you quote.
-An IHO family document can be cited by its identifier — S-100, S-44, S-102 —
-and Relaton finds the bibliographic record.
+A document in a family of standards can be cited by its identifier — e.g. the
+IHO S-100 family (S-100, S-102, S-44) — and Relaton finds the bibliographic record.
 
 ==== Key points
 
@@ -176,7 +176,7 @@ and Relaton finds the bibliographic record.
 
 == Knowledge check 3
 
-. *Which header attribute selects the IHO document flavor?*
+. *Which header attribute selects the document flavor?*
 +
 * A. `:docnumber:`
 * B. `:mn-document-class: iho`
@@ -224,7 +224,7 @@ date.
 *Answer: A.* Bibliography entries carry the document identifier, and Relaton
 resolves the bibliographic record.
 
-== Lab 3a — Complete an IHO document header
+== Lab 3a — Complete a Metanorma document header
 
 *Objective.* Fill in the document header of the training fixture so that the
 document identifies itself and builds.
@@ -236,7 +236,7 @@ document identifies itself and builds.
   `:edition:`, `:language:`, `:published-date:`, `:status:`, `:committee:`,
   `:mn-document-class: iho`.
 . Run the build; fix any missing-attribute errors.
-. Compare the rendered cover and bibliographic block with the IHO publication it
+. Compare the rendered cover and bibliographic block with the publication it
   models.
 
 *Acceptance criteria.*

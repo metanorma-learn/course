@@ -9,7 +9,7 @@
 
 * explain why document work uses version control, and what a repository, commit,
   branch and working tree are;
-* identify what lives in an IHO document repository and where the sources are;
+* identify what lives in a Metanorma document repository and where the sources are;
 * create a branch for a unit of document work;
 * write a commit with a clear message and a reviewable scope.
 
@@ -40,14 +40,14 @@ and a review.
 * Branch — an isolated line of work.
 * Your edits happen in the working tree; `git status` shows what has changed.
 
-=== Unit 1.2 — Cloning and the working tree: what lives in an IHO document repo
+=== Unit 1.2 — Cloning and the working tree: what lives in a Metanorma document repo
 
 *Video lesson — 6 min*
 
 To work on a document you *clone* the repository: this copies the project and its
 history to your machine. From there you edit files in the working tree.
 
-An IHO document repository built with Metanorma has a predictable shape:
+A Metanorma document repository built with Metanorma has a predictable shape:
 
 * `sources/` — the AsciiDoc sources: the document entry file (`document.adoc`), the
   section files it includes, and the images.
@@ -124,7 +124,7 @@ Before committing, review what you are about to commit: `git status`, then
 *Answer: B.* A commit records a snapshot of the whole project together with its
 message, author and time; a branch is only a pointer to a commit.
 
-. *Which directory holds the AsciiDoc sources of an IHO document repository?*
+. *Which directory holds the AsciiDoc sources of a Metanorma document repository?*
 +
 * A. `build/`
 * B. `outputs/`
@@ -162,15 +162,15 @@ separate from the document until it has been reviewed.
 +
 *Answer: C.* Stage files explicitly by path; never stage everything blindly.
 
-== Lab 1 — Clone an IHO template repo, branch, and commit a text edit
+== Lab 1 — Clone a Metanorma template repo, branch, and commit a text edit
 
-*Objective.* Work through the change cycle on a sandbox copy of an IHO document:
+*Objective.* Work through the change cycle on a sandbox copy of a Metanorma document:
 clone → branch → edit → commit.
 
 *Steps.*
 
-. Clone an IHO template repository (the training sandbox agreed with the TPOC;
-  in the reference environment, `iho-ohi/mn-templates-IHO`).
+. Clone the training template repository (the trainer names the repository for
+  your session).
 . Create a branch: `git switch -c training/<your-name>-first-edit`.
 . Make one small, correct text edit in a source file under `sources/`.
 . Check what changed: `git status`, then `git diff`.

@@ -14,7 +14,7 @@
 
 == Units
 
-=== Unit 2.1 — Clauses and levels: numbering conventions, anchors, and why IHO identities never renumber
+=== Unit 2.1 — Clauses and levels: numbering conventions, anchors, and why document identities never renumber
 
 *Video lesson — 8 min*
 
@@ -30,7 +30,7 @@ Consequences:
   identity, but the number moves;
 * renaming an anchor breaks every reference to it, in this document and in
   others;
-* IHO identities never renumber: a clause number, once published, is history —
+* Document identities never renumber: a clause number, once published, is history —
   a correction adds or supersedes, it does not reorder.
 
 ==== Key points
@@ -43,7 +43,7 @@ Consequences:
 
 *Video lesson — 8 min*
 
-Every IHO publication opens with parts whose text is largely fixed: the
+Every standards publication opens with parts whose text is largely fixed: the
 foreword, the introduction, and the scope.
 
 *Boilerplate* is text the flavor generates from the document's metadata
@@ -88,7 +88,7 @@ required, write it as a requirement clause, not as a note.
 
 *Video lesson — 8 min*
 
-An IHO document changes by editions and amendments. An amendment says what
+A standards document changes by editions and amendments. An amendment says what
 changed and where:
 
 * the change itself is carried in the source and documented in the document

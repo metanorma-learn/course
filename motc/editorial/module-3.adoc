@@ -40,7 +40,7 @@ from them.
 
 *Video lesson — 7 min*
 
-A term's source is a document: a standard, a guide, an IHO publication.
+A term's source is a document: a standard, a guide, a publication.
 The source is given as a citation to the document — not as prose.
 
 Rules:
