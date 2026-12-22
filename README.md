@@ -17,7 +17,7 @@ doctrine, portfolio, specialty tier, supersession of the 2024 drafts (#1–#6).
 |---|---|
 | `motc/` | MOTC — the course content: `author/`, `editorial/`, `publisher/`, `model-driven/`, `developer/` tracks |
 | `certifications/` | MNC — blueprints, handbook, exam tasks, practice sets, cram sheets per credential |
-| `deliveries/` | Delivery renderings: `iho/` programme outlines and delivery spec |
+| `deliveries/` | Delivery renderings: `iho/` (IHO) and `cie/` (CIE) programme outlines, modules and specs |
 | `credentials/` | Open Badges 3.0 achievement definitions, registry schema |
 | `instructor-kit/` | Instructor-led bootcamp, answer key, RC- trainer programme |
 | `labs/` | Lab model and fixtures |
