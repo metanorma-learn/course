@@ -1,0 +1,177 @@
+= Programme 1 — Module 2 — GitHub collaboration workflow
+
+:duration: 90 min
+:units: 4
+:lab: Lab 2
+:knowledge-check: KC 2
+
+== Module outcomes
+
+* open a pull request that describes the change and its reason;
+* request, give and address review comments;
+* read the CI checks on a pull request and understand what a green build means;
+* merge a reviewed change and keep `main` releasable.
+
+== Units
+
+=== Unit 2.1 — Pull requests: opening, describing, scoping a document change
+
+*Video lesson — 7 min*
+
+A pull request (PR) proposes that a branch be merged into `main`. It is where a
+document change is discussed and reviewed.
+
+A good PR is small and says three things: *what* changed, *why*, and *how it was
+checked* (a link to the clause, the issue it closes, the build). Describe the
+change in the title in the same style as a commit message. Link the request or
+issue it answers.
+
+Keep one concern per PR: a reviewer should be able to read the diff in one
+sitting. A correction, a new clause and a typo sweep are three PRs.
+
+==== Key points
+
+* A PR proposes a branch for merge and is the review record.
+* Say what changed, why, and how it was checked.
+* One concern per PR; small diffs get better reviews.
+
+=== Unit 2.2 — Reviews: requesting, giving, and addressing review comments
+
+*Video lesson — 7 min*
+
+Review is a conversation on the diff. The reviewer comments on lines; the author
+answers and pushes the changes (the PR updates automatically).
+
+*Author:* request a review from the right people (e.g. the document's editors);
+answer every comment — fix it, discuss it, or explain why not; mark threads
+resolved after the change is made.
+
+*Reviewer:* comment on the change, not the person; be specific (quote the clause
+or the fix); separate required changes from suggestions.
+
+Every comment is resolved before merge — by the change or by agreement.
+
+==== Key points
+
+* Review happens on the diff; the author answers in the same thread.
+* "Addressing a comment" = push a new commit that resolves it.
+* Resolve every thread before merging.
+
+=== Unit 2.3 — CI on PRs: what a green build means; required checks in iho-ohi
+
+*Video lesson — 7 min*
+
+Every IHO document repository runs a build for every pull request: the
+GitHub Actions workflow compiles the sources to XML, HTML and PDF, and runs the
+validation.
+
+On a PR, the checks page shows each job's status. *Green* means the workflow ran
+to completion without errors — the document still builds. *Red* means the build
+failed; the log says where. On the path to `main`, some checks are *required*: a
+PR cannot be merged until they pass.
+
+A green build does not mean the change is correct — it means the document is
+still a valid document. The review checks the meaning; the build checks the
+structure.
+
+==== Key points
+
+* CI builds every PR; the log is the first place to look when something fails.
+* Required checks gate the merge button on `main`.
+* Green = valid document, not = correct change: both review and CI are needed.
+
+=== Unit 2.4 — Merging: squash vs merge; keeping main releasable
+
+*Video lesson — 7 min*
+
+When the review is approved and the checks are green, the PR is merged. Three
+merge styles change the history:
+
+* *Merge commit* — keeps every commit of the branch and adds a merge commit.
+* *Squash* — collapses the branch's commits into one commit on `main`.
+* *Rebase merge* — replays the branch's commits one by one on `main` without a
+  merge commit (linear history).
+
+The repository's convention decides. Whatever the style: after merge, `main`
+must still build and be releasable. Delete the merged branch, and open a fresh
+branch for the next change.
+
+==== Key points
+
+* Merge only when the review is approved and the checks are green.
+* Learn the repository's merge convention (merge commit / squash / rebase).
+* After merge, `main` remains releasable; delete the done branch.
+
+== Knowledge check 2
+
+. *What does a pull request propose?*
++
+* A. a new repository
+* B. that a branch be merged into the target branch, and serves as the review record
+* C. a change of repository settings
+* D. a release of the document
++
+*Answer: B.* A PR proposes the merge of a branch and is where the change is reviewed.
+
+. *A review comment asks you to reword a clause. What do you do?*
++
+* A. reply "ok" and merge the PR
+* B. answer in the thread, push the change as a new commit, and resolve the thread
+* C. open a new pull request
+* D. close the pull request
++
+*Answer: B.* The author addresses the comment in the thread with a commit, then
+resolves it.
+
+. *The CI build on a pull request is green. What does that tell you?*
++
+* A. the change is correct
+* B. the document is still valid and builds — not that the change is correct
+* C. the reviewer has approved
+* D. the document has been published
++
+*Answer: B.* The build validates structure and references; the content is the
+reviewer's job.
+
+. *What is a required check in iho-ohi?*
++
+* A. a check that runs after merge
+* B. a CI check that must pass before the pull request can be merged
+* C. the reviewer's approval
+* D. the branch name convention
++
+*Answer: B.* A required status check gates merging into the protected branch.
+
+. *Which statement about merge styles is true?*
++
+* A. squash keeps one commit per branch on `main`
+* B. rebase merge always creates a merge commit
+* C. merge commit collapses the branch into one commit
+* D. merge styles do not affect history
++
+*Answer: A.* Squash collapses the branch's commits into one; rebase merge keeps
+them individually in a linear history; merge commit adds a merge commit.
+
+== Lab 2 — Open a PR from Lab 1's branch against the template repo
+
+*Objective.* Carry a change through the GitHub review path: push the branch and
+open a pull request.
+
+*Steps.*
+
+. Push the branch from Lab 1: `git push -u origin training/<your-name>-first-edit`.
+. Open a pull request against `main` of the template repository.
+. Write the title in the conventional style and a description: what changed,
+  why, and how it was checked (link the clause or issue).
+. Observe the checks: open the Checks tab; wait for the CI build; open the log
+  if it fails and fix the branch if needed.
+. Address one review comment (the trainer will comment on the PR) and resolve
+  the thread.
+. Once green, merge using the repository's merge convention.
+
+*Acceptance criteria.*
+
+* a PR that describes the change, its reason and its check;
+* CI green on the PR;
+* one review comment addressed and resolved;
+* merged, and the branch deleted.

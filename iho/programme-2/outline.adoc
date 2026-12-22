@@ -73,6 +73,12 @@ The programme combines the course on the IHO e-Learning Centre with live online 
 
 == Modules, units and labs
 
+The lesson texts, knowledge checks and labs for each module are in
+link:module-1.adoc[Module 1], link:module-2.adoc[Module 2],
+link:module-3.adoc[Module 3], link:module-4.adoc[Module 4],
+link:module-5.adoc[Module 5], link:module-6.adoc[Module 6],
+link:module-7.adoc[Module 7].
+
 === Module 1 — The deliverable development manual as the editing contract (~60 min)
 [cols="2,1,1"]
 |===

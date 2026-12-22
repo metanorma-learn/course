@@ -1,0 +1,182 @@
+= Programme 2 — Module 2 — Clause structure and document elements
+
+:duration: 90 min
+:units: 4
+:lab: Lab 2
+:knowledge-check: KC 2
+
+== Module outcomes
+
+* structure clauses at the correct level with stable anchors;
+* edit foreword, introduction and scope boilerplate safely;
+* choose correctly between notes, examples and admonitions;
+* express amendments and change marks the way the manual requires.
+
+== Units
+
+=== Unit 2.1 — Clauses and levels: numbering conventions, anchors, and why IHO identities never renumber
+
+*Video lesson — 8 min*
+
+A clause is an AsciiDoc heading; its number is generated from its level: `==`
+gives the clause level, `===` the subclause, and so on. The editor writes the
+title only.
+
+Anchors (`[[sec-depth]]`, `[[tbl-4]]`) are the clause's identity. A
+cross-reference resolves to the anchor, and readers follow the anchor.
+Consequences:
+
+* a wrong heading level renumbers every clause after it — the anchor keeps the
+  identity, but the number moves;
+* renaming an anchor breaks every reference to it, in this document and in
+  others;
+* IHO identities never renumber: a clause number, once published, is history —
+  a correction adds or supersedes, it does not reorder.
+
+==== Key points
+
+* Write the heading title; the number comes from the level.
+* Wrong level = whole document renumbered.
+* Anchors never rename; published clause numbers never renumber.
+
+=== Unit 2.2 — Foreword, introduction, scope: editing the boilerplate safely
+
+*Video lesson — 8 min*
+
+Every IHO publication opens with parts whose text is largely fixed: the
+foreword, the introduction, and the scope.
+
+*Boilerplate* is text the flavor generates from the document's metadata
+(copyright, document history come from the header and the document's own parts).
+Edit it only where the manual says it is document-specific — and never edit a
+generated label.
+
+When you edit: change the sentence you were asked to change, leave the rest;
+keep the agreed terminology; check that the introduction does not restate the
+scope.
+
+==== Key points
+
+* Boilerplate is generated from metadata: edit the metadata, not the text.
+* Change only what the request asks; do not reformat the section.
+* Scope says what the document covers; introduction says why. Keep them apart.
+
+=== Unit 2.3 — Notes, examples, admonitions: when each applies
+
+*Video lesson — 8 min*
+
+The manual defines the guidance-text types, and the editor picks the one that
+matches the role:
+
+* *NOTE* — informative text that clarifies a requirement without changing it.
+* *Example* — an illustration of the requirement.
+* *Editorial Note* — a comment for the editor, not for the reader.
+* *Table note* — a note tied to a table's cell reference.
+* *Footnote* — a short aside tied to the text.
+
+Do not use an admonition or a NOTE where the content is normative: if it is
+required, write it as a requirement clause, not as a note.
+
+==== Key points
+
+* The type expresses the role: NOTE / Example / Editorial Note / Table note /
+  Footnote.
+* Notes are informative; requirements are clauses.
+* Attach a table note to its cell reference, not to the whole table.
+
+=== Unit 2.4 — Amendments and change marks: how revisions are expressed
+
+*Video lesson — 8 min*
+
+An IHO document changes by editions and amendments. An amendment says what
+changed and where:
+
+* the change itself is carried in the source and documented in the document
+  history;
+* change marks (added / deleted / modified) can mark the changed text for a
+  reader comparing against the previous edition;
+* an amendment entry names the clause or the whole document, its description
+  and its classification.
+
+The anchor of an amended clause stays the same — the change happens at a stable
+address.
+
+==== Key points
+
+* Amendments are recorded with location and description — never by silently
+  editing the text.
+* Change marks distinguish added, deleted and modified text.
+* The anchor stays stable through the amendment.
+
+== Knowledge check 2
+
+. *You change a `==` clause to `===`. What happens?*
++
+* A. only that clause is renumbered
+* B. it becomes a subclause, and the numbering of the document follows the level
+* C. the anchor is deleted
+* D. the build fails
++
+*Answer: B.* The number is generated from the level — changing the level
+renumbers according to the new structure.
+
+. *What happens if you rename a published anchor?*
++
+* A. nothing
+* B. every cross-reference to it breaks
+* C. it is automatically redirected
+* D. GitHub fixes it
++
+*Answer: B.* References resolve by anchor; renaming breaks them.
+
+. *A requirement needs an explanation. What do you write?*
++
+* A. a NOTE before the requirement
+* B. a requirement clause plus (if informative) a NOTE
+* C. only a note
+* D. an Editorial Note
++
+*Answer: B.* The requirement is a clause; an advisory clarification may be a
+NOTE.
+
+. *Which type is a comment for the editor rather than the reader?*
++
+* A. NOTE
+* B. Example
+* C. Editorial Note
+* D. Footnote
++
+*Answer: C.* The Editorial Note is the editor-facing type.
+
+. *An amendment changes the text of clause 4.2. What stays the same?*
++
+* A. the clause number only
+* B. the anchor of the clause
+* C. the document identifier
+* D. both the anchor and the document identifier
++
+*Answer: D.* The anchor and the document identifier are stable; the change is
+at a stable address.
+
+== Lab 2 — Restructure a mis-leveled clause set with anchors intact
+
+*Objective.* Repair a clause set whose levels are wrong without breaking its
+identities.
+
+*Steps.*
+
+. In the working repository, open the seeded clause set: one subclause has been
+  put at the wrong heading level.
+. Identify the level it should have from the surrounding structure and the
+  manual's order-of-clauses rules.
+. Fix the heading level; keep every anchor unchanged.
+. Rebuild; compare the numbering before and after; resolve any cross-reference
+  that now shows an unexpected number.
+. Draft a one-line note for the changelog on why the level was wrong.
+
+*Acceptance criteria.*
+
+* the clause is at the correct level;
+* all anchors are unchanged;
+* the build is green and cross-references resolve;
+* the note explains the structural finding.

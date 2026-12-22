@@ -1,0 +1,147 @@
+= Programme 2 — Module 7 — The change workflow end to end
+
+:duration: 90 min
+:units: 3
+:lab: Lab 7 (capstone)
+:knowledge-check: KC 7
+
+== Module outcomes
+
+* run the full change cycle on a real Product Specification: branch → edit → build → PR → review → merge;
+* respond to editorial review comments;
+* understand how an edit reaches the published edition.
+
+== Units
+
+=== Unit 7.1 — Branch → edit → build → PR → review: the full cycle on a real PS
+
+*Video lesson — 8 min*
+
+The change cycle, end to end:
+
+. *Branch* — one branch for the change, named for it.
+. *Edit* — apply the manual's elements; anchors unchanged unless the change
+   requires it.
+. *Build* — locally or in CI; clear the errors and the warnings before asking
+   for review.
+. *PR* — describe what changed and why; link the request.
+. *Review* — the editor reviews the diff; answer every comment with a commit.
+. *Merge* — when the review is approved and the build is green.
+
+The cycle is the same for one clause and for a whole amendment.
+
+==== Key points
+
+* One branch, one change; build before you ask for review.
+* The PR description says what and why.
+* Merge only after the review and the green build.
+
+=== Unit 7.2 — Review etiquette: responding to editorial review comments
+
+*Video lesson — 7 min*
+
+Editorial review is a conversation about the document, not the person.
+
+* For the author — answer every comment in its thread: fix it with a commit,
+  discuss it, or explain why not. Let the reviewer resolve; re-request review
+  when you are done.
+* For the reviewer — quote the clause or the manual rule; separate required
+  changes from suggestions; propose the wording if you can.
+* Never resolve a thread without a change or an agreement; never merge with
+  unresolved threads.
+
+==== Key points
+
+* Every comment gets an answer and a commit (or an agreement).
+* Quote the manual rule, not the preference.
+* Resolve threads only when the change is in.
+
+=== Unit 7.3 — Release-awareness: how your edit reaches the published edition
+
+*Video lesson — 8 min*
+
+Your merged change enters `main`, and from there the publication:
+
+* the document is rebuilt from the sources on every merge;
+* the next edition or amendment release packages the built document, with the
+  document history recording the change;
+* the published release is what readers see — and an anchor you changed is now
+  permanent.
+
+So before you merge: is the anchor stable? is the change recorded in the
+document history? does the next reader see the same clause identity as before?
+
+==== Key points
+
+* Merged → built → next edition/amendment release → published.
+* What you merge is permanent: anchors, identifiers.
+* Record the change where the document history expects it.
+
+== Knowledge check 7
+
+. *What is the right order of the change cycle?*
++
+* A. edit → branch → build → PR → review → merge
+* B. branch → edit → build → PR → review → merge
+* C. PR → branch → edit → merge → build
+* D. build → PR → branch → edit → merge
++
+*Answer: B.* Branch, edit, build, PR, review, merge.
+
+. *A reviewer comments on your PR. What do you do?*
++
+* A. resolve the thread and merge
+* B. answer in the thread with a commit that addresses it
+* C. open a new PR
+* D. ignore it
++
+*Answer: B.* The author answers with a change (or an agreement) in the thread.
+
+. *When do you request review?*
++
+* A. before building
+* B. after the build is green and you have cleared the errors
+* C. after merge
+* D. only if the reviewer asks
++
+*Answer: B.* Build first; the review is about the change, not about build errors.
+
+. *What does "release-awareness" mean for an editor?*
++
+* A. knowing the release date
+* B. knowing that the merged edit goes into the next edition and its anchors are permanent
+* C. writing the release notes
+* D. tagging the release
++
+*Answer: B.* A merged change flows to the next edition; identities stay permanent.
+
+. *What must be in place before merging?*
++
+* A. an approval and a green build, with all threads resolved
+* B. only the build
+* C. only the approval
+* D. a release tag
++
+*Answer: A.* Review approved, build green, threads resolved.
+
+== Lab 7 (capstone) — Execute a complete change through a merged, reviewed PR
+
+*Objective.* The programme's practical qualification: a complete change on a
+real Product Specification, reviewed by Ribose.
+
+*Steps.*
+
+. Take the seeded defect assigned to you in the working repository.
+. Create a branch named for the change; make the edit per the manual.
+. Build; clear errors and warnings; commit with a clear message.
+. Open the PR: what changed and why, with the manual rule cited.
+. Address every review comment with a commit; resolve threads after the change.
+. Merge when the review is approved and the build is green.
+
+*Acceptance criteria.*
+
+* a merged, review-approved PR on the Product Specification repository;
+* the change conforms to the manual;
+* build green; all review threads resolved.
+
+*This merged PR is the capstone evidence for the programme.*

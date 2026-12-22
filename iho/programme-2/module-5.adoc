@@ -1,0 +1,173 @@
+= Programme 2 — Module 5 — Tables and figures
+
+:duration: 90 min
+:units: 3
+:lab: Lab 5
+:knowledge-check: KC 5
+
+== Module outcomes
+
+* author IHO-style tables: headers, spanning, footnotes, cell styles;
+* place and caption figures correctly;
+* generate repeating tables from YAML with yaml2text.
+
+== Units
+
+=== Unit 5.1 — Table anatomy: headers, spanning, footnotes, styles that IHO documents use
+
+*Video lesson — 10 min*
+
+An IHO table is an AsciiDoc delimited block, declared with its columns and its
+anchor:
+
+----
+[[tbl-5]]
+.Table 5 — Positioning standards
+[cols="2,1,1,1"]
+|===
+h|Criteria h|Order 1a h|Special Order
+|Depth |5 m |2 m
+|===
+----
+
+The parts:
+
+* `[cols="…"]` — the number, width and alignment of the columns;
+* `h|` — a header cell; `|` — a data cell; `a|` — a block-content cell;
+* spanning — `.2+` spans rows down, `2+` spans columns across;
+* footnotes — attached to the cell they explain;
+* an anchor `[[tbl-5]]` and a `.Table 5 — …` caption: the number comes from the
+  caption and is generated.
+
+==== Key points
+
+* `[cols]` then the cells; `h|` header, `a|` block content.
+* Spanning: `.2+` down a column, `2+` across a row.
+* Every table: anchor + caption; the number is generated.
+
+=== Unit 5.2 — Figures: images, captions, numbering, placement
+
+*Video lesson — 7 min*
+
+A figure is an image block with an anchor and a caption:
+
+----
+[[fig-2]]
+.Figure 2 — Dataset structure
+image::figure-2.png[width=70%]
+----
+
+The image file lives under the document's images directory and is referenced by
+name. The caption gives the figure its number; the anchor lets the text
+reference it (`<<fig-2>>`).
+
+Keep the figure where the text needs it: reference it from the clause that
+discusses it, rather than relying on the page layout.
+
+==== Key points
+
+* Anchor, caption, image: `[[fig-2]]` + `.Figure 2 — …` + `image::…`.
+* Width is controlled in the macro, not in the image file.
+* Reference the figure by its anchor from the text.
+
+=== Unit 5.3 — Data-driven tables (yaml2text) for repeating PS content
+
+*Video lesson — 8 min*
+
+When a table repeats the same structure for many rows — the common case in
+product specifications — the rows come from data, not from copy-paste.
+
+`yaml2text` renders a YAML file into the table content:
+
+[source,yaml]
+----
+rows:
+  - name: Depth
+    order1a: 5 m
+    special: 2 m
+----
+
+and the table points at the data:
+
+[source,asciidoc]
+----
+|===
+h|Criteria h|Order 1a h|Special Order
+\include::data/rows.yaml[yaml2text,foreach="$rows$"]
+|===
+----
+
+The data stays the source (one row = one record), and the document renders it.
+Edit the data, then rebuild — not the rendered table.
+
+==== Key points
+
+* Repetitive tables: rows from YAML via yaml2text.
+* The data file is the source; regenerate rather than hand-edit.
+* Keep the column header row in the table; loop only over the data.
+
+== Knowledge check 5
+
+. *What does `h|` mark in a table cell?*
++
+* A. a footnote
+* B. a header cell
+* C. a spanned cell
+* D. an image
++
+*Answer: B.* `h|` is the header-cell separator.
+
+. *What does `.2+` before a cell mean?*
++
+* A. the cell spans two rows
+* B. the cell spans two columns
+* C. the column width is 2
+* D. the cell is bold
++
+*Answer: A.* The `.2+` row-span syntax spans the cell down two rows.
+
+. *Where does a figure's number come from?*
++
+* A. typed in the caption by the author
+* B. generated from the figure's caption
+* C. the image file name
+* D. the anchor
++
+*Answer: B.* The caption supplies the figure number; the anchor gives identity.
+
+. *A table repeats one structure for many rows. What is the IHO way?*
++
+* A. copy-paste the rows
+* B. yaml2text from a YAML data file
+* C. a screenshot of a spreadsheet
+* D. a plain list
++
+*Answer: B.* Repeating content is generated from data with yaml2text.
+
+. *In a yaml2text table, what do you edit to change a row?*
++
+* A. the rendered table
+* B. the YAML data file
+* C. the column header
+* D. the caption
++
+*Answer: B.* The data file is the source of the rendered rows.
+
+== Lab 5 — Author the seeded table set in the working repo
+
+*Objective.* Author the standard table shapes an IHO PS uses.
+
+*Steps.*
+
+. In the working repository, author the seeded table set: a table with a
+  header row and styled header cells, a spanning cell (row or column), and a
+  table note attached to a cell.
+. Give each table an anchor and a caption.
+. Reference one table from the text.
+. Rebuild; confirm the tables render with correct numbering and the note.
+
+*Acceptance criteria.*
+
+* tables with header styles, spanning, footnote present;
+* anchors and captions in place; table referenced from the text;
+* build green.

@@ -1,0 +1,154 @@
+= Programme 2 — Module 6 — Resolving build validation warnings
+
+:duration: 60 min
+:units: 3
+:lab: Lab 6
+:knowledge-check: KC 6
+
+== Module outcomes
+
+* triage a build log: read warnings by class and priority;
+* fix the common warning families of Product Specification maintenance;
+* escalate a genuine flavor or tooling defect with an issue.
+
+== Units
+
+=== Unit 6.1 — The validation workflow: build log, warning classes, triage order
+
+*Video lesson — 7 min*
+
+Every build ends with a validation report. Read it in this order:
+
+. the *errors* — they stop the build (unresolved references, malformed tables,
+   missing attributes);
+. then the *warnings* by class — the same message repeated across the document
+   is one problem, not many;
+. then the *style reports* — advisory (missing table titles, hanging
+   paragraphs), fixed as time allows.
+
+Fix the first error; then the most frequent warning class. Each fix is a
+commit: build, commit, next.
+
+==== Key points
+
+* Errors first, then warnings by class, then style.
+* A repeated message is one problem.
+* One fix per commit; rebuild after each.
+
+=== Unit 6.2 — Common warning families in PS maintenance and their fixes
+
+*Video lesson — 8 min*
+
+The warning families an editor meets most often:
+
+* *missing table/figure title* — add the caption (`.Table …`, `.Figure …`);
+* *hanging paragraph in clause* — a paragraph before the first subclause is
+  usually the clause's lead-in: it belongs to the clause text; adjust the
+  structure so the lead-in does not hang;
+* *unresolved reference* — the anchor typo, the missing bibliography entry;
+* *term source missing* — the term entry has no source citation;
+* *heading level out of order* — a `====` under a `==` skipped a level;
+* *empty element* — a stray table row, an empty note.
+
+Each has a mechanical fix in the source. Find the class in the manual's element
+section, then the matching Metanorma form.
+
+==== Key points
+
+* Each warning class has a fix in the source, not in the output.
+* Table/figure title, hanging paragraph, unresolved reference, term source,
+  heading level, empty element — the usual families.
+* Check the manual's element definition when unsure what the form should be.
+
+=== Unit 6.3 — When to ask: escalating genuine flavor/tooling defects (issue pattern)
+
+*Video lesson — 8 min*
+
+Some warnings are not the editor's to fix: a genuine defect in the flavor or the
+tooling. The sign: the source is correct per the manual, the build still
+complains, or the rendering is wrong.
+
+Escalate with an issue on the repository:
+
+* *what* — the smallest source that reproduces it;
+* *expected* — what the manual says should happen;
+* *actual* — what the build says or renders (the log excerpt);
+* *environment* — the Metanorma version, the flavor.
+
+Do not work around a defect with hand-made markup: the workaround makes the
+document wrong where the tool will be fixed.
+
+==== Key points
+
+* Source correct per the manual + build still complains = tool defect.
+* Issue: minimal reproduction, expected, actual, environment/version.
+* No hand-made workarounds for tool defects.
+
+== Knowledge check 6
+
+. *In which order do you triage a build report?*
++
+* A. style, warnings, errors
+* B. errors, warnings by class, style
+* C. alphabetical by message
+* D. warnings only
++
+*Answer: B.* Errors stop the build; then the most frequent warning class; then
+style.
+
+. *A warning repeats 40 times across the document. What does that tell you?*
++
+* A. 40 different problems
+* B. it is likely one problem with 40 occurrences
+* C. the build is broken
+* D. ignore it
++
+*Answer: B.* A repeated message is usually a single root cause.
+
+. *Which is a typical fix for "missing table title"?*
++
+* A. add an anchor
+* B. add the table caption
+* C. add a footnote
+* D. change the column alignment
++
+*Answer: B.* The caption supplies the generated table title/number.
+
+. *The source is correct per the manual, but the build still reports the warning. What do you do?*
++
+* A. work around it in the source
+* B. open an issue with a minimal reproduction, expected, actual, version
+* C. ignore it
+* D. delete the clause
++
+*Answer: B.* That pattern indicates a flavor/tooling defect to escalate.
+
+. *Which is a common warning family in PS maintenance?*
++
+* A. missing term source
+* B. broken image link
+* C. web page offline
+* D. slow network
++
+*Answer: A.* A term entry without its source citation is a typical warning
+family.
+
+== Lab 6 — Clear all seeded warnings in the sabotaged working copy
+
+*Objective.* Work through a warning report to a clean build.
+
+*Steps.*
+
+. Build the sabotaged working copy; save the validation report.
+. Group the messages by class; fix the errors first, then the largest class.
+. For each fix: commit with the message naming the class and the clause.
+. Rebuild until no errors remain and warnings are cleared (or explicitly
+  classified as acceptable).
+. Record anything that looks like a tooling defect — with its reproduction — for
+  escalation.
+
+*Acceptance criteria.*
+
+* no build errors; warnings cleared or explained;
+* one commit per fix, naming the class;
+* any suspected tool defect recorded with a reproduction.

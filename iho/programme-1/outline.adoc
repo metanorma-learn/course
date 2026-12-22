@@ -71,6 +71,11 @@ and metanorma.org/learn lesson content, contextualized to IHO repositories
 
 == Modules, units and labs
 
+The lesson texts, knowledge checks and labs for each module are in
+link:module-1.adoc[Module 1], link:module-2.adoc[Module 2],
+link:module-3.adoc[Module 3], link:module-4.adoc[Module 4],
+link:module-5.adoc[Module 5].
+
 === Module 1 — Git version-control concepts (~75 min) → MNCA M1
 [cols="2,1,1"]
 |===
