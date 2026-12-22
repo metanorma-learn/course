@@ -1,0 +1,120 @@
+= MOTC — Developer track — Module 5 — Fontist: manifests, licensing and embedding
+
+:duration: 90 min
+:units: 3
+:lab: Lab 5
+:knowledge-check: KC 5
+
+== Module outcomes
+
+* declare a Fontist manifest
+* account for font licensing
+* verify the font in the outputs
+
+== Units
+
+=== Unit 5.1 — Fontist manifests
+
+*Video lesson — 10 min*
+
+Fontist declares the fonts a document needs in a manifest: family, styles,
+source. The build obtains and provisions the fonts from the manifest — no
+manual install on the build machine.
+
+==== Key points
+
+* Fontist manifests declare fonts and styles.
+* The build provisions them.
+* No manual install.
+
+=== Unit 5.2 — Licensing and embedding
+
+*Video lesson — 10 min*
+
+A brand font comes with a license. Record the license, verify it allows
+embedding, and keep the license evidence with the manifest.
+
+==== Key points
+
+* Record the font license.
+* Verify embedding is permitted.
+* Keep the license evidence.
+
+=== Unit 5.3 — Verify the font in outputs
+
+*Video lesson — 10 min*
+
+After the build, verify the font is actually in the outputs: the PDF embeds
+it (check document properties), the HTML names it. A font that looks right on
+the build machine and is not embedded is a failed delivery.
+
+==== Key points
+
+* Verify the font in the PDF and HTML outputs.
+* Check embedding in the document properties.
+* Not embedded = failed delivery.
+
+== Knowledge check 5
+
+. *What does a Fontist manifest declare?*
++
+* A. the fonts a document needs — family, styles, source
+* B. the document text
+* C. the release channel
+* D. the exam
++
+*Answer: A.* Fontist declares fonts and styles, and the build provisions them.
+
+. *What must be recorded with a brand font?*
++
+* A. its license and embedding permission
+* B. the author name
+* C. the page count
+* D. the color
++
+*Answer: A.* The font license and embedding permission must be recorded.
+
+. *How do you verify the font is in the PDF?*
++
+* A. check that the PDF embeds it in the document properties
+* B. look at page 1 only
+* C. trust the build machine
+* D. ask the reviewer
++
+*Answer: A.* Verify embedding in the PDF document properties.
+
+. *What is a failed delivery in font terms?*
++
+* A. a font that is not embedded in the output
+* B. a font that is too small
+* C. an italic used
+* D. a serif font
++
+*Answer: A.* A non-embedded font is a failed delivery.
+
+. *Why use a manifest instead of installing fonts by hand?*
++
+* A. the build provisions the fonts reproducibly
+* B. it is prettier
+* C. it is faster
+* D. it is required by PDF
++
+*Answer: A.* The manifest makes font provisioning reproducible.
+
+== Lab 5 — Declare a Fontist manifest and verify font embedding
+
+*Objective.* Provision the brand font and prove it is embedded in the output.
+
+*Steps.*
+
+. Write the Fontist manifest for the brand font.
+. Record the license and its embedding permission.
+. Build and verify the font appears in the PDF properties.
+. Confirm the HTML names the font.
+
+*Acceptance criteria.*
+
+* the manifest declares the font and its styles
+* the PDF embeds the font
+* the license is recorded
+

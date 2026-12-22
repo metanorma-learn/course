@@ -15,10 +15,16 @@ doctrine, portfolio, specialty tier, supersession of the 2024 drafts (#1–#6).
 
 | Path | What |
 |---|---|
-| `motc/` | MOTC — the course content: `author/`, `editorial/` tracks (module, unit, knowledge check, lab) |
-| `certifications/` | MNC — blueprints, learning path, practice sets, cram sheets per credential |
+| `motc/` | MOTC — the course content: `author/`, `editorial/`, `publisher/`, `model-driven/`, `developer/` tracks |
+| `certifications/` | MNC — blueprints, handbook, exam tasks, practice sets, cram sheets per credential |
 | `deliveries/` | Delivery renderings: `iho/` programme outlines and delivery spec |
-| `docs/` | Programme architecture and conventions |
+| `credentials/` | Open Badges 3.0 achievement definitions, registry schema |
+| `instructor-kit/` | Instructor-led bootcamp, answer key, RC- trainer programme |
+| `labs/` | Lab model and fixtures |
+| `docs/` | Programme architecture, versioning, governance, records |
+| `scripts/` | `build-manifest.mjs` (build `manifest.json`), `audit.py` (consistency audit) |
+| `manifest.json` | Generated MOTC manifest: tracks → modules → units → knowledge checks → labs |
+| `capability-map.yml` | MNC blueprint domains ↔ MOTC units |
 
 ## The MNC Program Kit — what every credential ships
 
@@ -40,13 +46,19 @@ timed mode, review mode (explanation per option), section drills, and
 
 ## Status
 
-| Credential | Blueprint | Learning path | Labs | Practice set | Cram sheet |
-|---|---|---|---|---|---|
-| MNCA — Author | **v1.0** | **v0.1** (`syllabus.md`) | spec v0.1 (`fixtures.md`); repos TODO | **v0.1** (20 items, `practice-questions.md`); mock TODO | **v0.2** (syntax verified 2026-09-30) |
-| MNCP — Publisher | **v1.0** (incl. learning-path summary) | in blueprint | fixture = miniature registry TODO | TODO | TODO |
-| MNCM — Model-driven Engineer | **v1.0** (incl. learning-path summary) | in blueprint | model fixture TODO | TODO | TODO |
-| MNCD — Developer | **v1.0** (incl. learning-path summary) | in blueprint | brand-brief fixture TODO | TODO | TODO |
-| MNCX — Expert | **v1.0** capstone spec | — (assessment-only) | inherits the four | — | — |
+| Credential | Blueprint | MOTC track | Certification artifacts |
+|---|---|---|---|
+| MNCA — Author | **v1.0** | `motc/author/` — 11 modules | handbook, exam tasks; 20-item practice set + timed mock (site); cram sheet; capability map D1–D9 |
+| MNCP — Publisher | **v1.0** | `motc/publisher/` — 9 modules | blueprint; capability map D1–D8 |
+| MNCM — Model-driven Engineer | **v1.0** | `motc/model-driven/` — 7 modules | blueprint; capability map D1–D6 |
+| MNCD — Developer | **v1.0** | `motc/developer/` — 7 modules | blueprint; capability map D1–D6 |
+| MNCX — Expert | **v1.0** capstone spec | — (assessment-only) | capstone spec |
+
+The `motc/editorial/` track (7 modules) is a delivery-oriented track (IHO
+Programme 2) and is not mapped to an MNC credential.
+
+Build the manifest with `node scripts/build-manifest.mjs`; run the consistency
+audit with `python3 scripts/audit.py`.
 
 ## Delivery renderings
 

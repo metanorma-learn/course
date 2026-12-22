@@ -1,0 +1,114 @@
+= MOTC — Publisher track — Module 5 — Adoption and co-publication
+
+:duration: 60 min
+:units: 2
+:lab: Lab 5
+:knowledge-check: KC 5
+
+== Module outcomes
+
+* adopt an external standard into a collection
+* publish a cross-SDO co-publication
+
+== Units
+
+=== Unit 5.1 — Adopting an external standard: embed, declared mode
+
+*Video lesson — 10 min*
+
+An organisation can adopt a standard from another body: the adopted document
+is included in a collection, in a declared mode (embedded, referenced or
+co-published). The declared mode tells readers which text is original and which
+is adopted.
+
+The identifier stays the external standard's own; the adopted edition records
+its provenance.
+
+==== Key points
+
+* Adoption has a declared mode: embedded, referenced or co-published.
+* The external identifier and provenance stay visible.
+* The relation is a collection entry.
+
+=== Unit 5.2 — Cross-SDO co-publication
+
+*Video lesson — 10 min*
+
+Two standards bodies co-publishing a document agree the identifier, the
+channels and the release schedule. The release configuration encodes both
+identifiers and the channel they share; the aggregate shows the publication in
+both registries.
+
+Record the agreement in the release's metadata: who co-published, which
+identifier each uses.
+
+==== Key points
+
+* Co-publication records both identifiers and the shared channel.
+* The aggregate can present the document in both registries.
+* Provenance is recorded in the metadata.
+
+== Knowledge check 5
+
+. *What does an adoption's declared mode state?*
++
+* A. the file format
+* B. whether the adopted text is embedded, referenced or co-published
+* C. the license price
+* D. the PDF page count
++
+*Answer: B.* The mode declares how the adopted standard is included.
+
+. *Whose identifier does an adopted standard keep?*
++
+* A. the external standard's own identifier
+* B. a new local one only
+* C. none
+* D. a random identifier
++
+*Answer: A.* The external identifier stays; the adopted edition records provenance.
+
+. *What does a co-publication record?*
++
+* A. both identifiers and the shared channel
+* B. only the title
+* C. only the author
+* D. nothing
++
+*Answer: A.* Co-publication records both parties' identifiers and the shared channel.
+
+. *Where is the co-publication agreement recorded?*
++
+* A. in the release metadata
+* B. in the footnotes only
+* C. in a private email
+* D. in the commit message
++
+*Answer: A.* The release metadata carries the co-publication relation.
+
+. *What is an adoption in the registry?*
++
+* A. a collection entry with a declared mode
+* B. a duplicate document
+* C. a deleted document
+* D. an unregistered draft
++
+*Answer: A.* Adoption is a collection entry with its declared mode.
+
+== Lab 5 — Adopt an external standard into a collection
+
+*Objective.* Adopt an external document with a declared mode and verify the registry entry.
+
+*Steps.*
+
+. Add an external standard as an adopted collection entry with its mode.
+. Verify provenance and identifier in the registry.
+. Record a co-publication relation in the metadata.
+. Aggregate and inspect the entry.
+
+*Acceptance criteria.*
+
+* the adopted entry keeps the external identifier and provenance
+* the declared mode is visible
+* the co-publication relation appears in the metadata
+

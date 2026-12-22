@@ -1,0 +1,121 @@
+= MOTC — Model-driven track — Module 3 — EXPRESS and Expressir
+
+:duration: 90 min
+:units: 3
+:lab: Lab 3
+:knowledge-check: KC 3
+
+== Module outcomes
+
+* explain EXPRESS schemas
+* query a schema with Expressir
+* generate definitions and tables from the schema
+
+== Units
+
+=== Unit 3.1 — EXPRESS: schemas and the data model
+
+*Video lesson — 10 min*
+
+EXPRESS is the data-modelling language of information standards: entity
+types, attributes, relationships, rules. A schema defines a data model the
+standard's clauses specify.
+
+==== Key points
+
+* EXPRESS is a data-modelling language.
+* Entity types, attributes, rules.
+* A schema is the data model.
+
+=== Unit 3.2 — Expressir: parsing and querying a schema
+
+*Video lesson — 10 min*
+
+Expressir parses an EXPRESS schema into a queryable model: entities,
+attributes, rules, where-used. Query it for the entities a document's tables
+and definitions need.
+
+==== Key points
+
+* Expressir parses and queries EXPRESS schemas.
+* Entities, attributes, rules become queryable.
+* Query before you generate.
+
+=== Unit 3.3 — From schema to document: definitions and tables
+
+*Video lesson — 10 min*
+
+From the queried schema, generate the document content: term definitions
+for entity types, attribute tables, rules. The schema is the source; the
+document's tables are generated and regenerated.
+
+==== Key points
+
+* Generate definitions and tables from the schema.
+* The schema stays the source.
+* Regenerate when the schema changes.
+
+== Knowledge check 3
+
+. *What is EXPRESS?*
++
+* A. a data-modelling language
+* B. a PDF template
+* C. a flavor
+* D. a font
++
+*Answer: A.* EXPRESS is the data-modelling language of information standards.
+
+. *What does Expressir do?*
++
+* A. parses and queries EXPRESS schemas
+* B. renders HTML
+* C. publishes releases
+* D. manages fonts
++
+*Answer: A.* Expressir parses and queries EXPRESS schemas.
+
+. *What do you generate from an EXPRESS schema?*
++
+* A. definitions and tables
+* B. release channels
+* C. fonts
+* D. exam tasks
++
+*Answer: A.* Term definitions, attribute tables, rules are generated from the schema.
+
+. *What is the source of truth for schema-derived content?*
++
+* A. the schema
+* B. the generated PDF
+* C. the README
+* D. the commit message
++
+*Answer: A.* The schema is the source; the document is generated.
+
+. *What happens when the schema changes?*
++
+* A. the generated content is regenerated
+* B. nothing
+* C. the document is deleted
+* D. a footnote is added
++
+*Answer: A.* The document's generated tables regenerate from the schema.
+
+== Lab 3 — Integrate the EXPRESS schema into the document
+
+*Objective.* Query the fixture schema and generate definitions and a table.
+
+*Steps.*
+
+. Parse the fixture EXPRESS schema with Expressir.
+. Query the two entities the document needs.
+. Generate the definitions and the attribute table.
+. Rebuild and verify the generated content.
+
+*Acceptance criteria.*
+
+* the schema parses and is queried
+* definitions and a table are generated
+* the build is green
+

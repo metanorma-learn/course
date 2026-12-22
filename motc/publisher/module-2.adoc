@@ -1,0 +1,150 @@
+= MOTC — Publisher track — Module 2 — Channels and distribution governance
+
+:duration: 90 min
+:units: 3
+:lab: Lab 2
+:knowledge-check: KC 2
+
+== Module outcomes
+
+* explain channels and their labels;
+* write routing rules from slug pattern, stage and doctype;
+* apply members-only channels and draft visibility policy.
+
+== Units
+
+=== Unit 2.1 — Channels and their labels
+
+*Video lesson — 10 min*
+
+A *channel* is a distribution target for a document: a label that says who may
+see this release. Typical channels:
+
+* `public/standards` — published standards;
+* `public/reports` — reports and other public documents;
+* `internal` — drafts and working documents, not for the public.
+
+The channel is written on the release: it is the join between a document's
+release and the audience it is meant for. The aggregate subscribes to the
+channels a site needs.
+
+==== Key points
+
+* A channel is a distribution label: `public/standards`, `public/reports`,
+  `internal`.
+* The release carries the channel label.
+* The aggregate subscribes to channels.
+
+=== Unit 2.2 — Routing rules: slug pattern, stage, doctype
+
+*Video lesson — 10 min*
+
+Routing rules rule which document goes to which channel. A rule can match the
+document slug, its stage or its doctype:
+
+----
+documents:
+  - pattern: "cc-*"
+    channels: [public/standards]
+  - stage: 60
+    channels: [public/standards]
+  - doctype: report
+    channels: [public/reports]
+----
+
+Rules are read in order and the document's metadata (from the RXL record) is
+compared with them. A draft (stage below the published stage) is routed to the
+non-public channel.
+
+==== Key points
+
+* Routing matches slug pattern, stage, or doctype.
+* The metadata in the RXL record drives the match.
+* Drafts never route to the public channel.
+
+=== Unit 2.3 — Members-only channels and draft visibility
+
+*Video lesson — 10 min*
+
+A governance policy says who can see what:
+
+* a members-only channel is not public — the aggregate must exclude it from a
+  public site;
+* drafts (`include_drafts` off) stay out of public aggregations;
+* the site's subscription lists only the channels it may show.
+
+The policy is configuration: the publish flag, the included channels and the
+drafts switch.
+
+==== Key points
+
+* Members-only channels are excluded from public aggregations.
+* `include_drafts: false` keeps drafts out.
+* Subscription plus policy decide what a site shows.
+
+== Knowledge check 2
+
+. *What is a channel?*
++
+* A. a distribution label that says who may see the release
+* B. a git branch
+* C. a flavor
+* D. a document chapter
++
+*Answer: A.* Channel = distribution target label.
+
+. *Which fields can a routing rule match?*
++
+* A. slug pattern, stage, doctype
+* B. page count
+* C. the author's name
+* D. the PDF font size
++
+*Answer: A.* Routing rules match slug pattern, stage or doctype.
+
+. *Where should a draft be routed?*
++
+* A. public/standards
+* B. a non-public channel
+* C. nowhere — drafts cannot be released
+* D. public/reports
++
+*Answer: B.* Drafts belong to a non-public channel.
+
+. *What does `include_drafts: false` do in aggregation?*
++
+* A. excludes draft releases
+* B. deletes drafts
+* C. publishes drafts
+* D. ignores channels
++
+*Answer: A.* It keeps draft releases out of the aggregation.
+
+. *How does a site ensure a members-only channel is not shown publicly?*
++
+* A. its aggregate subscription does not include that channel
+* B. the channel is renamed
+* C. the PDF is password-protected
+* D. nothing can be done
++
+*Answer: A.* The site subscribes only to the channels it may show.
+
+== Lab 2 — Write routing rules and apply channel governance
+
+*Objective.* Route a small corpus to channels with a policy that keeps drafts
+private.
+
+*Steps.*
+
+. Add routing rules to `metanorma.release.yml` for a public standard, a report,
+  and draft stage.
+. Select channels in a `metanorma.aggregate.yml` subscription.
+. Run `aggregate`; verify which documents appear.
+. Flip `include_drafts`; observe the difference.
+. Record the governance decisions you made in a short note.
+
+*Acceptance criteria.*
+
+* every document routed according to its stage and doctype;
+* the public aggregate excludes drafts and members-only channels;
+* decisions documented.

@@ -1,0 +1,156 @@
+= MOTC — Publisher track — Module 1 — Publication architecture: the release lifecycle, platforms, CLI
+
+:duration: 90 min
+:units: 3
+:lab: Lab 1
+:knowledge-check: KC 1
+
+== Module outcomes
+
+* explain the release lifecycle: compile → package → release → aggregate;
+* name the `metanorma-release` commands and the two config files;
+* run a release end to end on a fixture repository.
+
+== Units
+
+=== Unit 1.1 — The release lifecycle: compile → package → release → aggregate
+
+*Video lesson — 10 min*
+
+A document becomes a *publication* through four steps:
+
+. *Compile* — Metanorma produces HTML, PDF, XML and the RXL bibliographic record.
+. *Package* — the compiled outputs are packaged into an archive.
+. *Release* — the archive is published as a GitHub release, with the metadata and
+   channel label derived from the document's release configuration.
+. *Aggregate* — the releases of many repositories are collected into one
+   registry (a file tree plus `index.json`) for a site to present.
+
+Each step is a command of the `metanorma-release` tool. The record flows through
+unchanged: the release carries the compiled metadata, and the aggregation reads
+it back.
+
+==== Key points
+
+* compile → package → release → aggregate.
+* The release is metadata plus archive; the aggregate reads the metadata back.
+* The registry is a file tree plus `index.json`.
+
+=== Unit 1.2 — The `metanorma-release` CLI: package, release, aggregate
+
+*Video lesson — 10 min*
+
+Three subcommands cover the lifecycle:
+
+----
+metanorma-release package  [--output-dir _site] [--dest dist]
+metanorma-release release  --platform github --token $GITHUB_TOKEN
+metanorma-release aggregate
+----
+
+`package` builds the archives without publishing; `release` publishes them to a
+platform (GitHub is the standard one); `aggregate` discovers repositories and
+builds the registry tree.
+
+Read the command output: the counts of documents discovered, skipped and
+published, and the channel assignments.
+
+==== Key points
+
+* `package`, `release`, `aggregate` — one for each stage.
+* `--platform github` with a token publishes releases.
+* The output tells you what was discovered, skipped and published.
+
+=== Unit 1.3 — The two config files: `metanorma.release.yml` and `metanorma.aggregate.yml`
+
+*Video lesson — 10 min*
+
+The per-repository *release manifest* (`metanorma.release.yml`) declares the
+routing rules: which documents go to which channels.
+
+----
+documents:
+  - pattern: "cc-*"
+    channels: [public/standards]
+----
+
+The per-site *aggregate manifest* (`metanorma.aggregate.yml`) declares the
+discovery (organisations, topic), the channel subscription, display
+categories, file routing and output layout.
+
+Both are data: they are read from the repository/site configuration, and the
+release and registry are the result of their rules.
+
+==== Key points
+
+* `metanorma.release.yml` — per repo: routing rules → channels.
+* `metanorma.aggregate.yml` — per site: discovery, channels, categories.
+* Config, not code: change the config, re-run the command.
+
+== Knowledge check 1
+
+. *What is the order of the publication lifecycle?*
++
+* A. aggregate → compile → release → package
+* B. compile → package → release → aggregate
+* C. compile → aggregate → release
+* D. package → compile → release
++
+*Answer: B.* Compile the document, package the outputs, release, then aggregate
+the releases into the registry.
+
+. *Which command publishes a release?*
++
+* A. `metanorma-release package`
+* B. `metanorma-release release`
+* C. `metanorma-release aggregate`
+* D. `metanorma compile`
++
+*Answer: B.* `release` publishes the packaged document to the platform.
+
+. *Which file declares a repository's routing rules?*
++
+* A. `metanorma.yml`
+* B. `metanorma.release.yml`
+* C. `metanorma.aggregate.yml`
+* D. `metanorma.release`
++
+*Answer: B.* The release manifest holds the repository-level routing rules.
+
+. *What is the output of `metanorma-release aggregate`?*
++
+* A. a PDF
+* B. a registry: a file tree plus `index.json`
+* C. a git tag
+* D. a ZIP only
++
+*Answer: B.* Aggregation writes the registry file tree and `index.json`.
+
+. *What does the per-site aggregate manifest declare?*
++
+* A. discovery, channel subscription, display categories, file routing
+* B. the document's text
+* C. the flavor gems
+* D. the exam questions
++
+*Answer: A.* The aggregate manifest is the site's discovery and display
+configuration.
+
+== Lab 1 — Run the release lifecycle on a fixture repository
+
+*Objective.* Take a fixture document through compile → package → release → aggregate.
+
+*Steps.*
+
+. Compile the fixture document and inspect the RXL metadata.
+. Write a `metanorma.release.yml` routing the fixture to a channel.
+. Run `metanorma-release package`; inspect the archive.
+. Run `metanorma-release release` (local or GitHub platform, per the trainer);
+   inspect the release metadata.
+. Write a minimal `metanorma.aggregate.yml`; run `aggregate`; open the
+   `index.json` and the file tree.
+
+*Acceptance criteria.*
+
+* the document appears in the aggregate `index.json` with its channel;
+* the archive contains the compiled outputs and the metadata.

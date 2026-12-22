@@ -15,7 +15,7 @@
 | Tasks | 8 (below) |
 | Scoring | Rubric: all critical gates (schema validation, channel map, tag naming, CI loop green) AND ≥80% of points |
 | Prerequisites | MNCA recommended |
-| Validity | TODO (issue #12) |
+| Validity | 2 years |
 
 ## Domains and weightings
 

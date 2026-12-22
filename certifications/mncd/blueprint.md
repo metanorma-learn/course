@@ -14,7 +14,7 @@
 | Tasks | 6 (below) |
 | Scoring | Rubric; **critical gates**: rendering QA green across the corpus AND the product-code diff is empty (objective proof the work stayed on the extension surface) |
 | Prerequisites | MNCA |
-| Validity | TODO (issue #12) |
+| Validity | 2 years |
 
 ## Domains and weightings
 

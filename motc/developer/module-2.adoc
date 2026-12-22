@@ -1,0 +1,140 @@
+= MOTC — Developer track — Module 2 — metanorma-taste deep dive: config, inheritance, packaging
+
+:duration: 150 min
+:units: 4
+:lab: Lab 2
+:knowledge-check: KC 2
+
+== Module outcomes
+
+* configure a TasteConfig
+* use base-flavor and base-taste inheritance
+* package and test a taste
+
+== Units
+
+=== Unit 2.1 — TasteConfig: attributes and defaults
+
+*Video lesson — 10 min*
+
+A taste is declared by its `TasteConfig`: the attributes the organisation
+overrides — document attributes, i18n strings, notices — with the base
+values beneath them.
+
+Configuration only: the TasteConfig declares values; it never declares
+structure or validation.
+
+==== Key points
+
+* TasteConfig declares the overrides and defaults.
+* Configuration only — no structure or validation.
+* Declare, don't code.
+
+=== Unit 2.2 — Inheritance: base-flavor and base-taste chains
+
+*Video lesson — 10 min*
+
+A taste builds on a base flavor — or on another taste (`base-taste`), which
+itself names a base flavor. Inheritance is the chain: overrides at each level,
+the nearest wins.
+
+Use a base-taste chain to layer an organisation's brand over a regional one.
+
+==== Key points
+
+* base-flavor: the flavor the taste overlays.
+* base-taste: chain one taste on another.
+* Nearest declaration wins.
+
+=== Unit 2.3 — Packaging the taste
+
+*Video lesson — 10 min*
+
+A taste is a package: the config, the stylesheets, assets, dictionaries
+and the metadata naming its base. The consuming repository references the
+package — no copying into each document repository.
+
+==== Key points
+
+* A taste is a package: config, theme, assets, dictionaries.
+* Consumers reference the package.
+* No copy into document repos.
+
+=== Unit 2.4 — Testing the taste on the corpus
+
+*Video lesson — 10 min*
+
+Apply the package to the fixture corpus and build every document: the
+rendering QA checklist (covers, headers, labels, stage styling) must pass on
+the whole corpus, not one document.
+
+==== Key points
+
+* Apply to the fixture corpus.
+* Build every document.
+* QA on the corpus, not one document.
+
+== Knowledge check 2
+
+. *What declares a taste?*
++
+* A. TasteConfig — the attributes and defaults
+* B. a PDF template
+* C. a flavor gem
+* D. a processor
++
+*Answer: A.* TasteConfig declares the taste's overrides and defaults.
+
+. *What does base-taste mean?*
++
+* A. a taste chained on another taste
+* B. a separate flavor
+* C. a font
+* D. a release channel
++
+*Answer: A.* base-taste chains a taste on another taste.
+
+. *In an inheritance chain, which value wins?*
++
+* A. the nearest declared value
+* B. the first ever declared
+* C. the oldest
+* D. the default always
++
+*Answer: A.* The nearest declaration wins.
+
+. *How is a taste consumed?*
++
+* A. as a referenced package
+* B. by copying into each repo
+* C. by editing the flavor
+* D. by a commit message
++
+*Answer: A.* Consumers reference the taste package.
+
+. *Where is the taste tested?*
++
+* A. on the whole fixture corpus
+* B. on one document only
+* C. never
+* D. in the exam only
++
+*Answer: A.* Rendering QA runs on the whole corpus.
+
+== Lab 2 — Implement a TasteConfig and test it on the corpus
+
+*Objective.* Build a taste package over the fixture base flavor and QA it.
+
+*Steps.*
+
+. Write a TasteConfig over the base flavor with attribute and i18n overrides.
+. Add a base-taste chain for one layer.
+. Package the taste and apply it to the fixture corpus.
+. Build all documents; run the QA checklist.
+
+*Acceptance criteria.*
+
+* TasteConfig declared with overrides and inheritance
+* the package is referenced by the corpus
+* the corpus builds green
+

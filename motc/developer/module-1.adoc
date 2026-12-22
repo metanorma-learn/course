@@ -1,0 +1,131 @@
+= MOTC — Developer track — Module 1 — The customization tier map: what a taste can and cannot change
+
+:duration: 90 min
+:units: 3
+:lab: Lab 1
+:knowledge-check: KC 1
+
+== Module outcomes
+
+* distinguish flavor, taste and theme
+* state the boundary of the extension surface
+* decision a brief across the tiers
+
+== Units
+
+=== Unit 1.1 — The three tiers: flavor, taste, theme
+
+*Video lesson — 10 min*
+
+A *flavor* is a standards body's document model. A *taste* is an
+organisation's configuration overlay on a base flavor — attributes, localized
+labels, notices, stylesheets. A *theme* is the presentation layer: CSS and
+templates.
+
+The tier tells you what a change touches: the model, the configuration, or
+the look.
+
+==== Key points
+
+* flavor = document model; taste = configuration overlay; theme = presentation.
+* Choose the smallest tier that does the job.
+* The tier decides what a change may touch.
+
+=== Unit 1.2 — The boundary: no product code
+
+*Video lesson — 10 min*
+
+The MNCD credential covers the external extension surface only: a taste +
+theme package that changes configuration and presentation — no product code.
+
+Flavor gems, processors, XSLT, plugins and the core are core product
+development: internal training or upstream contribution. Needs beyond a taste
+route to upstream or a product engagement.
+
+==== Key points
+
+* MNCD = extension surface: taste + theme, no product code.
+* Product code is never publicly certified.
+* Beyond a taste → upstream or engagement.
+
+=== Unit 1.3 — Decisioning a brief: taste vs theme vs escalate
+
+*Video lesson — 10 min*
+
+From a brand brief, decide the tier: can it be done as configuration
+(attributes, labels, notices) in a taste? Is it purely presentation (theme)?
+Or does it need a new structure or validation (escalate)?
+
+Write the decision memo: the choice and the justification against the taste
+limitations — it is the first exam task and a critical gate.
+
+==== Key points
+
+* Decision memo: taste, theme, or escalate.
+* Justify against the taste limits (no structure or validation).
+* The memo is a critical exam task.
+
+== Knowledge check 1
+
+. *What is a taste?*
++
+* A. an organisation's configuration overlay on a base flavor
+* B. a new document model
+* C. a CSS file only
+* D. a fork of Metanorma
++
+*Answer: A.* A taste is a configuration overlay on a base flavor.
+
+. *What can a taste change?*
++
+* A. configuration: attributes, labels, notices, stylesheets
+* B. document structure and validation
+* C. the product code
+* D. the standard's clauses
++
+*Answer: A.* A taste changes configuration, not structure or validation.
+
+. *What is the boundary of the MNCD extension surface?*
++
+* A. no product code — taste and theme only
+* B. flavor gems allowed
+* C. XSLT allowed
+* D. processors allowed
++
+*Answer: A.* MNCD covers the extension surface without product code.
+
+. *A brief needs a new clause structure. What do you do?*
++
+* A. escalate — beyond a taste
+* B. write a taste anyway
+* C. change the CSS
+* D. ignore it
++
+*Answer: A.* New structure escapes the taste surface: escalate to upstream or engagement.
+
+. *What is the first exam task of MNCD?*
++
+* A. a decision memo choosing the tier
+* B. a font manifest
+* C. a PDF
+* D. a registry
++
+*Answer: A.* The decision memo is the first task and a critical gate.
+
+== Lab 1 — Write the tier decision memo
+
+*Objective.* Decide the customization tier for a brand brief and justify it.
+
+*Steps.*
+
+. Read the fixture brand brief.
+. Decide: taste, theme-only, or escalate.
+. Write the decision memo with the justification against the taste limits.
+. List what you will change per tier.
+
+*Acceptance criteria.*
+
+* the tier decision is stated and justified
+* the memo references the taste limitations
+* the plan follows the chosen tier
+

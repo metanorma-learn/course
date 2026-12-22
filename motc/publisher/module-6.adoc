@@ -1,0 +1,113 @@
+= MOTC — Publisher track — Module 6 — Collections and cross-linking
+
+:duration: 60 min
+:units: 2
+:lab: Lab 6
+:knowledge-check: KC 6
+
+== Module outcomes
+
+* build a collection with cross-links between documents
+* configure aggregate discovery by organisation and topic
+
+== Units
+
+=== Unit 6.1 — Collections and cross-links
+
+*Video lesson — 10 min*
+
+A *collection* groups documents that cite one another: a family, a suite of
+parts, a co-publication. The collection manifest names the members and their
+order; cross-references between the members become links in the rendered
+output.
+
+A collection is configured, not copied: the member documents keep their own
+repositories and releases.
+
+==== Key points
+
+* A collection groups related documents.
+* The manifest names the members and order.
+* Cross-references between members resolve to links.
+
+=== Unit 6.2 — Aggregate discovery: organisations and topics
+
+*Video lesson — 10 min*
+
+The aggregate finds repositories by *organisation* and *topic* (e.g. the
+`metanorma-release` topic). Discovery is declared in the aggregate manifest:
+which organisations to scan, which topic selects the repositories.
+
+An explicit repository list overrides discovery when needed. Discovery means a
+new repository joins the registry without editing the site.
+
+==== Key points
+
+* Discovery by organisation and topic.
+* Explicit repo lists override discovery.
+* A new repository joins the registry without editing the site.
+
+== Knowledge check 6
+
+. *What is a collection?*
++
+* A. a group of related documents that cross-reference each other
+* B. a single PDF
+* C. a git branch
+* D. a theme
++
+*Answer: A.* A collection groups related documents and their cross-links.
+
+. *How does aggregation discover repositories?*
++
+* A. by organisation and topic
+* B. by manual list only
+* C. by file name
+* D. by commit hash
++
+*Answer: A.* Discovery scans organisations filtered by a topic.
+
+. *What does an explicit repository list do?*
++
+* A. overrides discovery
+* B. breaks the registry
+* C. disables validation
+* D. deletes releases
++
+*Answer: A.* A repo list overrides the discovery configuration.
+
+. *What happens when a new repository is added with the topic?*
++
+* A. it joins the registry on the next aggregate
+* B. the site must be edited
+* C. it is rejected
+* D. nothing
++
+*Answer: A.* Discovery picks the new repository up automatically.
+
+. *What does the collection manifest declare?*
++
+* A. the members and their order
+* B. the font
+* C. the license price
+* D. the exam tasks
++
+*Answer: A.* The manifest names member documents and the ordering.
+
+== Lab 6 — Build a collection and configure discovery
+
+*Objective.* Create a cross-linked collection and see discovery find it.
+
+*Steps.*
+
+. Create a collection manifest for two fixture documents with order and cross-links.
+. Build the collection; verify the links resolve.
+. Configure the aggregate to discover by organisation and topic.
+. Add a new fixture repository with the topic and re-aggregate.
+
+*Acceptance criteria.*
+
+* collection members cross-link correctly
+* discovery finds the new repository without a site edit
+* the collection appears in the registry
+

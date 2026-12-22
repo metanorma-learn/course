@@ -38,5 +38,5 @@ upstream contributions — not supervised participation.
 
 ## Validity
 
-Per program renewal policy (TODO, issue #12); the capstone renews with the
-newest versions of its underlying credentials.
+2 years; the capstone renews with the newest versions of its underlying
+credentials.

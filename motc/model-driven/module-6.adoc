@@ -1,0 +1,122 @@
+= MOTC — Model-driven track — Module 6 — Change management: regeneration and diff discipline
+
+:duration: 90 min
+:units: 3
+:lab: Lab 6
+:knowledge-check: KC 6
+
+== Module outcomes
+
+* regenerate after a model change
+* explain the regeneration delta
+* keep a disciplined change record
+
+== Units
+
+=== Unit 6.1 — Regeneration: change the model and rebuild
+
+*Video lesson — 10 min*
+
+The model-driven promise: change the model — add a class, change an attribute
+type — rebuild the document, and the document reflects the change. Do this on
+the fixture to see the loop.
+
+==== Key points
+
+* Change the model, rebuild, the document follows.
+* The regeneration loop is the core skill.
+* Do it on the fixture.
+
+=== Unit 6.2 — The regeneration delta
+
+*Video lesson — 10 min*
+
+The *regeneration delta* is the difference between the document before and
+after the model change: the generated diagrams, tables, definitions that
+changed. It is the proof of model-drivenness — and the critical gate of the
+MNCM exam.
+
+==== Key points
+
+* The delta is the before/after difference on model change.
+* The delta proves model-drivenness.
+* It is the MNCM critical gate.
+
+=== Unit 6.3 — Diff discipline and change management
+
+*Video lesson — 10 min*
+
+Review the delta as a change: what moved, what was added, what vanished.
+A change in the document with no model reason is a defect; a model change with
+no document consequence is a missed regeneration.
+
+==== Key points
+
+* Review the delta as a change.
+* Document change without model reason = defect.
+* Model change without document consequence = missed regeneration.
+
+== Knowledge check 6
+
+. *What is the regeneration loop?*
++
+* A. change the model, rebuild the document, the document follows
+* B. edit the PDF by hand
+* C. copy the diagram
+* D. re-run the exam
++
+*Answer: A.* Change the model, rebuild, the document follows.
+
+. *What is the regeneration delta?*
++
+* A. the before/after difference in the document after a model change
+* B. a git branch
+* C. a font metric
+* D. a release channel
++
+*Answer: A.* The delta is the document difference caused by the model change.
+
+. *Why is the regeneration delta important?*
++
+* A. it is the proof of model-drivenness and a critical gate
+* B. it makes PDFs smaller
+* C. it signs commits
+* D. it sets the language
++
+*Answer: A.* It proves the document really regenerates from the model.
+
+. *A document change appears with no model reason. What is it?*
++
+* A. a defect
+* B. a feature
+* C. a release
+* D. a credential
++
+*Answer: A.* An unexplained document change is a defect.
+
+. *A model change produces no document change. What does that indicate?*
++
+* A. a missed regeneration
+* B. a typo
+* C. a font issue
+* D. a valid result
++
+*Answer: A.* The document failed to regenerate — a missed regeneration.
+
+== Lab 6 — Mutate the model and verify the regeneration delta
+
+*Objective.* Make a model change, regenerate, and review the delta.
+
+*Steps.*
+
+. Apply the supplied model change (add a class or attribute type).
+. Rebuild the document.
+. Capture the regeneration delta.
+. Review the delta and confirm the document reflects the change.
+
+*Acceptance criteria.*
+
+* the rebuilt document reflects the model change
+* the delta is captured and reviewed
+* the build is green
+

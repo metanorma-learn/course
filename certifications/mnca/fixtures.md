@@ -3,7 +3,7 @@
 What the labs and the exam run against. Fixtures are ordinary repositories
 built from the org template pattern; nothing in them is product code.
 
-## Fixture A — `mnca-doc` (document repo, labs M1–M7, M9)
+## Fixture A — `mnca-doc` (document repo, most author-track labs)
 
 A document repository in the standard layout:
 
@@ -21,7 +21,7 @@ taste/                   # the org taste, consumed read-only
 Labs state which stubs to complete; the pristine build must pass *before* the
 first lab instruction ("toolchain builds the pristine fixture").
 
-## Fixture B — `legacy-draft.docx` (conversion corpus, lab M8, exam task)
+## Fixture B — `legacy-draft.docx` (conversion corpus, Module 10 lab, exam task)
 
 A deliberately realistic Word draft containing: 6+ pages; 2 tables (one with
 spanning cells and a footnote); 1 figure with caption; 3 footnotes; 5
@@ -30,7 +30,7 @@ not yet in ModSpec form; one bilingual passage; at least two conversion traps
 (mis-styled headings, an unstyled cross-reference). Generated once, versioned,
 checksum-pinned — candidates must not regenerate it.
 
-## Fixture C — `mnca-broken` (break-fix corpus, lab M9)
+## Fixture C — `mnca-broken` (break-fix corpus, Module 4 lab)
 
 The fixture A document with five seeded defects, one per top validation-failure
 class (unresolved Xref, unresolved reference, malformed terms section,

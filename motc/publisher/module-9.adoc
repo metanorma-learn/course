@@ -1,0 +1,126 @@
+= MOTC — Publisher track — Module 9 — Rehearsal: full 8-task mock
+
+:duration: 90 min
+:units: 3
+:lab: Lab 9
+:knowledge-check: KC 9
+
+== Module outcomes
+
+* rehearse the 8 MNCP exam tasks
+* explain the critical gates
+* self-score against the rubric
+
+== Units
+
+=== Unit 9.1 — The 8 exam tasks
+
+*Video lesson — 10 min*
+
+The MNCP exam has 8 tasks on a fixture corpus of three document repositories
+and a registry-site skeleton: routing; identifiers; release; aggregation;
+registry (critical); automation (critical); governance; obsolescence.
+
+Walk the task list: each names the artifacts you produce and the domain it
+scores.
+
+==== Key points
+
+* 8 tasks across the 8 domains.
+* Fixtures: three repo + registry-site skeleton.
+* Each task names its artifacts.
+
+=== Unit 9.2 — The critical gates
+
+*Video lesson — 10 min*
+
+Two critical gates decide the outcome: the registry must pass schema
+validation with the expected document set, and the CI loop must be green
+end-to-end with the cache persisted.
+
+A critical gate failing fails the attempt regardless of points.
+
+==== Key points
+
+* Critical: schema-valid registry with the expected document set.
+* Critical: CI loop green end to end, cache persisted.
+* Critical failures fail the attempt.
+
+=== Unit 9.3 — Self-score against the rubric
+
+*Video lesson — 10 min*
+
+Score your mock artifacts against the rubric: critical gates first, then the
+points (≥80%). Record the lost points — that is the revision list before
+booking the exam.
+
+==== Key points
+
+* Critical gates first, then points.
+* ≥80% of rubric points.
+* The lost-points list is the revision list.
+
+== Knowledge check 9
+
+. *How many tasks does the MNCP exam have?*
++
+* A. 8
+* B. 7
+* C. 6
+* D. 5
++
+*Answer: A.* The MNCP exam has 8 tasks.
+
+. *Which of these is a critical gate for MNCP?*
++
+* A. registry passes schema validation
+* B. the PDF is under 1 MB
+* C. the cover uses a logo
+* D. the commit message is long
++
+*Answer: A.* Schema-valid registry with the expected document set is critical.
+
+. *What else is critical for MNCP?*
++
+* A. CI loop green end-to-end with cache persisted
+* B. a certain number of commits
+* C. a signed tag
+* D. a specific font
++
+*Answer: A.* The CI loop must be green end to end with cache persisted.
+
+. *What is the scoring rule?*
++
+* A. all critical gates AND at least 80% of points
+* B. any one task
+* C. 50% of points
+* D. a reviewer's opinion
++
+*Answer: A.* All critical gates plus at least 80% of points.
+
+. *What do you do with the points lost in a mock?*
++
+* A. make them the revision list
+* B. ignore them
+* C. hide them
+* D. delete the report
++
+*Answer: A.* The lost points name what to revise before the exam.
+
+== Lab 9 — Full MNCP mock exam
+
+*Objective.* Complete the 8 MNCP tasks under the clock and self-score.
+
+*Steps.*
+
+. In the exam fixture corpus, create your working branch.
+. Complete the 8 tasks under the time limit.
+. Stop at the clock; push the branch.
+. Score your artifacts against the rubric, critical gates first.
+
+*Acceptance criteria.*
+
+* the 8 tasks attempted in the time limit
+* the registry validates
+* a self-score with the revision list
+

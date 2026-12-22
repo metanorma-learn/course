@@ -1,0 +1,135 @@
+= MOTC — Model-driven track — Module 2 — lutaml/ea: native QEA/EAP, XMI legacy, lutaml-uml bridge
+
+:duration: 120 min
+:units: 4
+:lab: Lab 2
+:knowledge-check: KC 2
+
+== Module outcomes
+
+* parse an Enterprise Architect .qea model
+* explain the XMI legacy path
+* use the lutaml-uml bridge
+
+== Units
+
+=== Unit 2.1 — Enterprise Architect and the native .qea format
+
+*Video lesson — 10 min*
+
+Enterprise Architect stores a model in a native `.qea` (or `.eap`) file: an
+SQLite (or Jet) database of packages, elements, relationships and diagrams.
+That is the model the modeller maintains — parse it directly, not an export.
+
+==== Key points
+
+* EA's native model file is .qea/.eap.
+* Parse it directly — no export step.
+* Packages, elements, relationships, diagrams live in it.
+
+=== Unit 2.2 — Parsing QEA/EAP with lutaml/ea
+
+*Video lesson — 10 min*
+
+`lutaml/ea` reads the native `.qea`/`.eap` files: packages, classes,
+attributes, relationships, diagrams, into the LutaML model layer. From there
+the model be queried and generated.
+
+==== Key points
+
+* lutaml/ea parses native .qea/.eap.
+* It loads packages, classes, diagrams into the LutaML model.
+* The parsed model is the generator's input.
+
+=== Unit 2.3 — XMI as legacy interop
+
+*Video lesson — 10 min*
+
+XMI is the interchange format Enterprise Architect has exported for years.
+It is supported as legacy interop: older models arrive in XMI and are read —
+but the native format is the current path.
+
+==== Key points
+
+* XMI is supported as legacy interop.
+* Native .qea is the current path.
+* Accept XMI where the source provides it.
+
+=== Unit 2.4 — The lutaml-uml bridge
+
+*Video lesson — 10 min*
+
+`lutaml-uml` bridges UML models to the LutaML model layer: classes,
+associations and multiplicities as queryable entities and as generated
+diagrams and tables.
+
+==== Key points
+
+* lutaml-uml bridges UML models into the LutaML model layer.
+* Classes and associations become queryable entities.
+* Diagrams and tables are generated from it.
+
+== Knowledge check 2
+
+. *What format is an Enterprise Architect native model?*
++
+* A. .qea (or .eap)
+* B. .docx
+* C. .pdf
+* D. .adoc
++
+*Answer: A.* EA stores its model natively in .qea/.eap.
+
+. *What does lutaml/ea do?*
++
+* A. parses native .qea/.eap models
+* B. renders PDFs
+* C. manages fonts
+* D. runs a registry
++
+*Answer: A.* lutaml/ea reads the native EA model.
+
+. *What status does XMI have?*
++
+* A. legacy interop
+* B. the only format
+* C. unsupported
+* D. a flavor
++
+*Answer: A.* XMI is supported as legacy interop.
+
+. *What does lutaml-uml bridge?*
++
+* A. UML models to the LutaML model layer
+* B. PDF to HTML
+* C. YAML to JSON
+* D. the exam to the course
++
+*Answer: A.* lutaml-uml bridges UML models.
+
+. *What does the parsed EA model provide to the document?*
++
+* A. diagrams, tables and definitions
+* B. fonts
+* C. flavor gems
+* D. release channels
++
+*Answer: A.* The model supplies the generated diagrams, tables and definitions.
+
+== Lab 2 — Parse the EA fixture and generate a diagram
+
+*Objective.* Parse a QEA fixture with lutaml/ea and generate one diagram.
+
+*Steps.*
+
+. Parse the fixture .qea file.
+. List its packages and classes.
+. Generate one diagram from a class.
+. Inspect the generated diagram and the queried entities.
+
+*Acceptance criteria.*
+
+* the QEA parses
+* classes and packages are listed
+* a diagram is generated
+
