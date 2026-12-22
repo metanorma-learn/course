@@ -103,7 +103,10 @@ live inside `course` until a separate repository is justified.
   and Programme 2 (editorial track modules 1–7), delivered on the IHO
   e-Learning Centre (`ubstopics`, chapter-named VOD lessons, Exam quizzes,
   labs, records).
-* CIE: see issue #15.
+* CIE rendering: `deliveries/cie/` — Programme 1 (CIE Publication Register and
+  dissemination workflows in Conormis) and Programme 2 (CIE Metanorma authoring
+  and editorial workflows), with outline, module content, delivery plan and
+  runbook.
 
 == Delivery modes
 
@@ -171,11 +174,12 @@ model-driven (7), developer (7); `manifest.json` and `capability-map.yml`
 (4 credentials); the MNCA certification artifacts (blueprint, handbook, exam
 tasks, practice set, cram sheet) and the other credential blueprints;
 credentials (Open Badges 3.0 definition, registry schema); instructor kit and
-RC- trainer; versioning, governance and records policies; the labs model; the
-IHO delivery rendering; learn-site (self-serve site, practice engine).
+RC- trainer; versioning, governance and records policies; the labs template and
+graders; the IHO and CIE delivery renderings; learn-site (self-serve site,
+practice engine). CI: manifest/audit gate (course), site build (learn-site).
 
 Next:
 
-. Labs fixtures and automated graders (issue #20).
-. CIE delivery (issue #15); IHO production.
+. IHO production and handover (M3).
+. CIE training handover.
 . Publish learn-site once visibility is decided.
