@@ -49,9 +49,9 @@ timed mode, review mode (explanation per option), section drills, and
 | Credential | Blueprint | MOTC track | Certification artifacts |
 |---|---|---|---|
 | MNCA — Author | **v1.0** | `motc/author/` — 11 modules | handbook, exam tasks; 20-item practice set + timed mock (site); cram sheet; capability map D1–D9 |
-| MNCP — Publisher | **v1.0** | `motc/publisher/` — 9 modules | blueprint; capability map D1–D8 |
-| MNCM — Model-driven Engineer | **v1.0** | `motc/model-driven/` — 7 modules | blueprint; capability map D1–D6 |
-| MNCD — Developer | **v1.0** | `motc/developer/` — 7 modules | blueprint; capability map D1–D6 |
+| MNCP — Publisher | **v1.0** | `motc/publisher/` — 9 modules | handbook; 20-item practice set + timed mock (site); cram sheet; capability map D1–D8 |
+| MNCM — Model-driven Engineer | **v1.0** | `motc/model-driven/` — 7 modules | handbook; 20-item practice set + timed mock (site); cram sheet; capability map D1–D6 |
+| MNCD — Developer | **v1.0** | `motc/developer/` — 7 modules | handbook; 20-item practice set + timed mock (site); cram sheet; capability map D1–D6 |
 | MNCX — Expert | **v1.0** capstone spec | — (assessment-only) | capstone spec |
 
 The `motc/editorial/` track (7 modules) is a delivery-oriented track (IHO

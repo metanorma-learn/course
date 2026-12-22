@@ -1,0 +1,97 @@
+= MNCM — Candidate handbook
+
+:credential: Metanorma Certified Model-driven Engineer (MNCM)
+:blueprint: 1.0
+:status: draft 1.0 — for review
+
+== The credential
+
+The **Metanorma Certified Model-driven Engineer (MNCM)** is a Metanorma Certified credential.
+Its claim: make a document whose diagrams, data tables, definitions, and vocabularies are generated from models — Sparx EA models (native .qea, or XMI as legacy interop) and EXPRESS schemas — and regenerate correctly when the model changes.
+
+The award is made on a performance exam graded on artifacts, not on course
+attendance. The full statement of the standard is the
+link:blueprint.md[exam blueprint] (v1.0).
+
+== Before the exam
+
+*Prerequisites:* MNCA. An experienced practitioner may take the exam
+directly (the exam-only path) — the course is preparation, never a requirement.
+
+*Preparation:* the MOTC model-driven track (`motc/model-driven/`) covers the blueprint
+domains; the
+link:practice-questions.md[free practice question set] is the on-ramp.
+
+*Registration:* via the exam booking process announced by the programme owner;
+a session is one 4-hour slot.
+
+== Exam format
+
+[cols="1,3"]
+|===
+|Model |Performance-based: performance-based on a model fixture (EA .qea + EXPRESS schema + document skeleton).
+|Duration |One session, 4 hours.
+|Tasks |6 tasks.
+|Environment |Model fixture (EA .qea + EXPRESS schema + document skeleton) in a browser workspace.
+|Scoring |Rubric; the regeneration delta (task 5) is the critical gate — the proof of model-drivenness.
+|Validity |2 years; renewal by re-examination or approved maintenance (see Renewal).
+|===
+
+The task families follow the blueprint domains — see the link:blueprint.md[blueprint].
+
+== Exam environment and rules
+
+* Work in the exam fixture repository: one branch per candidate, artefacts
+  committed to the branch.
+* No network beyond the toolchain; the fixture and the org taste are provided.
+* The assigned tasks are performed within the time limit; the clock stops the
+  session.
+* All deliverables are committed and pushed before the time limit.
+* Identity is checked at the start of the session.
+* The exam content is confidential; sharing it voids the attempt.
+
+== Scoring and results
+
+* The rubric has *critical* items (each must pass) and *points* (≥80% required).
+* A pass requires all critical items and the points threshold.
+* Results are communicated after grading; a failed critical item fails the
+  attempt regardless of points.
+* Failed attempts may be retaken — after the published waiting period; the
+  highest passing result is retained.
+
+== Appeals
+
+A candidate may appeal a result within the published window: the appeal asks
+for a re-score of the artifacts against the rubric. The appeal is reviewed by
+a grader not involved in the original assessment.
+
+== Validity and renewal
+
+* A credential is valid for *2 years* from issue.
+* Renewal: re-examination, or approved maintenance activity (CPD) in the
+  credential's domains.
+* When a blueprint version is superseded, the credential is valid until its
+  own expiry; renewal uses the current blueprint.
+
+== Accommodations
+
+Requests for accommodations are made at booking: time adjustments or
+equivalent arrangements that preserve the assessment's integrity.
+
+== After a pass
+
+The credential is issued as a verifiable credential (Open Badges 3.0) by
+Ribose, the steward of Metanorma; it is recorded in the public credential
+registry and verifiable at its public URL.
+
+== Version alignment
+
+[cols="1,2"]
+|===
+|Blueprint |1.0
+|Exam |MNCM exam v1.0
+|MOTC track |MOTC model-driven track v0.1
+|===
+
+A blueprint or exam version bump is a change event with a sunset notice; see
+the programme versioning policy in `docs/versioning.adoc`.
