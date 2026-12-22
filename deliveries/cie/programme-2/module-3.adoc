@@ -1,0 +1,123 @@
+= CIE Programme 2 — Module 3 — Clause structure, terms and definitions, cross-references
+
+:duration: 90 min
+:units: 3
+:lab: Lab 3
+:knowledge-check: KC 3
+
+== Module outcomes
+
+* structure CIE clauses
+* author terms and definitions
+* write anchors and cross-references
+
+== Units
+
+=== Unit 3.1 — Clauses and levels
+
+*Video lesson — 10 min*
+
+Headings carry the clause structure: `==` clause, `===` subclause — numbering
+is generated. The CIE flavour follows the ISO document structure: foreword,
+introduction, scope, terms, clauses, annexes, bibliography.
+
+Write the title, not the number; get the level right or the document renumbers.
+
+==== Key points
+
+* Headings = clause structure; numbers generated.
+* CIE flavour = ISO document structure.
+* Wrong level renumbers the document.
+
+=== Unit 3.2 — Anchors and cross-references
+
+*Video lesson — 10 min*
+
+An anchor `[[sec-…]]` is a clause's identity; a cross-reference is
+`<<anchor>>` (optionally `<<anchor,link text>>`). Never type a clause number in
+a reference: the anchor follows the identity.
+
+==== Key points
+
+* `[[anchor]]` for identity; `<<anchor>>` for a reference.
+* Never type clause numbers.
+
+=== Unit 3.3 — Terms and definitions
+
+*Video lesson — 10 min*
+
+A terms and definitions clause is a list of entries: the term, its
+definition, the source. Each entry is a separate element — the renderer numbers
+the entries and builds the glossary.
+
+Document terms in CIE notes draw on the CIE vocabularies; cite the source.
+
+==== Key points
+
+* Terms: term, definition, source — separate elements.
+* The renderer numbers entries and builds the glossary.
+
+== Knowledge check 3
+
+. *What does `==` mark?*
++
+* A. a clause
+* B. a table
+* C. a footnote
+* D. a font
++
+*Answer: A.* `==` is a clause heading; numbering is generated.
+
+. *How do you cross-reference a clause with anchor sec-depth?*
++
+* A. <<sec-depth>>
+* B. see 3.1
+* C. link:sec-depth[]
+* D. #sec-depth#
++
+*Answer: A.* `<<anchor>>` is the cross-reference.
+
+. *What does a term entry need?*
++
+* A. term, definition and source
+* B. only the term
+* C. only the source
+* D. a colour
++
+*Answer: A.* Term, definition and source are separate elements.
+
+. *Why not type clause numbers in references?*
++
+* A. they go stale; anchors follow identity
+* B. it is slower
+* C. it is hard to type
+* D. numbers are banned
++
+*Answer: A.* Use anchors; numbers move with structure.
+
+. *Who numbers terms entries and builds the glossary?*
++
+* A. the renderer
+* B. the author
+* C. the reviewer
+* D. the font
++
+*Answer: A.* The renderer numbers entries and builds the glossary.
+
+== Lab 3 — Author clauses, terms and xrefs in a CIE note
+
+*Objective.* Write a clause set with anchors, cross-references and a term entry.
+
+*Steps.*
+
+. Add two clauses and a term entry to the fixture CIE note.
+. Anchor them and reference one from the text.
+. Set the term's source.
+. Compile and verify numbering, links and the glossary.
+
+*Acceptance criteria.*
+
+* clauses numbered correctly
+* cross-reference resolves
+* term entry renders with source
+

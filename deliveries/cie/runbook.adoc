@@ -1,0 +1,69 @@
+= CIE training programmes — runbook
+
+How the CIE training programmes are set up, run and closed out. Companion to
+link:delivery-plan.adoc[delivery-plan.adoc].
+
+== Before the session
+
+. Confirm access: the Conormis CIE workspace with the fixture register
+  (Programme 1); the Metanorma toolchain with the CIE flavour
+  (`metanorma-cie`, current release) and `mn-samples-cie` (Programme 2).
+. Install and smoke-test the toolchain: compile one CIE sample to HTML and PDF.
+
+----
+metanorma compile -t cie -x html,pdf sources/cie-tn-001-2014.adoc
+----
+
+. Confirm each participant has the fixture repository and a GitHub account
+  where lab submissions are pushed.
+. Read the programme outline (`programme-1/outline.adoc`,
+  `programme-2/outline.adoc`) and the module for the session.
+
+== Programme 1 — sessions (register and dissemination)
+
+[cols="1,3"]
+|===
+|Module 1–2 |The register record; register operations. Lab 1, Lab 2 — the record, validation, history.
+|Module 3 |Migration and reconciliation. Lab 3 — import, decide, report.
+|Module 4 |Dissemination. Lab 4 — catalogue, Crossref/Scholar, Relaton, public dataset.
+|Module 5–6 |Book trade and licensing; website integration and publication actions. Lab 5, Lab 6.
+|===
+
+== Programme 2 — sessions (CIE authoring and editorial)
+
+[cols="1,3"]
+|===
+|Module 1–2 |Metanorma and the CIE flavour; the CIE document model and identifiers. Lab 1, Lab 2.
+|Module 3–4 |Clauses, terms, xrefs; tables, figures, formulas. Lab 3, Lab 4.
+|Module 5 |Validation warnings, comments and dispositions. Lab 5.
+|Module 6 |HTML/PDF generation and the sample exercise — the capstone. Lab 6.
+|===
+
+== Lab operation
+
+* Each lab is defined in its module (`== Lab …`): objective, steps, acceptance
+  criteria.
+* Participants work in the fixture workspace (Programme 1) or on the fixture
+  CIE note / mn-samples-cie (Programme 2), and submit by pushing a branch.
+* The trainer reviews against the lab's acceptance criteria.
+
+== Records
+
+* Knowledge check results and lab submissions per participant are recorded per
+  `docs/records.adoc`.
+* Completion evidence: all module knowledge checks passed + labs accepted.
+
+== Troubleshooting
+
+[cols="1,3"]
+|===
+|The CIE flavour does not load |Install the current `metanorma-cie` release; confirm `:mn-document-class: cie`.
+|A sample does not compile |Compare with the sample's `TRANSCRIPTION-NOTES.adoc`; check the toolchain version (the samples lock to a metanorma release).
+|Missing fixture data |Escalate to the CIE coordinator; do not substitute live CIE data without agreement.
+|===
+
+== Close-out
+
+* Review the cohort feedback; note content issues for the next revision.
+* Hand over the materials: this directory (`deliveries/cie/`), the delivery
+  plan and this runbook.

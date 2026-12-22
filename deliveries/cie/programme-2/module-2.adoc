@@ -1,0 +1,154 @@
+= CIE Programme 2 — Module 2 — The CIE document model: document types and identifiers
+
+:duration: 90 min
+:units: 4
+:lab: Lab 2
+:knowledge-check: KC 2
+
+== Module outcomes
+
+* choose the right CIE document type
+* get the CIE identifier right
+* handle co-publication and languages
+
+== Units
+
+=== Unit 2.1 — Document types: technical note, report, standard, position statement, proceedings
+
+*Video lesson — 10 min*
+
+The CIE flavour derives the primary identifier from `:doctype:`,
+`:docnumber:` and the year (`:copyright-year:` or `:published-date:`):
+
+----
+:doctype: technical-note    → CIE TN 001:2014
+:doctype: technical-report  → CIE 015:2023
+:doctype: international-standard → CIE S 017/E:2020
+:doctype: position-statement → CIE PS 001:2021
+:doctype: proceedings, :docnumber: 051 → CIE x051:2025
+----
+
+Choose the document type that the publication actually is.
+
+==== Key points
+
+* `:doctype:` + `:docnumber:` + year → the identifier.
+* technical-note, technical-report, international-standard, position-statement, proceedings.
+
+=== Unit 2.2 — The CIE identifier from doctype, docnumber and year
+
+*Video lesson — 10 min*
+
+The identifier is generated, not typed: the flavour builds it from the
+document type, the number and the year. `:partnumber:` adds the part
+(`CIE S 014-1/E:2019`); `:language:` adds the language code (`/E`, `/F`, `/G`).
+
+An explicit `:docidentifier:` overrides the generated identifier — use it only
+when the record says so.
+
+==== Key points
+
+* Identifier generated from doctype, docnumber, year.
+* partnumber and language code are part of it.
+* docidentifier overrides only when necessary.
+
+=== Unit 2.3 — Co-publication with ISO and IEC
+
+*Video lesson — 10 min*
+
+CIE documents are co-published with ISO and IEC:
+
+* `:copublisher: ISO` (or `IEC`, or a list) → the CIE-led joint identifier
+  (`CIE ISO 11664-1:2019`);
+* `:iso-reference: ISO 11664-1:2019` → the identical-to-ISO identifier;
+* `:iec-identifier: IEC 62471:2006` → the CIE/IEC dual-published identifier;
+* `:docidentifier-additional:` adds further typed identifiers.
+
+Use the attribute the agreement names.
+
+==== Key points
+
+* copublisher / iso-reference / iec-identifier / docidentifier-additional.
+* Use the attribute the co-publication agreement names.
+
+=== Unit 2.4 — Languages: en, fr, de and the language code
+
+*Video lesson — 10 min*
+
+The CIE official languages are English, French and German: `:language: en`,
+`fr`, `de`. The flavour ships localized labels, stage names and document-type
+names for all three, and derives the identifier's language code (/E, /F, /G)
+from the document language.
+
+Wrong language = wrong labels and wrong identifier suffix.
+
+==== Key points
+
+* `:language: en|fr|de` — the CIE official languages.
+* Labels, stage names, type names localize.
+* The identifier language code follows `:language:`.
+
+== Knowledge check 2
+
+. *Which `:doctype:` gives `CIE TN 001:2014`?*
++
+* A. technical-note
+* B. technical-report
+* C. international-standard
+* D. proceedings
++
+*Answer: A.* `technical-note` produces the CIE TN nnn:yyyy identifier.
+
+. *Which attribute adds the part to an identifier?*
++
+* A. :partnumber:
+* B. :edition:
+* C. :isbn:
+* D. :doi:
++
+*Answer: A.* `:partnumber:` adds the part, e.g. CIE S 014-1/E:2019.
+
+. *Which attribute makes a CIE-led joint identifier with ISO?*
++
+* A. :copublisher: ISO
+* B. :iso-reference:
+* C. :docidentifier-additional:
+* D. :doctype:
++
+*Answer: A.* `:copublisher: ISO` produces the CIE-led joint identifier.
+
+. *What does `:iso-reference:` produce?*
++
+* A. the identical-to-ISO identifier
+* B. a font
+* C. a colour
+* D. a price
++
+*Answer: A.* `:iso-reference:` produces the identical-to-ISO identifier.
+
+. *Which languages are the CIE official languages for standards?*
++
+* A. English, French, German
+* B. English only
+* C. English and Spanish
+* D. all languages
++
+*Answer: A.* EN, FR, DE — the flavour ships labels for all three.
+
+== Lab 2 — Author the header and identifiers of a CIE note
+
+*Objective.* Set the CIE document type, number, year, language and identifiers correctly.
+
+*Steps.*
+
+. From the fixture brief, choose the document type and set the header attributes (doctype, docnumber, year, language).
+. Compile and check the generated CIE identifier.
+. Add a partnumber or a co-publication attribute from the brief and verify.
+. Check the labels appear in the document language.
+
+*Acceptance criteria.*
+
+* the identifier matches the brief
+* the language code is correct
+* localized labels render in the chosen language
+

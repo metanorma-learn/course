@@ -1,0 +1,5 @@
+{
+  "name": "MOTC lab",
+  "image": "metanorma/metanorma:latest",
+  "postCreateCommand": "metanorma --version"
+}

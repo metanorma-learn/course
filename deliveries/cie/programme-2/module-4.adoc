@@ -1,0 +1,124 @@
+= CIE Programme 2 — Module 4 — Tables, figures and formulas
+
+:duration: 75 min
+:units: 3
+:lab: Lab 4
+:knowledge-check: KC 4
+
+== Module outcomes
+
+* author CIE tables
+* place figures with captions
+* write formulas with stem
+
+== Units
+
+=== Unit 4.1 — Tables: headers, spanning, footnotes
+
+*Video lesson — 10 min*
+
+A table is a delimited block with `[cols]` and cell separators: `h|` header,
+`|` data, `a|` block content; `.2+` spans rows, `2+` spans columns. Give every
+table an anchor and a caption — the number comes from the caption.
+
+==== Key points
+
+* `[cols]`, `h|`, `a|`; spanning via `.2+` / `2+`.
+* Anchor + caption; number generated.
+
+=== Unit 4.2 — Figures: images, captions, numbering
+
+*Video lesson — 10 min*
+
+A figure is an image block with an anchor and a caption:
+
+----
+[[fig-1]]
+.Figure 1 — The CIE colour matching functions
+image::figure-1.png[width=70%]
+----
+
+The caption gives the number; the anchor lets the text reference it.
+
+==== Key points
+
+* Anchor + caption + image macro.
+* Reference the figure by anchor.
+* Width in the macro.
+
+=== Unit 4.3 — Formulas and symbols
+
+*Video lesson — 10 min*
+
+Formulas use a `stem` block or inline `stem:[…]`; the symbols and units follow
+the CIE conventions. Give a display formula an anchor and reference it.
+
+==== Key points
+
+* `stem` block and `stem:[…]` inline.
+* Anchor display formulas; reference them.
+
+== Knowledge check 4
+
+. *Which cell separator marks a header cell?*
++
+* A. h|
+* B. |
+* C. a|
+* D. d|
++
+*Answer: A.* `h|` marks a header cell.
+
+. *What does `.2+` before a cell do?*
++
+* A. spans the cell down two rows
+* B. spans two columns
+* C. sets width 2
+* D. bolds the text
++
+*Answer: A.* The `.2+` row span spans two rows.
+
+. *Where does a figure's number come from?*
++
+* A. its caption
+* B. the file name
+* C. the anchor
+* D. the author
++
+*Answer: A.* The caption gives the figure number.
+
+. *How is an inline formula written?*
++
+* A. stem:[…]
+* B. *…*
+* C. `…`
+* D. {…}
++
+*Answer: A.* Inline math uses the `stem:[…]` macro.
+
+. *What does every table need?*
++
+* A. an anchor and a caption
+* B. only a caption
+* C. nothing
+* D. a font
++
+*Answer: A.* Anchor and caption; the number is generated.
+
+== Lab 4 — Add a table, a figure and a formula to a CIE note
+
+*Objective.* Author the three content blocks and reference them.
+
+*Steps.*
+
+. Add a table with a header row and a spanning cell.
+. Add a figure with caption and anchor.
+. Add a display formula with `stem` and an anchor.
+. Reference one of them from the text; compile and check.
+
+*Acceptance criteria.*
+
+* table, figure, formula render with numbers
+* all have anchors and captions
+* a reference resolves
+

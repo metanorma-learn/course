@@ -1,0 +1,24 @@
+name: lab-grader
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    container:
+      image: metanorma/metanorma:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the document
+        run: metanorma compile -t iho -x xml,html sources/document.adoc
+      - name: Assert the lab acceptance criteria
+        run: |
+          set -e
+          echo "Replace this script with the lab's assertions."
+          test -f sources/document.adoc
+          # Example:
+          # grep -q 'sec-lab' sources/document.adoc
+          # test -s document.xml

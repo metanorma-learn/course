@@ -1,0 +1,132 @@
+= CIE Programme 2 — Module 1 — Metanorma and the CIE flavour
+
+:duration: 75 min
+:units: 3
+:lab: Lab 1
+:knowledge-check: KC 1
+
+== Module outcomes
+
+* explain what Metanorma is and what the CIE flavour adds
+* compile a CIE document
+* use the CIE sample repository
+
+== Units
+
+=== Unit 1.1 — What Metanorma is, and the CIE flavour
+
+*Video lesson — 10 min*
+
+Metanorma is a toolchain and a family of document metamodels for standards
+documents: AsciiDoc source, a document model, validated XML, many outputs.
+
+The CIE flavour (`:mn-document-class: cie`) is the CIE document model on the
+ISO structure: CIE-branded HTML and PDF, CIE document types and identifiers,
+EN/FR/DE labels.
+
+==== Key points
+
+* Metanorma = AsciiDoc + document model → validated XML → outputs.
+* The CIE flavour is the CIE document model.
+* `:mn-document-class: cie` selects it.
+
+=== Unit 1.2 — Installing the toolchain and compiling a CIE document
+
+*Video lesson — 10 min*
+
+Install Metanorma with the CIE flavour, then compile a CIE document to HTML and
+PDF:
+
+----
+metanorma compile -t cie -x html,pdf sources/cie-tn-001-2014.adoc
+----
+
+Read the output: the CIE-branded HTML (the `themes/cie` theme: logo, cover,
+palette) and the PDF.
+
+==== Key points
+
+* Install the toolchain; compile with `-t cie`.
+* HTML uses the CIE theme; PDF the CIE stylesheet.
+
+=== Unit 1.3 — The CIE sample repository: mn-samples-cie
+
+*Video lesson — 10 min*
+
+`metanorma/mn-samples-cie` carries five CIE Technical Note transcriptions
+(CIE TN 001:2014, TN 010:2019, TN 014:2023, TN 015:2023, TN 016:2026) with
+their images and `TRANSCRIPTION-NOTES.adoc`.
+
+Use it as the reference corpus: read a sample, compile it, and compare with the
+published note. The transcription notes record the decisions made.
+
+==== Key points
+
+* mn-samples-cie: five CIE Technical Note sources.
+* TRANSCRIPTION-NOTES.adoc records the decisions.
+* Read, compile, compare.
+
+== Knowledge check 1
+
+. *Which header attribute selects the CIE flavour?*
++
+* A. :mn-document-class: cie
+* B. :doctype: cie
+* C. :language: cie
+* D. :series: CIE
++
+*Answer: A.* `:mn-document-class: cie` selects the CIE flavour.
+
+. *Which command compiles a CIE document to HTML and PDF?*
++
+* A. metanorma compile -t cie -x html,pdf doc.adoc
+* B. metanorma build doc.adoc
+* C. metanorma doc adoc
+* D. metanorma pdf doc.adoc
++
+*Answer: A.* `compile` with `-t cie` and `-x html,pdf`.
+
+. *What does the CIE flavour add to the ISO structure?*
++
+* A. CIE document types, identifiers, EN/FR/DE labels and branding
+* B. a different markup language
+* C. a database
+* D. a registry
++
+*Answer: A.* The CIE flavour adds CIE types, identifiers, languages and branding.
+
+. *What is mn-samples-cie?*
++
+* A. the CIE sample corpus: five CIE Technical Notes in Metanorma
+* B. a font package
+* C. a register
+* D. an exam
++
+*Answer: A.* It holds five CIE Technical Note transcriptions.
+
+. *Where are the sampling decisions recorded?*
++
+* A. in TRANSCRIPTION-NOTES.adoc
+* B. in the PDF only
+* C. in an email
+* D. in the exam
++
+*Answer: A.* The transcription notes record the decisions.
+
+== Lab 1 — Compile a CIE sample document
+
+*Objective.* Install the toolchain, compile a sample, and inspect the CIE output.
+
+*Steps.*
+
+. Clone mn-samples-cie.
+. Compile one sample with `-t cie -x html,pdf`.
+. Open the HTML and PDF; find the CIE identifier and cover.
+. Read the sample's transcription notes.
+
+*Acceptance criteria.*
+
+* the sample compiles in HTML and PDF
+* the CIE identifier appears
+* one transcription note understood
+

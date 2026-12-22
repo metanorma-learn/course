@@ -1,0 +1,13 @@
+= MOTC lab template
+
+The starter repository a learner copies ("Use this template" → "Create a new
+repository", then "Code → Codespaces") to work a lab:
+
+* `.devcontainer/devcontainer.json` — a Codespace with the Metanorma image;
+* `sources/document.adoc` — the fixture document to edit;
+* `metanorma.yml` — the collection build;
+* `.github/workflows/grade.yml` — the grader: builds the document and checks
+  the lab's acceptance criteria on every push.
+
+Each lab in the MOTC states its own acceptance criteria (`== Lab …` in the
+module file); the grader workflow asserts them mechanically where possible.

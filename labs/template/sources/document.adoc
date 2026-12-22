@@ -1,0 +1,16 @@
+= MOTC lab fixture document
+
+:docnumber: 0
+:edition: 1.0
+:doctype: standard
+:language: en
+:mn-document-class: iho
+
+== Scope
+
+This is the MOTC lab fixture document.
+
+[[sec-lab]]
+== Lab section
+
+A clause to edit in the lab.
