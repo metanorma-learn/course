@@ -1,0 +1,122 @@
+= CIE Programme 2 — Module 5 — Validation warnings, comments and dispositions
+
+:duration: 75 min
+:units: 3
+:lab: Lab 5
+:knowledge-check: KC 5
+
+== Module outcomes
+
+* read and fix validation warnings
+* author reviewer comments and TODOs
+* record comment dispositions
+
+== Units
+
+=== Unit 5.1 — Reading the validation report and fixing warnings
+
+*Video lesson — 10 min*
+
+The build ends with a validation report: errors stop the build; warnings
+carry classes (missing table title, hanging paragraph, unresolved reference,
+term source missing). Fix the first error, then the largest warning class —
+fix the source, not the output.
+
+==== Key points
+
+* Errors first, then warning classes.
+* Fix the source; rebuild.
+
+=== Unit 5.2 — Reviewer comments and TODOs
+
+*Video lesson — 10 min*
+
+Annotate a draft with reviewer comments: anchor the start and the span,
+attach the reviewer with `[reviewer="Name",date=…,from=…,to=…]` and a
+`****` delimited comment; `TODO` becomes a reviewer note.
+
+Comments render in draft outputs only; the reviewer stays named.
+
+==== Key points
+
+* Comment block: anchor span + reviewer attributes + **** block.
+* TODO is a reviewer note.
+* Rendered in draft outputs only.
+
+=== Unit 5.3 — Dispositions: answering review comments
+
+*Video lesson — 10 min*
+
+A disposition records the answer to each comment: accepted, rejected with
+reason, deferred — with the change made. Every comment gets a disposition
+before the document moves forward; the disposition list is the review record.
+
+==== Key points
+
+* Every comment gets a disposition: accepted/rejected/deferred + change.
+* The disposition list is the review record.
+
+== Knowledge check 5
+
+. *What do you fix first in a validation report?*
++
+* A. errors, then the largest warning class
+* B. only style warnings
+* C. the first warning you see
+* D. nothing
++
+*Answer: A.* Errors first, then the largest warning class.
+
+. *Where should a validation fix go?*
++
+* A. the source
+* B. the output
+* C. the PDF
+* D. the email
++
+*Answer: A.* Fix the source, rebuild.
+
+. *How is a reviewer comment marked in AsciiDoc?*
++
+* A. a reviewer-attribute block with a **** delimited comment
+* B. a footnote
+* C. a table
+* D. a font
++
+*Answer: A.* The comment block names the reviewer and spans anchors.
+
+. *What is a disposition?*
++
+* A. the recorded answer to a comment
+* B. a font
+* C. a colour
+* D. a release
++
+*Answer: A.* A disposition answers a comment: accepted, rejected or deferred.
+
+. *What does a `TODO` become?*
++
+* A. a reviewer note
+* B. a table
+* C. a font
+* D. an identifier
++
+*Answer: A.* Metanorma treats TODO as an admonition label — a reviewer note.
+
+== Lab 5 — Fix a warning set and disposition a comment
+
+*Objective.* Clear warnings from a sabotaged CIE source and record a disposition.
+
+*Steps.*
+
+. Build the sabotaged CIE source; read the validation report.
+. Fix an error and the largest warning class.
+. Add a reviewer comment on a clause and a TODO.
+. Write the disposition for the comment.
+
+*Acceptance criteria.*
+
+* build is clean
+* comment and TODO render in draft
+* disposition recorded
+

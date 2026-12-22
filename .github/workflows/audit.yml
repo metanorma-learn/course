@@ -1,0 +1,25 @@
+name: audit
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Python deps
+        run: pip install pyyaml
+      - name: Rebuild the manifest and check it is current
+        run: |
+          node scripts/build-manifest.mjs
+          git diff --exit-code manifest.json
+      - name: Consistency audit
+        run: python3 scripts/audit.py

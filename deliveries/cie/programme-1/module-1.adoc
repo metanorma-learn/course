@@ -1,0 +1,130 @@
+= CIE Programme 1 — Module 1 — The CIE Publication Register: the authoritative record
+
+:duration: 60 min
+:units: 3
+:lab: Lab 1
+:knowledge-check: KC 1
+
+== Module outcomes
+
+* explain what the CIE Publication Register is
+* describe the publication metadata model
+* name the identifiers a CIE publication carries
+
+== Units
+
+=== Unit 1.1 — What the CIE Publication Register is
+
+*Video lesson — 10 min*
+
+The CIE Publication Register is the authoritative structured record of every
+CIE publication — one record per Publication ID. It replaces the Excel lead
+publications database and is the source for every CIE dissemination interface.
+
+The register is the source of truth for the catalogue, the website, the book
+trade data and the citation records.
+
+==== Key points
+
+* One record per Publication ID.
+* The register replaces the Excel lead database.
+* It is the source for every dissemination interface.
+
+=== Unit 1.2 — The publication metadata model
+
+*Video lesson — 10 min*
+
+A register record carries the publication metadata model: Publication ID,
+PubID CIE identifier, DOI, ISBN; titles in their languages; editions and dates;
+status; committees and divisions; licence and pricing metadata; relations —
+parts, supplements, corrigenda, supersession, linked datasets.
+
+Every field is a definition the register enforces; the metadata model is the
+contract between the register and every export.
+
+==== Key points
+
+* Metadata model: identifiers, titles, editions, dates, status, committees, licence, relations.
+* The model is the contract for every export.
+
+=== Unit 1.3 — Identifiers: Publication ID, PubID CIE, DOI, ISBN
+
+*Video lesson — 10 min*
+
+A CIE publication has several identifiers, each for a different purpose: the
+Publication ID (the register's record), the PubID CIE identifier (the CIE
+publication number), the DOI (citation), the ISBN (book trade).
+
+Validation checks each identifier's form and scope; a record has one of each
+where they apply.
+
+==== Key points
+
+* Publication ID, PubID CIE, DOI, ISBN — different purposes.
+* Validity rules check identifier form and scope.
+* One of each where they apply.
+
+== Knowledge check 1
+
+. *What is the CIE Publication Register?*
++
+* A. the authoritative structured record of every CIE publication
+* B. a PDF archive
+* C. a spreadsheet to edit
+* D. a website template
++
+*Answer: A.* The register is the authoritative record — one record per Publication ID.
+
+. *How many records does the register have per publication?*
++
+* A. one per Publication ID
+* B. one per language
+* C. one per format
+* D. one per author
++
+*Answer: A.* One record per Publication ID.
+
+. *Which identifier is the register's record key?*
++
+* A. Publication ID
+* B. DOI
+* C. ISBN
+* D. ONIX
++
+*Answer: A.* The Publication ID is the register's record key.
+
+. *Which identifiers can a publication carry?*
++
+* A. Publication ID, PubID CIE, DOI, ISBN
+* B. only the title
+* C. only the filename
+* D. the color
++
+*Answer: A.* Publication ID, PubID CIE, DOI and ISBN each serve a purpose.
+
+. *What is the metadata model for?*
++
+* A. the contract between the register and every export
+* B. a page layout
+* C. a font list
+* D. an invoice
++
+*Answer: A.* The metadata model defines fields and their rules for all exports.
+
+== Lab 1 — Read a register record and its identifiers
+
+*Objective.* Inspect a CIE register record: fields, identifiers, relations.
+
+*Steps.*
+
+. Open the fixture register record for a CIE publication.
+. List its identifiers and their values.
+. List its relations (parts, supersession, datasets).
+. Note one field the metadata model requires.
+
+*Acceptance criteria.*
+
+* identifiers listed with their purposes
+* relations listed
+* metadata fields identified
+

@@ -1,0 +1,125 @@
+= CIE Programme 1 — Module 3 — Migration and reconciliation: the Excel lead database
+
+:duration: 75 min
+:units: 3
+:lab: Lab 3
+:knowledge-check: KC 3
+
+== Module outcomes
+
+* import the Excel lead database with provenance
+* reconcile duplicates, conflicts and gaps
+* produce the reconciliation report
+
+== Units
+
+=== Unit 3.1 — Receiving the Excel lead database
+
+*Video lesson — 10 min*
+
+The CIE supplies its Excel lead publications database. The workbook is the
+starting point, not the destination: the register replaces it, and the
+workbook becomes an export thereafter.
+
+Every imported record carries its provenance: the workbook row it came from.
+
+==== Key points
+
+* The Excel lead database is the starting point.
+* Imported records carry provenance (source row).
+* After migration, the workbook is an export.
+
+=== Unit 3.2 — Importing one record per Publication ID with provenance
+
+*Video lesson — 10 min*
+
+The import is per Publication ID: one record, with provenance, and the
+register's validation applied. Rows that do not resolve to a Publication ID
+are reported, not silently dropped.
+
+==== Key points
+
+* One record per Publication ID.
+* Validation applies at import.
+* Unresolved rows reported.
+
+=== Unit 3.3 — Duplicates, conflicts and gaps — decisions recorded
+
+*Video lesson — 10 min*
+
+The reconciliation surfaces duplicates, conflicting values, and gaps. Each is
+decided and the decision is recorded — in the reconciliation report and in the
+register — so the first public dataset is defensible.
+
+Decide, record, apply; never silently pick one.
+
+==== Key points
+
+* Find duplicates, conflicts, gaps.
+* Decide and record each — the reconciliation report.
+* Then the first public dataset is defensible.
+
+== Knowledge check 3
+
+. *What becomes of the Excel lead database after migration?*
++
+* A. an export; the register replaces it
+* B. the source of truth
+* C. deleted
+* D. unchanged forever
++
+*Answer: A.* The register replaces the workbook; the workbook becomes an export.
+
+. *What does an imported record carry besides its data?*
++
+* A. provenance — the workbook row it came from
+* B. a font
+* C. a colour
+* D. a price
++
+*Answer: A.* Provenance ties the record to the source row.
+
+. *What does the import do with a row that has no Publication ID?*
++
+* A. reports it, does not silently drop it
+* B. drops it
+* C. deletes the workbook
+* D. ignores the register
++
+*Answer: A.* Unresolved rows are reported.
+
+. *What happens to duplicates and conflicts?*
++
+* A. each is decided and the decision recorded
+* B. ignored
+* C. deleted without record
+* D. duplicated again
++
+*Answer: A.* Decide and record the decision in the reconciliation report.
+
+. *What is the reconciliation report?*
++
+* A. the record of the migration decisions and exceptions
+* B. a PDF style
+* C. a CI workflow
+* D. a font license
++
+*Answer: A.* It records decisions, exceptions and gaps.
+
+== Lab 3 — Reconcile a lead-database extract
+
+*Objective.* Import an Excel extract, decide its conflicts, and write the reconciliation report.
+
+*Steps.*
+
+. Import the fixture extract one record per Publication ID with provenance.
+. Find a duplicate and a conflict; decide each.
+. Record the decisions in the reconciliation report.
+. Re-export and verify the reconciled records.
+
+*Acceptance criteria.*
+
+* records imported with provenance
+* conflict decisions recorded
+* reconciliation report exists
+

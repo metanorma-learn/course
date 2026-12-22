@@ -1,0 +1,121 @@
+= CIE Programme 1 — Module 2 — Register operations: validation, version history, exports, audit
+
+:duration: 75 min
+:units: 3
+:lab: Lab 2
+:knowledge-check: KC 2
+
+== Module outcomes
+
+* work the register staff interface
+* apply validation rules
+* use version history, exports and the audit trail
+
+== Units
+
+=== Unit 2.1 — The staff editing workflow
+
+*Video lesson — 10 min*
+
+The staff interface is where a record is created and edited: create, edit,
+filter, export. Every change is recorded with who made it and when — the audit
+trail is part of the register, not an add-on.
+
+==== Key points
+
+* Create/edit/filter/export in the staff interface.
+* Every change is recorded — the audit trail is part of the register.
+
+=== Unit 2.2 — Validation rules
+
+*Video lesson — 10 min*
+
+Validation rules check identifiers and metadata: identifier formats, required
+fields, consistency with relations. A record that fails validation is corrected
+before it can be published.
+
+The validation report names the field and the rule.
+
+==== Key points
+
+* Rules cover identifier formats, required fields, consistency.
+* Validation report names field and rule.
+
+=== Unit 2.3 — Version history, exports and the audit trail
+
+*Video lesson — 10 min*
+
+The register keeps version history for every record and offers exports —
+filtered, full, or machine-readable. The audit trail records each change and
+export, so a dataset can be traced to the record state it came from.
+
+==== Key points
+
+* Version history per record.
+* Exports (filtered, full, machine-readable).
+* Audit trail gives traceability.
+
+== Knowledge check 2
+
+. *What does the register staff interface support?*
++
+* A. create, edit, validate, filter, export
+* B. only reading
+* C. only deletion
+* D. only printing
++
+*Answer: A.* The interface covers record create/edit/validation/exports.
+
+. *What is the audit trail?*
++
+* A. a record of every change, who and when
+* B. a PDF
+* C. a font
+* D. a schedule
++
+*Answer: A.* The audit trail records each change with actor and time.
+
+. *What does a validation report name?*
++
+* A. the field and the rule
+* B. the reviewer
+* C. the price
+* D. the font size
++
+*Answer: A.* The report names the field and the rule violated.
+
+. *What does the register keep per record?*
++
+* A. version history
+* B. the reviewers
+* C. the invoice
+* D. the font
++
+*Answer: A.* Every record has version history.
+
+. *Why does the audit trail matter for exports?*
++
+* A. a dataset can be traced to the record state it came from
+* B. it makes exports smaller
+* C. it sets the DOI
+* D. it signs the DOI
++
+*Answer: A.* Traceability from export to record state.
+
+== Lab 2 — Work a register record through validation and history
+
+*Objective.* Edit a record, trigger a validation error, fix it, and follow its history.
+
+*Steps.*
+
+. Create or edit a record in the fixture register.
+. Introduce an invalid identifier; read the validation report.
+. Fix the record and re-validate.
+. Check its version history and audit trail; export the record.
+
+*Acceptance criteria.*
+
+* validation error detected and fixed
+* history shows both versions
+* export produces the record
+

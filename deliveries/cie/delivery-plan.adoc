@@ -1,0 +1,68 @@
+= CIE training programmes — delivery plan
+
+Two CIE-tailored training programmes (issue #15), adapted from the Metanorma
+Official Training Course (MOTC) and the IHO programme outlines.
+
+* link:programme-1/outline.adoc[Programme 1 — CIE Publication Register and dissemination workflows in Conormis]
+* link:programme-2/outline.adoc[Programme 2 — CIE Metanorma authoring and editorial workflows]
+
+== Scope
+
+[cols="1,3"]
+|===
+|Programme 1 |The CIE Publication Register and its dissemination interfaces: the register record, validation and exports, migration and reconciliation, catalogue/Crossref/Scholar/Relaton/open data, book trade and licensing, website integration.
+|Programme 2 |CIE Metanorma authoring and editorial workflows: the CIE flavour and document model, identifiers, clauses and terms, tables and figures, validation and dispositions, HTML/PDF generation, the sample exercise.
+|===
+
+== Materials
+
+* Programme outlines and module content: `programme-1/`, `programme-2/`
+  (`outline.adoc` + `module-N.adoc` — units, knowledge checks, labs).
+* Worked exercises: `metanorma/mn-samples-cie` (five CIE Technical Notes) and
+  the CIE flavour `metanorma/metanorma-cie` (`:mn-document-class: cie`).
+* Fixtures: the fixture Conormis CIE register (Programme 1) and the fixture CIE
+  note (Programme 2).
+* The runbook: link:runbook.adoc[runbook.adoc].
+
+== Delivery approach
+
+The programmes are delivered as self-paced materials plus an instructor-led
+workshop, in the order:
+
+. self-paced pre-work (module lessons and knowledge checks);
+. instructor-led workshop (worked exercises and labs);
+. capstone exercise (Programme 2: transcribe and build a CIE sample);
+. review and handover.
+
+== Roles
+
+[cols="1,3"]
+|===
+|CIE coordinator |Coordinates the cohort, provides access to the Conormis CIE workspace and the fixture data.
+|Ribose trainer |Delivers the workshop; holds an active credential in the material taught (RC- trainer for the MOTC-derived material).
+|Participants |CIE staff and editors; each works the labs in the fixture workspace.
+|===
+
+== Indicative schedule
+
+[cols="1,3"]
+|===
+|Week 0 |Access and environment: Conormis CIE workspace, Metanorma toolchain with the CIE flavour, mn-samples-cie.
+|Week 1 |Programme 1 pre-work and workshop (register and dissemination).
+|Week 2 |Programme 2 pre-work and workshop (CIE authoring and editorial).
+|Week 3 |Capstone and review; handover.
+|===
+
+== Environment
+
+* Conormis CIE workspace with the fixture register data (Programme 1).
+* Metanorma with the CIE flavour (`metanorma-cie`), the sample repository
+  `mn-samples-cie` (Programme 2).
+* GitHub accounts for lab submissions.
+
+== Acceptance and handover
+
+* The two programme outlines and module content reviewed; exercises validated
+  against the CIE flavour and the sample documents.
+* Delivery plan and participant materials ready for the CIE training handover.
+* Handover: this directory (`deliveries/cie/`) plus the runbook.

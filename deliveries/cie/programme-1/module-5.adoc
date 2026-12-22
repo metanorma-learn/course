@@ -1,0 +1,120 @@
+= CIE Programme 1 — Module 5 — Book trade and licensing: ONIX, ISBN, distributors, collective licensing
+
+:duration: 75 min
+:units: 3
+:lab: Lab 5
+:knowledge-check: KC 5
+
+== Module outcomes
+
+* produce ONIX 3.0 and ISBN metadata
+* prepare distributor metadata and price feeds
+* export collective licensing data
+
+== Units
+
+=== Unit 5.1 — ONIX 3.0 and ISBN
+
+*Video lesson — 10 min*
+
+ONIX 3.0 is the book-trade metadata format; the ISBN identifies the book
+trade edition. Both derive from the register record: the ISBN, format, price,
+dates, series.
+
+The ONIX export is generated from the record, not typed.
+
+==== Key points
+
+* ONIX 3.0 is the book-trade metadata format.
+* ISBN identifies the trade edition.
+* Generated from the register record.
+
+=== Unit 5.2 — Distributor metadata and price feeds
+
+*Video lesson — 10 min*
+
+Distributors receive metadata and current price feeds in their formats. The
+price is a metadata field of the record; the feed is its export.
+
+A price change is a register change, and the feed follows.
+
+==== Key points
+
+* Distributor metadata and price feeds come from the record.
+* A price change is a record change.
+
+=== Unit 5.3 — Collective licensing exports
+
+*Video lesson — 10 min*
+
+Collective licensing bodies need a licence export: which works, which terms,
+which parties. The export is derived from the register's licence metadata.
+
+==== Key points
+
+* Licence metadata in the register feeds the export.
+
+== Knowledge check 5
+
+. *What is ONIX 3.0?*
++
+* A. a book-trade metadata format
+* B. a font
+* C. a DOI
+* D. a website theme
++
+*Answer: A.* ONIX 3.0 is the book-trade metadata format.
+
+. *What does the ISBN identify?*
++
+* A. the book-trade edition
+* B. the register record
+* C. the DOI
+* D. the URL
++
+*Answer: A.* ISBN identifies the book-trade edition.
+
+. *Where does ONIX export data come from?*
++
+* A. the register record
+* B. a separate spreadsheet
+* C. the PDF
+* D. a font manifest
++
+*Answer: A.* ONIX data is generated from the register record.
+
+. *What happens when a price changes?*
++
+* A. the record changes and the feed follows
+* B. the feed is edited by hand
+* C. nothing
+* D. the book is deleted
++
+*Answer: A.* Price is a register field; the feed is its export.
+
+. *What feeds the collective licensing export?*
++
+* A. the licence metadata in the register
+* B. the page layout
+* C. the font
+* D. the citations
++
+*Answer: A.* Licence metadata feeds the collective licensing export.
+
+== Lab 5 — Produce book-trade and licensing exports
+
+*Objective.* Generate ONIX, a distributor price feed and a licensing export from register records.
+
+*Steps.*
+
+. Generate the ONIX 3.0 record for a fixture publication with its ISBN.
+. Produce a distributor price feed.
+. Generate a collective licensing export.
+. Verify all three trace to the register record.
+
+*Acceptance criteria.*
+
+* ONIX contains the expected identifiers and price
+* price feed reflects the record
+* licensing export lists the licence terms
+

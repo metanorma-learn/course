@@ -1,0 +1,137 @@
+= CIE Programme 1 — Module 4 — Dissemination: catalogue, Crossref, Google Scholar/Books, Relaton, open data
+
+:duration: 90 min
+:units: 4
+:lab: Lab 4
+:knowledge-check: KC 4
+
+== Module outcomes
+
+* explain the catalogue and public search
+* produce Crossref and Google Scholar/Books metadata
+* export Relaton and the open dataset
+
+== Units
+
+=== Unit 4.1 — The catalogue and public search
+
+*Video lesson — 10 min*
+
+The public catalogue and search is a view of the register: each publication
+is a page driven by its record — title, identifiers, status, relations, files.
+Nothing is typed again; the register record is the source.
+
+==== Key points
+
+* Catalogue and search read the register.
+* Publication page = record + files.
+
+=== Unit 4.2 — Crossref DOI and Google Scholar/Books metadata
+
+*Video lesson — 10 min*
+
+Crossref registration makes the DOI resolve: the deposit carries the
+publication's metadata (title, contributors, date, identifiers). Google
+Scholar/Books metadata (schema.org JSON-LD, meta tags) makes the page
+indexable by scholarly tools.
+
+All of it derives from the register record — no second copy of the data.
+
+==== Key points
+
+* Crossref deposit carries the metadata for the DOI.
+* Google Scholar/Books metadata is schema.org JSON-LD.
+* All derived from the record.
+
+=== Unit 4.3 — Relaton and citation exports
+
+*Video lesson — 10 min*
+
+Relaton is the citation model behind the exports: BibTeX, RIS, CSL, a
+Relaton XML entry. The citations are generated from the register record and
+aligned with the Relaton CIE dataset.
+
+==== Key points
+
+* Relaton is the citation model.
+* Exports: BibTeX, RIS, CSL, Relaton XML.
+* Aligned with relaton-data-cie.
+
+=== Unit 4.4 — Open data and the first public dataset
+
+*Video lesson — 10 min*
+
+The register produces the first public machine-readable CIE publication
+dataset — the catalog data and its related output. The dataset is verified
+against the expected records and documented: ownership, shape, export.
+
+==== Key points
+
+* The public dataset is machine-readable catalog data.
+* Verified against expected records.
+* Documented: ownership, shape, export.
+
+== Knowledge check 4
+
+. *Where does the public catalogue page get its content?*
++
+* A. from the register record
+* B. typed by hand per page
+* C. from a PDF
+* D. from a font
++
+*Answer: A.* The catalogue page is driven by the register record.
+
+. *What does a Crossref deposit provide?*
++
+* A. the metadata that makes the DOI resolve
+* B. a font
+* C. the page layout
+* D. the price
++
+*Answer: A.* The Crossref deposit carries the metadata for DOI resolution.
+
+. *What format is the Google Scholar/Books metadata?*
++
+* A. schema.org JSON-LD
+* B. CSV
+* C. PDF
+* D. XML only
++
+*Answer: A.* Scholar/Books metadata is schema.org JSON-LD.
+
+. *Which citation model is used for exports?*
++
+* A. Relaton
+* B. CalConnect
+* C. ONIX
+* D. Fontist
++
+*Answer: A.* Relaton is the citation model behind exports.
+
+. *What is the first public dataset derived from?*
++
+* A. the register
+* B. the website HTML
+* C. a spreadsheet file
+* D. an email
++
+*Answer: A.* The first public dataset is generated from the register.
+
+== Lab 4 — Generate the dissemination artifacts from the register
+
+*Objective.* Produce catalogue metadata, a citation export and the public dataset.
+
+*Steps.*
+
+. Generate a publication's catalogue page from its register record.
+. Produce the Crossref deposit and schema.org metadata for one record.
+. Export its Relaton citation.
+. Generate the public dataset; verify it against the expected records.
+
+*Acceptance criteria.*
+
+* artifacts derive from the register record
+* citation exports contain the identifiers
+* the dataset matches the expected records
+

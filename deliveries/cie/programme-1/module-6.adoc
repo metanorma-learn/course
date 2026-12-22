@@ -1,0 +1,117 @@
+= CIE Programme 1 — Module 6 — Website integration and publication actions
+
+:duration: 60 min
+:units: 3
+:lab: Lab 6
+:knowledge-check: KC 6
+
+== Module outcomes
+
+* integrate register data into the CIE website
+* run a publication action end-to-end
+
+== Units
+
+=== Unit 6.1 — Website integration
+
+*Video lesson — 10 min*
+
+The CIE website presents the register's data: the catalogue, the publication
+pages, the search. The site reads the register's exports — it does not keep
+its own copy.
+
+==== Key points
+
+* The website reads register exports.
+* No second copy of the data.
+
+=== Unit 6.2 — Publication actions and their records
+
+*Video lesson — 10 min*
+
+A publication action is a recorded operation on a publication: publish,
+update, register a DOI, release a new edition. Each has its record — what was
+done, to which publication, when — and is linked to the register record.
+
+==== Key points
+
+* A publication action is recorded: what, which publication, when.
+* Linked to the register record.
+
+=== Unit 6.3 — End-to-end: a publication action from the register to the website
+
+*Video lesson — 10 min*
+
+Assemble the flow: a register record change → its publication action → the
+exports (catalogue, DOI, citation) → the website. Verify the change reaches
+the site.
+
+==== Key points
+
+* Register change → action → exports → website.
+* Verify the change reaches the site.
+
+== Knowledge check 6
+
+. *How does the CIE website get its data?*
++
+* A. from the register exports
+* B. from a separate copy
+* C. from a spreadsheet
+* D. from the PDFs
++
+*Answer: A.* The site reads the register's exports.
+
+. *What is a publication action?*
++
+* A. a recorded operation on a publication, linked to its register record
+* B. a font change
+* C. a page layout
+* D. an invoice
++
+*Answer: A.* A publication action records what was done, to which publication, when.
+
+. *What does a publication action record?*
++
+* A. what, which publication, when
+* B. the font
+* C. the colour
+* D. the invoice
++
+*Answer: A.* The action's record names the action, the publication and time.
+
+. *What does the end-to-end flow test?*
++
+* A. register change → action → exports → website
+* B. the font
+* C. the invoice
+* D. the exam
++
+*Answer: A.* The end-to-end flow is the register-to-website chain.
+
+. *Where is the publication action linked?*
++
+* A. to the register record
+* B. to a font
+* C. to the exam
+* D. to the invoice
++
+*Answer: A.* Actions link to the register record.
+
+== Lab 6 — Run a publication action end-to-end to the website
+
+*Objective.* Change a record, record the publication action, and verify the website.
+
+*Steps.*
+
+. Change a fixture register record.
+. Record the corresponding publication action.
+. Regenerate the exports; update the website view.
+. Verify the website shows the change.
+
+*Acceptance criteria.*
+
+* the action is recorded and linked to the record
+* exports reflect the change
+* the website shows the change
+

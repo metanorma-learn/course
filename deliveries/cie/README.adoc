@@ -1,0 +1,21 @@
+= CIE training programmes
+
+The CIE delivery of the Metanorma Official Training Course (MOTC): two
+CIE-tailored training programmes (issue #15), adapted from the MOTC and the
+IHO programme outlines.
+
+* xref:programme-1/outline.adoc[Programme 1 — CIE Publication Register and dissemination workflows in Conormis]
+* xref:programme-2/outline.adoc[Programme 2 — CIE Metanorma authoring and editorial workflows]
+
+Each programme has an outline (`outline.adoc`) and module content
+(`module-N.adoc`: units, knowledge checks, labs).
+
+[cols="1,3"]
+|===
+|link:delivery-plan.adoc[Delivery plan] |Scope, materials, approach, roles, schedule, handover.
+|link:runbook.adoc[Runbook] |Setup, session plan, lab operation, records, troubleshooting.
+|===
+
+The programmes use the CIE flavour (`metanorma/metanorma-cie`) and the CIE
+sample corpus (`metanorma/mn-samples-cie`). See `metanorma/metanorma-cie#30`
+for the CIE platform tracker.

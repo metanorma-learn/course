@@ -1,0 +1,15 @@
+= Lab graders
+
+How the automated graders work.
+
+* Each lab's grader is a GitHub Actions workflow in the learner's template
+  repository (see `../template/.github/workflows/grade.yml`). It runs on every
+  push: it builds the document, then asserts the lab's acceptance criteria
+  (files present, anchors, build success — anything mechanically checkable).
+* A failing assertion comments the checklist on the pull request; the lab's
+  acceptance criteria in the module file (`== Lab …`) remain the reference.
+* Labs needing judgement (editorial decisions) are reviewed against those
+  criteria in the pull request.
+* The fixture repositories are the three MNCA fixtures
+  (`certifications/mnca/fixtures.md`: `mnca-doc`, `legacy-draft.docx`,
+  `mnca-broken`).

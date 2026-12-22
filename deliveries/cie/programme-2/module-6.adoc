@@ -1,0 +1,125 @@
+= CIE Programme 2 — Module 6 — HTML/PDF generation and the sample exercise
+
+:duration: 75 min
+:units: 3
+:lab: Lab 6
+:knowledge-check: KC 6
+
+== Module outcomes
+
+* generate and check the CIE HTML and PDF
+* explain the CIE theme and PDF template
+* transcribe and build a CIE note from the samples
+
+== Units
+
+=== Unit 6.1 — Generating HTML and PDF for a CIE document
+
+*Video lesson — 10 min*
+
+Compile the document to HTML and PDF:
+
+----
+metanorma compile -t cie -x html,pdf sources/cie-tn-001-2014.adoc
+----
+
+Check the outputs: the CIE identifier on the cover, the CIE logo and palette,
+the TOC, the section labels.
+
+==== Key points
+
+* `metanorma compile -t cie -x html,pdf`.
+* Check identifier, logo, palette, TOC.
+
+=== Unit 6.2 — The CIE HTML theme and PDF template
+
+*Video lesson — 10 min*
+
+The HTML engine uses the flavour's `themes/cie` theme: CIE logo, cover layout,
+palette. The PDF engine applies the CIE stylesheet over the ISO
+international-standard stylesheet.
+
+The style comes from the flavour — you write the content.
+
+==== Key points
+
+* HTML: `themes/cie` theme.
+* PDF: CIE stylesheet over the ISO structure.
+* You write content; the flavour styles.
+
+=== Unit 6.3 — The capstone: transcribe and build a CIE note from the samples
+
+*Video lesson — 10 min*
+
+Take one of the mn-samples-cie notes: read its source, compile it, compare
+the output with the published note; correct a difference; record a
+transcription note. That is the editorial workflow end to end.
+
+==== Key points
+
+* Read → compile → compare → correct → note the decision.
+
+== Knowledge check 6
+
+. *Which command generates the CIE HTML and PDF?*
++
+* A. metanorma compile -t cie -x html,pdf file.adoc
+* B. metanorma build
+* C. metanorma pdf file.adoc
+* D. metanorma html file.adoc
++
+*Answer: A.* Compile with the cie flavour and the output extensions.
+
+. *What does the CIE HTML theme provide?*
++
+* A. the CIE logo, cover layout and palette
+* B. the document content
+* C. the identifiers
+* D. the fonts only
++
+*Answer: A.* The `themes/cie` theme supplies the CIE branding.
+
+. *What does the PDF engine apply for CIE?*
++
+* A. the CIE stylesheet over the ISO structure
+* B. nothing
+* C. a font only
+* D. the HTML theme
++
+*Answer: A.* CIE applies the CIE XSL over the ISO international-standard style.
+
+. *What is the capstone exercise?*
++
+* A. transcribe and build one CIE note from the samples
+* B. write a font
+* C. run a registry
+* D. send an email
++
+*Answer: A.* Read, compile, compare, correct — one sample note.
+
+. *What do you do when the output differs from the published note?*
++
+* A. correct the source and record a transcription note
+* B. ignore it
+* C. edit the PDF
+* D. delete the note
++
+*Answer: A.* Correct the source and record the decision.
+
+== Lab 6 — Compile a CIE sample end-to-end and compare
+
+*Objective.* Run the editorial workflow on a sample CIE note to its HTML and PDF output.
+
+*Steps.*
+
+. Take one mn-samples-cie note; compile it to HTML and PDF.
+. Compare the output with the published note (identifier, cover, labels).
+. Correct one difference in the source and recompile.
+. Record what you corrected as a transcription note.
+
+*Acceptance criteria.*
+
+* HTML and PDF generated and match the CIE design
+* one difference corrected
+* the transcription note recorded
+

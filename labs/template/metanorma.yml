@@ -1,0 +1,5 @@
+metanorma:
+  collection:
+    name: MOTC lab
+    build:
+      - sources/document.adoc

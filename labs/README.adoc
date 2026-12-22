@@ -26,19 +26,19 @@ The MNCA labs build on the fixture specification
 * Fixture B — `legacy-draft.docx`, the conversion corpus (lab 10)
 * Fixture C — `mnca-broken`, the break-fix corpus (lab 4)
 
-== Grader structure (proposed)
+== Template and graders
 
-----
-labs/
-  <lab-id>/
-    grader/.github/workflows/check.yml   # runs on push; asserts the artifacts
-    starter/                              # template repo the learner copies
-----
+* `template/` — the starter repository the learner copies: a Codespace with
+  the Metanorma image (`.devcontainer/devcontainer.json`), a fixture document
+  (`sources/document.adoc`), the collection build and the grader workflow
+  (`.github/workflows/grade.yml`).
+* `graders/` — how the graders work.
 
 A grader workflow builds the document and asserts the lab's acceptance
-criteria; the PR comment gives a checklist and points to the failing item.
+criteria on every push; the failing item is reported as a checklist.
 
 == Status
 
-Planned: `metanorma-learn/labs` repository (private). The lab definitions
-live in the MOTC module files under `== Lab …`.
+The template and graders live in this repository (`labs/template/`,
+`labs/graders/`). The lab definitions are in the MOTC module files under
+`== Lab …`.
