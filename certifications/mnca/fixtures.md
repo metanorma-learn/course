@@ -48,9 +48,9 @@ requirement missing from extraction, undeclared language pair). The lab is
 
 ## Build status
 
-| Item | Status |
-|---|---|
-| Fixture A repo | TODO (generate from template; checksum-pinned) |
-| Fixture B DOCX | TODO (author once from a realistic sample; pin) |
-| Fixture C defects | TODO (script the five seedings) |
-| Devcontainer | TODO (base image + Fontist provisioning) |
+| Item | Where | Status |
+|---|---|---|
+| Fixture A repo | `labs/fixtures/mnca-doc/` | done |
+| Fixture B DOCX | `labs/fixtures/legacy-draft.docx` (generator: `generate-fixture-b.py`) | done — sha256 `1bfd16882b74fda7d9367ce4bce1f6a061ce333ed1a3826d382c45201e504752` |
+| Fixture C defects | `labs/fixtures/mnca-broken/` | done |
+| Devcontainer | `labs/template/.devcontainer/devcontainer.json` | done (Metanorma image) |

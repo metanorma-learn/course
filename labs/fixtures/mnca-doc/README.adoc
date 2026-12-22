@@ -1,0 +1,12 @@
+= MNCA fixture A — mnca-doc
+
+The document-repository fixture for the MNCA author-track labs. Ordinary
+repository layout; header complete, body stubs to complete in the labs.
+
+* `metanorma.yml` — collection config (single document)
+* `metanorma.release.yml` — routing stub (present for realism)
+* `sources/cc-18011.adoc` — document entry; sections included from `sources/sections/`
+* `sources/data.yaml`, `sources/data.json` — datasets for the data-driven labs
+* `taste/` — the org taste, consumed read-only
+
+The pristine build must pass before the first lab instruction.

@@ -1,0 +1,8 @@
+[[terms]]
+== Terms and definitions
+
+[[term-sample]]
+sample term::
+
+[[term-broken]]
+broken term::

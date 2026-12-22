@@ -1,0 +1,7 @@
+[[clauses]]
+== Clauses
+
+[[clause-sample]]
+=== Sample clause
+
+A clause to extend in the lab. See <<term-sample,sample term>>.

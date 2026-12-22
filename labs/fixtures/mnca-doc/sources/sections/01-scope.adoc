@@ -1,0 +1,4 @@
+[[scope]]
+== Scope
+
+This standard defines the sample requirements of the MNCA fixture.

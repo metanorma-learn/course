@@ -21,7 +21,20 @@ rubrics, owns the standard-setting
 * The mark is *Metanorma Certified* with *MNC-* credential codes (MNCA, MNCP,
   MNCM, MNCD, MNCX).
 * The issuer is Ribose; the issuer is named on every credential.
-* Trademark registration and a public trademark/usage policy: TODO.
+
+=== Usage policy
+
+A credential holder may state the credential name and code in a professional
+profile and link to its verification URL.
+
+The marks must not be used:
+
+* to imply that a product, service or organisation is endorsed by Ribose;
+* for a credential the party does not hold;
+* as a synonym for Metanorma itself.
+
+Trademark registration is filed by Ribose (owner); requests for use go to the
+programme owner.
 
 == Exam integrity
 

@@ -1,0 +1,19 @@
+[[clauses]]
+== Clauses
+
+[[clause-sample]]
+=== Sample clause
+
+This clause references a missing target: <<sec-does-not-exist>>.
+
+It also cites a reference with no bibliography entry: <<iso-9999>>.
+
+[requirement]
+====
+[%metadata]
+subject:: system
+
+A requirement with no identifier — missing from the extraction.
+====
+
+A bilingual passage with no language declaration: Cette phrase est en français.

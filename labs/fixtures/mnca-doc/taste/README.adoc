@@ -1,0 +1,4 @@
+= Org taste (fixture)
+
+The org taste the fixture consumes read-only: configuration only (attributes,
+labels, notices, stylesheets) — the lab never edits it.

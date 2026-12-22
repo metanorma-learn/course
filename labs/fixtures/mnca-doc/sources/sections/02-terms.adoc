@@ -1,0 +1,9 @@
+[[terms]]
+== Terms and definitions
+
+[[term-sample]]
+sample term::
+a term to be defined in the lab.
+
+[.source]
+Sample source
