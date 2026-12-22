@@ -1,0 +1,5 @@
+metanorma:
+  collection:
+    name: CC 18011
+    build:
+      - sources/cc-18011.adoc

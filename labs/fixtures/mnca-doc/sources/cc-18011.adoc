@@ -1,0 +1,16 @@
+= Sample standard for the MNCA fixture
+
+:series: CC
+:docnumber: 18011
+:edition: 1.0
+:stage: 60
+:doctype: standard
+:language: en
+:mn-document-class: cc
+:copyright-year: 2026
+
+include::sections/01-scope.adoc[]
+
+include::sections/02-terms.adoc[]
+
+include::sections/03-clauses.adoc[]

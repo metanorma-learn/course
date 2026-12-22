@@ -1,0 +1,10 @@
+rows:
+  - name: Depth
+    unit: m
+    value: 5
+  - name: Position
+    unit: m
+    value: 10
+  - name: Feature detection
+    unit: m
+    value: 2

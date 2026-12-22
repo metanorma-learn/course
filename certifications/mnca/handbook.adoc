@@ -26,8 +26,8 @@ blueprint domains; the
 link:practice-questions.md[free practice question set] and the cram sheet are
 the on-ramp.
 
-*Registration:* via the exam booking process; a session is one 4-hour slot.
-(Booking details: TBD — see the programme roadmap.)
+*Registration:* via the exam booking process announced by the programme
+owner; a session is one 4-hour slot.
 
 == Exam format
 

@@ -1,0 +1,6 @@
+{
+  "terms": [
+    { "term": "depth", "definition": "the vertical distance from the vertical reference to the seafloor" },
+    { "term": "uncertainty", "definition": "the estimate characterising the range of values within which the true value lies" }
+  ]
+}

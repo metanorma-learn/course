@@ -1,0 +1,7 @@
+= MNCA fixture C — mnca-broken
+
+Fixture A with five seeded defects — one per top validation-failure class:
+unresolved xref, unresolved reference, malformed terms section, requirement
+missing from extraction, undeclared language pair.
+
+The lab: make it build, and explain each fix.
