@@ -29,7 +29,7 @@ a knowledge check (5 items, per-option explanations) and a lab.
 |===
 |Delivery |Rendering
 
-|IHO Metanorma Project-2 (Ribose 25027) |link:../iho/README.adoc[IHO
+|IHO Metanorma Project-2 (Ribose 25027) |link:../deliveries/iho/README.adoc[IHO
 programmes] — Programme 1 renders the author track (modules 1–5); Programme 2
 renders the editorial track (modules 1–7). Tailoring: the `iho` flavour, the
 IHO repositories, the IHO deliverable development manual, and the IHO

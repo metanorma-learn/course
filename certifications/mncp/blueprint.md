@@ -1,6 +1,6 @@
 # MNCP — Metanorma Certified Publisher — Exam Blueprint v1.0
 
-- **Credential:** Metanorma Certified Publisher (MNCP) — [issue #8](https://github.com/metanorma/course/issues/8)
+- **Credential:** Metanorma Certified Publisher (MNCP) — [issue #8](https://github.com/metanorma-learn/course/issues/8)
 - **Claim:** operate an SDO publishing program end-to-end on the standard toolchain — route documents to distribution channels, release editions under correct identifier strategies, automate the build, aggregate a multi-repo corpus into a schema-validated registry, and manage adoption, collections, lifecycle, and obsolescence.
 - **Blueprint version:** 1.0 (2026-09-30).
 - **Reference deployment:** the CalConnect Standards Registry pattern — document repos (topic `metanorma-release`) → releases → `metanorma-release aggregate` → registry site. The exam fixture IS a miniature of it.

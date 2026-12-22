@@ -1,6 +1,6 @@
 # MNCM — Metanorma Certified Model-driven Engineer — Exam Blueprint v1.0
 
-- **Credential:** Metanorma Certified Model-driven Engineer (MNCM) — [issue #9](https://github.com/metanorma/course/issues/9)
+- **Credential:** Metanorma Certified Model-driven Engineer (MNCM) — [issue #9](https://github.com/metanorma-learn/course/issues/9)
 - **Claim:** make a document whose diagrams, data tables, definitions, and vocabularies are *generated from models* — Sparx EA models (native `.qea`, or XMI as legacy interop) and EXPRESS schemas — and regenerate correctly when the model changes.
 - **Blueprint version:** 1.0 (2026-09-30).
 

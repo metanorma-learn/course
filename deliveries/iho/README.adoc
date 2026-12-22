@@ -1,7 +1,7 @@
 = IHO Metanorma Project-2 — training programmes (D1, D2)
 
 The IHO rendering of the Metanorma Official Training Course (MOTC,
-link:../motc/README.adoc): the two training programmes of Ribose 25027
+link:../../motc/README.adoc): the two training programmes of Ribose 25027
 (Metanorma Project-2), delivered on the IHO e-Learning Centre.
 
 == Programmes
@@ -24,21 +24,21 @@ shared MOTC source, not duplicated here:
 |===
 |Programme 1 (MOTC author track) |Module
 
-|Module 1 — Git version-control concepts |link:../motc/author/module-1.adoc[…]
-|Module 2 — GitHub collaboration workflow |link:../motc/author/module-2.adoc[…]
-|Module 3 — Metanorma AsciiDoc authoring |link:../motc/author/module-3.adoc[…]
-|Module 4 — Automated document generation with GitHub Actions |link:../motc/author/module-4.adoc[…]
-|Module 5 — Publication release management |link:../motc/author/module-5.adoc[…]
+|Module 1 — Git version-control concepts |link:../../motc/author/module-1.adoc[…]
+|Module 2 — GitHub collaboration workflow |link:../../motc/author/module-2.adoc[…]
+|Module 3 — Metanorma AsciiDoc authoring |link:../../motc/author/module-3.adoc[…]
+|Module 4 — Automated document generation with GitHub Actions |link:../../motc/author/module-4.adoc[…]
+|Module 5 — Publication release management |link:../../motc/author/module-5.adoc[…]
 
 |Programme 2 (MOTC editorial track) |
 
-|Module 1 — The deliverable development manual as the editing contract |link:../motc/editorial/module-1.adoc[…]
-|Module 2 — Clause structure and document elements |link:../motc/editorial/module-2.adoc[…]
-|Module 3 — Terms and definitions |link:../motc/editorial/module-3.adoc[…]
-|Module 4 — Cross-references |link:../motc/editorial/module-4.adoc[…]
-|Module 5 — Tables and figures |link:../motc/editorial/module-5.adoc[…]
-|Module 6 — Resolving build validation warnings |link:../motc/editorial/module-6.adoc[…]
-|Module 7 — The change workflow end to end |link:../motc/editorial/module-7.adoc[…]
+|Module 1 — The deliverable development manual as the editing contract |link:../../motc/editorial/module-1.adoc[…]
+|Module 2 — Clause structure and document elements |link:../../motc/editorial/module-2.adoc[…]
+|Module 3 — Terms and definitions |link:../../motc/editorial/module-3.adoc[…]
+|Module 4 — Cross-references |link:../../motc/editorial/module-4.adoc[…]
+|Module 5 — Tables and figures |link:../../motc/editorial/module-5.adoc[…]
+|Module 6 — Resolving build validation warnings |link:../../motc/editorial/module-6.adoc[…]
+|Module 7 — The change workflow end to end |link:../../motc/editorial/module-7.adoc[…]
 |===
 
 Review: comments on the pull request, or by issue on this repository.
