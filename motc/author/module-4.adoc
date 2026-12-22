@@ -7,14 +7,14 @@
 
 == Module outcomes
 
-* explain how a push or pull request triggers the document build in iho-ohi repositories;
+* explain how a push or pull request triggers the document build in document repositories;
 * find the build artifacts (HTML, PDF, XML) of a run;
 * read a validation error and fix the source that caused it;
 * understand the document collection and how a site is generated from `metanorma.yml`.
 
 == Units
 
-=== Unit 4.1 — The build pipeline in iho-ohi repos: triggers, artifacts, where PDFs land
+=== Unit 4.1 — The build pipeline in document repositories: triggers, artifacts, where PDFs land
 
 *Video lesson — 8 min*
 
@@ -89,15 +89,15 @@ document to the collection does not change its content.
 
 == Knowledge check 4
 
-. *What triggers the build workflow in an iho-ohi document repository?*
+. *What triggers the build workflow in a Metanorma document repository?*
 +
 * A. only a push to `main`
 * B. a push to `main`, a pull request, or a manual dispatch
 * C. only a release
 * D. only a schedule
 +
-*Answer: B.* The workflow declares its triggers; these three cover the usual IHO
-repository.
+*Answer: B.* The workflow declares its triggers; these three cover the usual
+document repository.
 
 . *Where do you find the PDF of a build run?*
 +

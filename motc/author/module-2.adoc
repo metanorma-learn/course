@@ -57,11 +57,11 @@ Every comment is resolved before merge — by the change or by agreement.
 * "Addressing a comment" = push a new commit that resolves it.
 * Resolve every thread before merging.
 
-=== Unit 2.3 — CI on PRs: what a green build means; required checks in iho-ohi
+=== Unit 2.3 — CI on PRs: what a green build means; required checks in the repository
 
 *Video lesson — 7 min*
 
-Every IHO document repository runs a build for every pull request: the
+Every Metanorma document repository runs a build for every pull request: the
 GitHub Actions workflow compiles the sources to XML, HTML and PDF, and runs the
 validation.
 
@@ -133,7 +133,7 @@ resolves it.
 *Answer: B.* The build validates structure and references; the content is the
 reviewer's job.
 
-. *What is a required check in iho-ohi?*
+. *What is a required check in a document repository?*
 +
 * A. a check that runs after merge
 * B. a CI check that must pass before the pull request can be merged

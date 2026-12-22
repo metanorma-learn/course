@@ -1,0 +1,44 @@
+= Metanorma Official Training Course (MOTC)
+
+The official Metanorma training, authored once here as the shared source.
+A delivery is a *rendering* of the MOTC: a selection of its tracks and modules,
+plus the delivery's own tailoring — the flavour, the repositories, the
+documents, the LMS mapping.
+
+== Tracks
+
+[cols="1,3"]
+|===
+|Track |Content
+
+|link:author/[Author] |5 modules — Git version-control concepts; GitHub
+collaboration workflow; Metanorma AsciiDoc authoring; GitHub Actions;
+publication release management.
+|link:editorial/[Editorial] |7 modules — the deliverable development manual
+as the editing contract; clause structure and document elements; terms and
+definitions; cross-references; tables and figures; build validation warnings;
+the change workflow.
+|===
+
+Each module file carries the unit lesson texts (one video lesson per unit),
+a knowledge check (5 items, per-option explanations) and a lab.
+
+== Renderings
+
+[cols="1,3"]
+|===
+|Delivery |Rendering
+
+|IHO Metanorma Project-2 (Ribose 25027) |link:../iho/README.adoc[IHO
+programmes] — Programme 1 renders the author track (modules 1–5); Programme 2
+renders the editorial track (modules 1–7). Tailoring: the `iho` flavour, the
+IHO repositories, the IHO deliverable development manual, and the IHO
+e-Learning Centre delivery spec.
+|===
+
+== Relationship to the certification program
+
+The course prepares for the Metanorma Certified (MNC) credentials — the
+exchanges grade the same artifacts the MOTC trains (see the repository
+README). Course completion prepares for the credential; the credential is
+awarded by performance exam.
