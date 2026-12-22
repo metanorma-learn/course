@@ -1,0 +1,17 @@
+= IHO Metanorma Project-2 — training programme outlines (M1)
+
+Draft curriculum outlines for the two training programmes of Ribose 25027
+(Metanorma Project-2), delivered as the M1 milestone deliverables:
+
+. xref:programme-1/outline.adoc[Programme 1 — General GitHub and Metanorma for IHO Member States] (D1)
+. xref:programme-2/outline.adoc[Programme 2 — Editorial skills for Product Specification maintenance (IHO WGs/PTs)] (D2)
+
+Both programmes follow the IHO e-Learning Centre delivery model (CourseMos
+v2 Moodle): one `ubstopics` topic per module, one VOD video lesson per unit,
+one Exam-module quiz per module, and one lab per module, complemented by
+live online sessions (and, for Programme 2, an editorial clinic).
+
+Review: comments on the pull request, or by issue on this repository.
+
+Following confirmation (M1, December 2026) the video lessons, quizzes and
+labs are produced and deployed on the IHO e-Learning Centre.
