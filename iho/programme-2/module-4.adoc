@@ -1,0 +1,145 @@
+= Programme 2 — Module 4 — Cross-references
+
+:duration: 75 min
+:units: 3
+:lab: Lab 4
+:knowledge-check: KC 4
+
+== Module outcomes
+
+* write and repair cross-references to clauses, tables, figures and external documents;
+* cite S-100 family parts and other standards correctly;
+* resolve "unresolved reference" errors from the build.
+
+== Units
+
+=== Unit 4.1 — Anchors and xrefs: clause, table, figure, and external references
+
+*Video lesson — 8 min*
+
+A cross-reference is `<<anchor>>`. The anchor names the target: a clause
+(`sec-depth`), a table (`tbl-4`), a figure (`fig-1`) or a bibliography entry.
+
+* `<<sec-depth>>` renders with the generated reference text ("clause 3.1").
+* `<<sec-depth,the depth clause>>` supplies custom link text.
+* An external reference is a bibliography entry's anchor: `<<s100>>`.
+
+Write the anchor, never a typed number: numbers move when the structure moves,
+and the anchor follows the identity.
+
+==== Key points
+
+* Reference by anchor: `<<anchor>>`, optionally with custom text.
+* Tables and figures are referenced the same way as clauses.
+* Never type a clause number in a reference.
+
+=== Unit 4.2 — External citations: referencing S-100 family parts and other standards
+
+*Video lesson — 7 min*
+
+External documents are cited from the document's bibliography: each reference is
+an entry with an identifier, and the text cites the entry.
+
+For the S-100 family the identifier is the document number (S-100, S-102,
+S-411); a part of the family is cited as its part. Standards from other bodies
+(ISO, IEC) are cited by their identifier so Relaton can resolve the record.
+
+When the citation is to a clause of another standard, give the locality rather
+than a vague reference: `<<s102,clause 4.2>>`.
+
+==== Key points
+
+* S-100 family documents: cite by their S-1xx identifier.
+* Cite the specific part/clause when the requirement is there.
+* Use the bibliography entry, not a bare URL in the text.
+
+=== Unit 4.3 — The build as the xref validator: resolving "unresolved reference" errors
+
+*Video lesson — 7 min*
+
+The build is a cross-reference validator: an anchor that exists nowhere is a
+document error, and the build reports it.
+
+Read the message: it names the missing target anchor (and often the source line
+or filename). The usual causes:
+
+* a typo in the anchor — compare it with the anchor definition;
+* the target clause was renamed or removed — say so, or point to the right one;
+* the target is in another document part — it may not be in this document's
+  scope (locality);
+* the bibliography entry is missing — add the entry with its identifier.
+
+Fix the source; rebuild; confirm the message is gone.
+
+==== Key points
+
+* An unresolved reference is a build error, not a warning to ignore.
+* Fix the anchor typo, the target, or the missing bibliography entry.
+* Check the locality: a reference must point inside its own document part.
+
+== Knowledge check 4
+
+. *Which is a cross-reference to a table with anchor `tbl-4`?*
++
+* A. `<<tbl-4>>`
+* B. `link:tbl-4[]`
+* C. `#tbl-4`
+* D. `see Table 4`
++
+*Answer: A.* Cross-references use `<<anchor>>`, the same for clauses, tables and
+figures.
+
+. *How is an S-100 family part cited?*
++
+* A. by its full URL in the text
+* B. by its document identifier as a bibliography entry (e.g. S-102)
+* C. by its title only
+* D. by its edition number in the text
++
+*Answer: B.* Cite the family part by its identifier from the bibliography.
+
+. *The build says "unresolved reference: sec-depth". What is the first thing to check?*
++
+* A. the build log colour
+* B. whether an anchor `sec-depth` exists and is spelled the same
+* C. the document history
+* D. the release version
++
+*Answer: B.* Compare the reference with the anchor definition for a typo or a
+renamed target.
+
+. *A reference points to a clause in another document part. What may be the problem?*
++
+* A. the locality — the target is outside the document's own part
+* B. the font
+* C. the chapter numbering
+* D. the language setting
++
+*Answer: A.* A reference must point inside its own document part.
+
+. *What is the correct way to give custom cross-reference text?*
++
+* A. `<<sec-depth, the depth clause>>`
+* B. `<<sec-depth>> the depth clause`
+* C. `[sec-depth] the depth clause`
+* D. `see the depth clause`
++
+*Answer: A.* The second argument of the xref is the custom link text.
+
+== Lab 4 — Fix the seeded broken-xref set in the working repo
+
+*Objective.* Resolve a set of seeded reference defects from the build messages.
+
+*Steps.*
+
+. Build the working repository; collect every unresolved-reference message.
+. For each: read the target anchor, find its definition, and correct the source
+  (anchor typo, missing entry, wrong anchor to an existing clause).
+. Fix one error per commit, with a message naming the anchor.
+. Rebuild until the build reports no unresolved references.
+
+*Acceptance criteria.*
+
+* every seeded reference resolves;
+* commits are one-per-defect with a descriptive message;
+* the build is green.

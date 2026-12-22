@@ -1,0 +1,174 @@
+= Programme 1 — Module 5 — Publication release management
+
+:duration: 90 min
+:units: 4
+:lab: Lab 5
+:knowledge-check: KC 5
+
+== Module outcomes
+
+* explain what a publication release is for an IHO document on GitHub;
+* run the metanorma-release workflow: inputs, version selection, gates;
+* apply the versioning policy: editions, amendments, and what never changes;
+* verify a release before publishing.
+
+== Units
+
+=== Unit 5.1 — Release management on GitHub: tags, releases, and what "publication" means for IHO documents
+
+*Video lesson — 7 min*
+
+A *tag* marks a point in the history: the exact sources of an edition. A GitHub
+*release* attaches the built outputs (HTML, PDF, XML, RXL) to a tag, with notes.
+
+For an IHO document, a release is the *publication*: the edition the world sees,
+reproducible from its tag. The release carries the compiled outputs — not the
+sources alone.
+
+The publication record answers: which edition, from which commit, with which
+outputs, on which channel (e.g. public/standards).
+
+==== Key points
+
+* Tag = the sources of an edition; release = tag + built outputs + notes.
+* Published outputs are attached to the release.
+* Every release answers: which edition, from which commit, which channel.
+
+=== Unit 5.2 — The metanorma-release workflow: inputs, version selection, gates
+
+*Video lesson — 8 min*
+
+`metanorma-release` automates the release lifecycle:
+
+* a per-repository `metanorma.release.yml` declares the routing rules that map
+  the document to a *channel* (e.g. `public/standards`);
+* `metanorma-release package` packages the compiled documents into archives;
+* `metanorma-release release` publishes them: it reads the compiled metadata
+  (RXL), creates the release with the channel label and uploads the archive;
+* `metanorma-release aggregate` collects the published releases of many
+  repositories into one registry for a site.
+
+The workflow is started deliberately — typically a `workflow_dispatch` run with
+the version input (the next edition number, or the release action). Version
+selection is a decision, not a default: state the version, run the workflow,
+and read its result.
+
+==== Key points
+
+* `metanorma.release.yml` routes the document to its channel.
+* `package` → `release` → `aggregate`: package, publish, collect.
+* Releases are run deliberately, with the version stated.
+
+=== Unit 5.3 — Versioning policy: editions, amendments, what never changes (anchors, identifiers)
+
+*Video lesson — 7 min*
+
+An IHO publication has an edition (e.g. 6.3.0) and amendments. The version tells
+readers which document they hold.
+
+Rules that never change:
+
+* the *document identifier* (S-44) is not a version — it stays;
+* *anchors* are identities: once published, an anchor must not be renamed or
+  reused for something else, because other documents and amendments refer to it;
+* an edition is immutable once published — a correction is a new edition or an
+  amendment.
+
+The sources' history holds every published edition at its tag.
+
+==== Key points
+
+* Edition number changes; the identifier and anchors do not.
+* Published anchors are permanent references.
+* Corrections are new editions/amendments, not edits to a published release.
+
+=== Unit 5.4 — Release verification: content assertions before publish
+
+*Video lesson — 8 min*
+
+Before publishing, verify the artifact is the document you think it is:
+
+* build the release candidate in CI and inspect the artifacts;
+* assert the content: the correct edition on the cover, the expected clauses,
+  the tables present — not just "a PDF exists";
+* confirm the version and tag match the intended edition;
+* run the content check again after the release: download the release asset and
+  spot-check it.
+
+A silent empty section or a missing table is the classic release failure — and
+it only stops if someone asserts what the output must contain.
+
+==== Key points
+
+* Verify the artifact's content, not just its existence.
+* Check version = tag = intended edition.
+* Spot-check the published asset after the release.
+
+== Knowledge check 5
+
+. *What does a GitHub release attach to a tag?*
++
+* A. the source files only
+* B. the built outputs (HTML, PDF, XML, RXL) and notes
+* C. a new branch
+* D. a review comment
++
+*Answer: B.* The release attaches the compiled outputs to the tag.
+
+. *Which file declares the routing of a document to its release channel?*
++
+* A. `metanorma.yml`
+* B. `metanorma.release.yml`
+* C. `.gitignore`
+* D. `README.adoc`
++
+*Answer: B.* The release manifest maps the document to channels with routing rules.
+
+. *Which of these must never change after publication?*
++
+* A. the edition number
+* B. the published anchor of a clause
+* C. the commit hash of the tag
+* D. the release notes
++
+*Answer: B.* Published anchors are permanent references; editions do change.
+
+. *What does `metanorma-release aggregate` do?*
++
+* A. compiles the document sources
+* B. collects published releases of many repositories into one registry
+* C. creates a new edition
+* D. deletes old releases
++
+*Answer: B.* It aggregates the releases into a site tree with an index.
+
+. *What does proper release verification check?*
++
+* A. that a PDF file exists
+* B. that the artifact contains the expected content, edition and tables
+* C. the number of reviewers
+* D. the commit message
++
+*Answer: B.* Content assertions on the artifact — existence alone proves nothing.
+
+== Lab 5 — Execute a metanorma-release run on a training repo
+
+*Objective.* Publish a training document through the release workflow and verify
+the published artifacts.
+
+*Steps.*
+
+. Open `metanorma.release.yml` in the training repository; read the routing rule
+  and note the channel.
+. Start the release workflow with the version input for the training edition
+  (the trainer states the version).
+. Open the run; read the log; confirm the package and release steps.
+. Find the GitHub release: the tag, the notes, and the attached assets.
+. Download the PDF asset and verify its content against the expected assertion
+  list (edition on the cover, a named clause, a table).
+
+*Acceptance criteria.*
+
+* the release exists with the stated version and the channel label;
+* the assets open and contain the expected content;
+* the verification list is checked off.

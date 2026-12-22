@@ -1,0 +1,136 @@
+= Programme 2 — Module 1 — The deliverable development manual as the editing contract
+
+:duration: 60 min
+:units: 2
+:lab: Lab 1
+:knowledge-check: KC 1
+
+== Module outcomes
+
+* read the deliverable development manual as the editing contract for a Product Specification;
+* map the manual's document elements to Metanorma structure;
+* explain what the IHO flavor adds to a document.
+
+== Units
+
+=== Unit 1.1 — How the manual maps to Metanorma structure: clause hierarchy, document elements, mandatory elements
+
+*Video lesson — 8 min*
+
+The IHO deliverable development manual is the contract between the editor and
+the published document: it defines the document elements an IHO publication
+must have and how they are written.
+
+The manual moves from principles to elements to workflow:
+
+* *Principles* — language, copyright, translations, inclusive language.
+* *Elements* — units of measure, symbols; order of clauses; the structure of
+  document elements: version, bibliographic references, terms and definitions,
+  guidance text (NOTE, Example, Editorial Note, Table note, Footnote),
+  cross-references.
+* *Authoring and publication workflow* — the Metanorma environment, the
+  document repository, templates, collaborative development on GitHub,
+  automated publication through GitHub Actions, validation, publication and
+  handover.
+
+Every clause the editor writes belongs to one of these elements. To edit is to
+apply the manual's own structure: find the element in the manual, then find how
+Metanorma expresses it.
+
+==== Key points
+
+* The manual is the editing contract: principles → elements → workflow.
+* Each element has a Metanorma form — locate the element, then author it.
+* Guidance text has a defined set of types: NOTE, Example, Editorial Note,
+  Table note, Footnote.
+
+=== Unit 1.2 — The IHO flavor: what `:mn-document-class: iho` adds (labels, branding, document types)
+
+*Video lesson — 7 min*
+
+An IHO document is a Metanorma document with the IHO flavor:
+`:mn-document-class: iho` in the header.
+
+The flavor supplies what an IHO publication carries by convention: the cover
+and branding, the IHO labels (Foreword, Introduction, Terms and definitions),
+the document types (standard, specification, guide), the PDF template, and the
+generated parts — document history, contents, bibliography.
+
+The author writes the content; the flavor renders the publication. That is why
+the editor does not type labels, numbers or cross-reference text by hand: the
+flavor generates them, so that every document reads the same.
+
+==== Key points
+
+* `:mn-document-class: iho` selects the IHO flavor.
+* The flavor supplies labels, branding, document types and generated parts.
+* Write the content; never hand-type numbering or reference text.
+
+== Knowledge check 1
+
+. *Which part of the manual defines the element types an IHO publication uses?*
++
+* A. the principles
+* B. the structure of document elements
+* C. the bibliography
+* D. the document history
++
+*Answer: B.* The manual's "Structure of document elements" section defines
+version, references, terms, guidance text and cross-references.
+
+. *Which header attribute selects the IHO flavor?*
++
+* A. `:docnumber:`
+* B. `:edition:`
+* C. `:mn-document-class: iho`
+* D. `:language: en`
++
+*Answer: C.* `:mn-document-class:` selects the flavor.
+
+. *Which is a guidance-text element named by the manual?*
++
+* A. Editorial Note
+* B. Appendix title
+* C. Cover photograph
+* D. Version number
++
+*Answer: A.* The manual lists NOTE, Example, Editorial Note, Table note and
+Footnote as the guidance-text types.
+
+. *Why should an editor not type labels or clause numbers by hand?*
++
+* A. it is faster
+* B. the flavor generates labels and numbering precisely, and keeps them consistent
+* C. the manual forbids capital letters
+* D. the build ignores them
++
+*Answer: B.* The flavor generates labels and numbering; hand-typed text
+diverges from them.
+
+. *What does the manual's authoring and publication workflow cover?*
++
+* A. only the purchase of software
+* B. environment, repository, templates, GitHub, GitHub Actions, validation, handover
+* C. only the PDF export
+* D. only the document history
++
+*Answer: B.* The manual covers the Metanorma environment, repository, templates,
+collaboration, automated publication, validation and handover.
+
+== Lab 1 — Annotate a real PS against the manual's element checklist
+
+*Objective.* Read a real IHO Product Specification against the manual.
+
+*Steps.*
+
+. Open the assigned Product Specification (e.g. S-102) and the manual side by side.
+. Make a checklist of the manual's element types (version, references, terms,
+  guidance text, cross-references, and the document's mandatory clauses).
+. For each element, record: present or absent, and the clause where it appears.
+. Note anywhere the document departs from the manual — these are candidate
+  editorial findings.
+
+*Acceptance criteria.*
+
+* a completed checklist mapping each manual element to the PS (or to "absent");
+* at least three observations on the PS's use of the manual's elements.

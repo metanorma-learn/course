@@ -1,0 +1,265 @@
+= Programme 1 — Module 3 — Metanorma AsciiDoc authoring
+
+:duration: 150 min
+:units: 5
+:labs: Lab 3a, Lab 3b
+:knowledge-check: KC 3
+
+== Module outcomes
+
+* read and complete a Metanorma document header for an IHO document;
+* write sections, clauses, anchors and cross-references;
+* author tables, figures and formulas;
+* author terms and definitions entries;
+* cite documents from a Relaton bibliography.
+
+== Units
+
+=== Unit 3.1 — Document header anatomy: identifier, docnumber, edition, language, flavor attributes (IHO examples)
+
+*Video lesson — 8 min*
+
+Every Metanorma document opens with a header: the title line (`= …`) and a block
+of attributes that identify the document.
+
+An IHO document header carries:
+
+----
+= IHO Standards for Hydrographic Surveys
+:series: S
+:docnumber: 44
+:doctype: standard
+:edition: 6.3.0
+:language: en
+:published-date: 2026-03
+:status: in-force
+:committee: hssc
+:mn-document-class: iho
+:mn-output-extensions: xml,html,pdf,rxl
+----
+
+The identifier (`series` + `docnumber`), edition and dates go into the document
+bibliography automatically. `:mn-document-class: iho` selects the IHO flavor —
+the branding, labels and document elements an IHO publication uses. The
+`:mn-output-extensions:` line lists the outputs the build produces.
+
+==== Key points
+
+* The header is the title line plus the attribute block; attributes identify the
+  document (identifier, edition, language, status).
+* `:mn-document-class: iho` selects the IHO flavor.
+* Some attributes produce the cover and the bibliographic record — fill them in,
+  don't duplicate them in text.
+
+=== Unit 3.2 — Sections, clause structure, cross-references and anchors
+
+*Video lesson — 10 min*
+
+Sections are AsciiDoc headings: `==` for a clause, `===` for a subclause, and so
+on. Numbering is generated — write the title, not the number.
+
+----
+[[sec-depth]]
+=== Depth
+----
+
+An *anchor* (`[[sec-depth]]`) gives a clause a stable identifier. A
+*cross-reference* points to it: `<<sec-depth>>` renders as "Section 3.1"; a
+custom link text is `<<sec-depth,the depth clause>>`.
+
+Rules that matter in standards:
+
+* never rename a published anchor — other documents and amendments point to it;
+* write the link target as the anchor, not as a manually typed clause number;
+* reference a clause only from within the same document part "locality".
+
+Tables, figures and notes also have anchors (`[[tbl-4]]`), and are referenced the
+same way.
+
+==== Key points
+
+* Headings carry the title; numbering is generated.
+* Anchors are stable identities — never rename a published one.
+* Use `<<anchor>>`; never type clause numbers by hand in references.
+
+=== Unit 3.3 — Tables, figures, formulas (stem)
+
+*Video lesson — 10 min*
+
+Tables are delimited blocks with a column specification:
+
+----
+[[tbl-1]]
+.Table 1 — Minimum standards
+[cols="2,1,1"]
+|===
+|Criteria |Order 1a |Special Order
+|Depth |5 m |2 m
+|===
+----
+
+Cell content can be styled (`h|` header, `a|` block content); cells can span
+(`.2+` row span, `2+` column span).
+
+Figures are images with a caption:
+
+----
+[[fig-1]]
+.Figure 1 — Derivation of THU
+image::figure-1.png[width=60%]
+----
+
+Formulas use the `stem` block or the inline `stem:[…]` macro:
+
+----
+[stem]
+++++
+TVU_max(d) = sqrt(a^2 + (b times d)^2)
+++++
+----
+
+==== Key points
+
+* Give every table and figure an anchor and a caption.
+* `[cols="…"]` sets column alignment and width; `h|` and `a|` style cells.
+* Inline math: `stem:[…]`; display formula: a `[stem]` block.
+
+=== Unit 3.4 — Terms and definitions clauses
+
+*Video lesson — 10 min*
+
+A terms and definitions clause is a list of entries. In Metanorma:
+
+----
+== Terms and definitions
+
+=== depth
+[[term-depth]]
+depth::
+the vertical distance from the vertical reference to the seafloor.
+
+[.source]
+ISO 19115:2003
+----
+
+Each entry gives the term, its definition, and its source (the standard it is
+taken from). Abbreviations are entered the same way, and `term` entries can be
+cross-referenced from anywhere in the document.
+
+==== Key points
+
+* One entry per term: term, definition, source.
+* Terms are numbered and can be referenced — the glossary is generated.
+* Do not silently redefine a term from another standard: cite the source.
+
+=== Unit 3.5 — Bibliography and citations with Relaton
+
+*Video lesson — 10 min*
+
+References are not typed by hand: they are *entries* that Metanorma resolves with
+Relaton, given an identifier.
+
+----
+* [[[iso19115,ISO 19115:2003]]]
+----
+
+In text: `<<iso19115>>` cites the entry. Mark the bibliography normative or
+informative, and use an in-text citation (or a footnote) for anything you quote.
+An IHO family document can be cited by its identifier — S-100, S-44, S-102 —
+and Relaton finds the bibliographic record.
+
+==== Key points
+
+* Define a reference once as a bibliography entry; cite it by its anchor.
+* Use the document identifier (e.g. S-102) to let Relaton resolve the record.
+* Distinguish normative from informative references.
+
+== Knowledge check 3
+
+. *Which header attribute selects the IHO document flavor?*
++
+* A. `:docnumber:`
+* B. `:mn-document-class: iho`
+* C. `:edition:`
+* D. `:language: en`
++
+*Answer: B.* `:mn-document-class:` selects the flavor — its labels, branding and
+document elements.
+
+. *How do you write a cross-reference to the clause with anchor `sec-depth`?*
++
+* A. `see section 3.1`
+* B. `link:sec-depth[]`
+* C. `<<sec-depth>>`
+* D. `#sec-depth#`
++
+*Answer: C.* The xref operator is `<<anchor>>`; manual clause numbers get out of
+date.
+
+. *Which line marks a table row as a header row?*
++
+* A. `|===` only
+* B. a cell with `h|` instead of `|`
+* C. a `[header]` attribute
+* D. `====`
++
+*Answer: B.* The `h|` cell separator marks a header cell.
+
+. *Where does a term's source go in a terms and definitions clause?*
++
+* A. in the definition text only
+* B. in a source entry (e.g. `[.source]`) below the definition
+* C. in the bibliography only
+* D. it is not recorded
++
+*Answer: B.* The term entry carries its own source below the definition.
+
+. *How does Metanorma resolve a bibliographic reference?*
++
+* A. from the document identifier, via Relaton
+* B. from the text of the citation
+* C. from the filename
+* D. from the anchor name
++
+*Answer: A.* Bibliography entries carry the document identifier, and Relaton
+resolves the bibliographic record.
+
+== Lab 3a — Complete an IHO document header
+
+*Objective.* Fill in the document header of the training fixture so that the
+document identifies itself and builds.
+
+*Steps.*
+
+. In your branch, open `sources/document.adoc`.
+. Complete the header: title, `:series:`, `:docnumber:`, `:doctype:`,
+  `:edition:`, `:language:`, `:published-date:`, `:status:`, `:committee:`,
+  `:mn-document-class: iho`.
+. Run the build; fix any missing-attribute errors.
+. Compare the rendered cover and bibliographic block with the IHO publication it
+  models.
+
+*Acceptance criteria.*
+
+* the header is complete and builds without header errors;
+* the cover shows the identifier, edition and date from the header.
+
+== Lab 3b — Author a clause set with cross-references
+
+*Objective.* Add a short clause set with stable anchors and working cross-references.
+
+*Steps.*
+
+. Add a clause with two subclauses to the training document, give each a stable
+  anchor (`[[sec-…]]`), and number nothing by hand.
+. Add a cross-reference to one subclause from another clause (`<<sec-…>>`), and
+  one with custom link text.
+. Add a table with an anchor and reference it from the text.
+. Build the document; check that the cross-references resolve with the right
+  clause numbers in the output.
+
+*Acceptance criteria.*
+
+* two new subclauses and one table, each anchored;
+* cross-references resolve and show generated numbers;
+* no hand-typed clause numbers in the text.

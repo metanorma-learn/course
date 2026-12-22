@@ -1,0 +1,186 @@
+= Programme 1 — Module 1 — Git version-control concepts
+
+:duration: 75 min
+:units: 4
+:lab: Lab 1
+:knowledge-check: KC 1
+
+== Module outcomes
+
+* explain why document work uses version control, and what a repository, commit,
+  branch and working tree are;
+* identify what lives in an IHO document repository and where the sources are;
+* create a branch for a unit of document work;
+* write a commit with a clear message and a reviewable scope.
+
+== Units
+
+=== Unit 1.1 — Version control for document work: repositories, commits, history
+
+*Video lesson — 6 min*
+
+A standards document lives for decades. Version control gives you the whole record
+of that life: every change, who made it, when, and why.
+
+A *repository* is the project together with its complete history. A *commit* is a
+recorded snapshot of the project at one point in time, with a message, an author
+and a timestamp — the message says why the change was made. A *branch* is an
+independent line of work inside the repository: it lets you propose a change for
+review without touching the document others are working on. The *working tree*
+is the copy of the files on your disk.
+
+For document work this means two things: nothing is lost (any earlier state can
+be recovered), and every change to a published standard is traceable to a request
+and a review.
+
+==== Key points
+
+* Repository — the project plus its complete history.
+* Commit — a snapshot, with a message, author and time.
+* Branch — an isolated line of work.
+* Your edits happen in the working tree; `git status` shows what has changed.
+
+=== Unit 1.2 — Cloning and the working tree: what lives in an IHO document repo
+
+*Video lesson — 6 min*
+
+To work on a document you *clone* the repository: this copies the project and its
+history to your machine. From there you edit files in the working tree.
+
+An IHO document repository built with Metanorma has a predictable shape:
+
+* `sources/` — the AsciiDoc sources: the document entry file (`document.adoc`), the
+  section files it includes, and the images.
+* `metanorma.yml` — the collection definition: which documents are built, and how
+  a site is generated from them.
+* `.github/workflows/` — the automation that builds the document on every change.
+* `README.adoc`, `LICENSE.adoc` — what the repository is and how it may be used.
+
+The built outputs (HTML, PDF, XML) are *not* edited or committed: they are
+produced by the build from the sources. Edit the sources.
+
+==== Key points
+
+* `git clone` copies the repository and its full history.
+* Sources live in `sources/`; the build produces the outputs.
+* `git status` shows modified, untracked and staged files.
+
+=== Unit 1.3 — Branches: why document work branches (isolated drafts, review units)
+
+*Video lesson — 7 min*
+
+A branch is an independent line of work. In document work, a branch is the unit
+of review: one proposed change — a correction, a new clause, an editorial pass —
+on its own branch, so it can be reviewed and merged on its own.
+
+Branches also make experimentation safe: you can try an edit, abandon it, or keep
+two alternatives side by side without affecting the main document.
+
+Create a branch with `git switch -c fix/xref-typo`, or from the GitHub interface.
+Use a descriptive name: `fix/…`, `editorial/…`, or the change request reference.
+
+==== Key points
+
+* One branch = one unit of work (and one review).
+* `main` is the always-releasable document; never work directly on it.
+* Name branches for the change: `fix/<slug>`, `editorial/<slug>`.
+
+=== Unit 1.4 — The commit discipline: messages, scope, reviewability
+
+*Video lesson — 7 min*
+
+A commit is the reviewer's first view of your change. Keep it small and focused:
+one logical change per commit, so the diff reads like a sentence.
+
+Write the message in the imperative, in the style the repository uses — for
+example, Conventional Commits:
+
+----
+fix: correct the Table 1 column heading
+feat: add clause 5.2 on overhead clearances
+docs: fix the cross-reference to Annex B
+----
+
+Before committing, review what you are about to commit: `git status`, then
+`git diff`. Stage only the files you mean to commit — name them explicitly
+(`git add sources/6.3.0/sections/05-…​.adoc`); never stage everything blindly.
+
+==== Key points
+
+* One logical change per commit; the diff should be reviewable on its own.
+* Message: type prefix + imperative summary (`fix:`, `feat:`, `docs:`, `chore:`).
+* Review `git status` and `git diff` before committing.
+* Stage files explicitly, by path.
+
+== Knowledge check 1
+
+. *What is a commit?*
++
+* A. a saved copy of a single file
+* B. a recorded snapshot of the project, with its message, author and timestamp
+* C. a branch that has been merged
+* D. the list of changes in the working tree
++
+*Answer: B.* A commit records a snapshot of the whole project together with its
+message, author and time; a branch is only a pointer to a commit.
+
+. *Which directory holds the AsciiDoc sources of an IHO document repository?*
++
+* A. `build/`
+* B. `outputs/`
+* C. `sources/`
+* D. `src/main/`
++
+*Answer: C.* The Metanorma sources — the entry file, its included sections and
+images — live under `sources/`; the outputs are generated from them.
+
+. *Why do document changes go on a branch instead of directly on `main`?*
++
+* A. branches make the build faster
+* B. a branch isolates the change so it can be reviewed on its own
+* C. branches are required by GitHub
+* D. otherwise the history is lost
++
+*Answer: B.* A branch is the unit of review: it keeps the proposed change
+separate from the document until it has been reviewed.
+
+. *Which commit message follows the repository convention?*
++
+* A. `Fixed stuff`
+* B. `update`
+* C. `fix: correct the cross-reference to Annex B`
+* D. `Changed some things in the text`
++
+*Answer: C.* Use a type prefix and an imperative summary of the change.
+
+. *After editing two files you only want to commit one of them. What do you run?*
++
+* A. `git add -A`
+* B. `git add .`
+* C. `git add <path to that file>`
+* D. `git commit -a`
++
+*Answer: C.* Stage files explicitly by path; never stage everything blindly.
+
+== Lab 1 — Clone an IHO template repo, branch, and commit a text edit
+
+*Objective.* Work through the change cycle on a sandbox copy of an IHO document:
+clone → branch → edit → commit.
+
+*Steps.*
+
+. Clone an IHO template repository (the training sandbox agreed with the TPOC;
+  in the reference environment, `iho-ohi/mn-templates-IHO`).
+. Create a branch: `git switch -c training/<your-name>-first-edit`.
+. Make one small, correct text edit in a source file under `sources/`.
+. Check what changed: `git status`, then `git diff`.
+. Stage the file by path — `git add sources/<file>` — and commit with a
+  conventional message: `docs: fix wording in <clause>`.
+. Show your work: `git log -1 --stat` and `git show`.
+
+*Acceptance criteria.*
+
+* a branch exists, named for the change;
+* exactly one commit, containing exactly the one intended file;
+* the commit message follows the repository style;
+* the edit is a real correction or improvement (not a whitespace-only change).

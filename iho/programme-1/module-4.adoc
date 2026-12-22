@@ -1,0 +1,158 @@
+= Programme 1 — Module 4 — Automated document generation with GitHub Actions
+
+:duration: 75 min
+:units: 3
+:lab: Lab 4
+:knowledge-check: KC 4
+
+== Module outcomes
+
+* explain how a push or pull request triggers the document build in iho-ohi repositories;
+* find the build artifacts (HTML, PDF, XML) of a run;
+* read a validation error and fix the source that caused it;
+* understand the document collection and how a site is generated from `metanorma.yml`.
+
+== Units
+
+=== Unit 4.1 — The build pipeline in iho-ohi repos: triggers, artifacts, where PDFs land
+
+*Video lesson — 8 min*
+
+The repository builds itself. A GitHub Actions workflow in `.github/workflows/`
+runs when the trigger fires — on a push to `main`, on a pull request, or when
+started by hand (`workflow_dispatch`).
+
+The workflow typically checks out the repository, runs the Metanorma build (in a
+Metanorma container image), and uploads the outputs: XML, HTML and PDF as
+artifacts of the run. Each run also has a log.
+
+Where to find things:
+
+* the *Actions* tab → the run → the *build* job → its *log*;
+* the run page → *Artifacts* → download the generated PDF/HTML/XML;
+* on `main`, the site build also publishes the document pages.
+
+==== Key points
+
+* Triggers: push to `main`, pull request, manual dispatch.
+* Outputs come from the build, never from the sources.
+* The run log says what failed; artifacts carry the outputs.
+
+=== Unit 4.2 — Reading validation errors and fixing them (break-fix method)
+
+*Video lesson — 8 min*
+
+When the build fails, the log points at the source: the file, the line, and the
+error class. The break-fix method:
+
+. *Read the first error*, not the last — later errors are often consequences.
+. *Locate the source*: file and line in the log.
+. *Fix the cause in the source*, not in the output.
+. *Rebuild* and confirm the message is gone.
+
+Common classes: an unresolved cross-reference (a typo in the anchor, or a target
+that does not exist); a malformed table (a row with the wrong number of cells);
+a missing attribute; a missing image file. The message usually names the anchor
+or the file — search the sources for it.
+
+==== Key points
+
+* Fix the first error first.
+* Fix the source, then rebuild.
+* "unresolved reference" → find the anchor mismatch.
+
+=== Unit 4.3 — Document collections and site generation (metanorma.yml)
+
+*Video lesson — 7 min*
+
+A repository can hold more than one document. `metanorma.yml` defines the
+*collection*: which document files are built and how the site is generated from
+them.
+
+----
+metanorma:
+  collection:
+    name: S-44
+    build:
+      - sources/6.3.0/document.adoc
+----
+
+`metanorma site generate` builds the collection into a site: an index and one
+page set per document. The site is a rendering of the same sources — adding a
+document to the collection does not change its content.
+
+==== Key points
+
+* `metanorma.yml` declares the collection (documents, name, layout).
+* `metanorma site generate` renders the collection to a site.
+* One source set, several views (document, site).
+
+== Knowledge check 4
+
+. *What triggers the build workflow in an iho-ohi document repository?*
++
+* A. only a push to `main`
+* B. a push to `main`, a pull request, or a manual dispatch
+* C. only a release
+* D. only a schedule
++
+*Answer: B.* The workflow declares its triggers; these three cover the usual IHO
+repository.
+
+. *Where do you find the PDF of a build run?*
++
+* A. in `sources/`
+* B. in the run's artifacts
+* C. in the repository README
+* D. in the commit message
++
+*Answer: B.* The build uploads the outputs as run artifacts.
+
+. *The log reports "unresolved reference". What is the likely cause?*
++
+* A. a missing font
+* B. a cross-reference whose anchor does not match any target
+* C. a slow network
+* D. a merge conflict
++
+*Answer: B.* The xref target anchor is misspelled or does not exist.
+
+. *When several errors are reported, which do you fix first?*
++
+* A. the last one
+* B. the first one
+* C. any of them
+* D. none — rebuild instead
++
+*Answer: B.* Later errors are often consequences of the first.
+
+. *What does `metanorma.yml` define?*
++
+* A. the document collection and its build/site layout
+* B. the document content
+* C. the repository access rules
+* D. the release version
++
+*Answer: A.* It declares the collection of documents a repository builds.
+
+== Lab 4 — Trigger a build, download and verify the artifacts
+
+*Objective.* Run the workflow for the training document and inspect its outputs.
+
+*Steps.*
+
+. Push a change to your branch (or use *Run workflow* on the Actions tab) to
+  trigger the build.
+. Open the run in the Actions tab; open the build job log; note the Metanorma
+  version printed.
+. Download the artifacts; open the PDF and the HTML.
+. Find the validation messages in the log and identify whether they are warnings
+  or errors.
+. Deliberately break a cross-reference anchor, push, read the error in the log,
+  fix it and rebuild.
+
+*Acceptance criteria.*
+
+* artifacts downloaded and opened;
+* the introduced error found in the log and fixed;
+* the final run is green.
