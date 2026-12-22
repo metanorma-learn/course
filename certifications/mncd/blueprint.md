@@ -1,6 +1,6 @@
 # MNCD — Metanorma Certified Developer — Exam Blueprint v1.0
 
-- **Credential:** Metanorma Certified Developer (MNCD) — [issue #10](https://github.com/metanorma/course/issues/10)
+- **Credential:** Metanorma Certified Developer (MNCD) — [issue #10](https://github.com/metanorma-learn/course/issues/10)
 - **Claim:** take an organization's brand and design system and deliver a versioned, reusable taste + theme package on a base flavor that every authoring team's builds reproduce — with no product code.
 - **Boundary (doctrine):** this credential covers the **external extension surface only**. Flavor gems, processors, XSLT, plugins, `metanorma-core` are core product development — internal training or upstream contribution, never publicly certified.
 - **Blueprint version:** 1.0 (2026-09-30).

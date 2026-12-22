@@ -1,6 +1,6 @@
 # MNCX — Metanorma Certified Expert — Capstone specification v1.0
 
-- **Credential:** Metanorma Certified Expert (MNCX) — [issue #11](https://github.com/metanorma/course/issues/11)
+- **Credential:** Metanorma Certified Expert (MNCX) — [issue #11](https://github.com/metanorma-learn/course/issues/11)
 - **Claim:** deliver any Metanorma engagement end-to-end across the public surface — legacy intake through authoring, customization, automation, and a published registry.
 - **Form:** assessment-only capstone. No course, no modules.
 

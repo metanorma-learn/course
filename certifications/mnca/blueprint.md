@@ -1,6 +1,6 @@
 # MNCA — Metanorma Certified Author — Exam Blueprint v1.0
 
-- **Credential:** Metanorma Certified Author (MNCA) — [issue #7](https://github.com/metanorma/course/issues/7)
+- **Credential:** Metanorma Certified Author (MNCA) — [issue #7](https://github.com/metanorma-learn/course/issues/7)
 - **Claim:** given a source draft, the style guide, and the org taste, the credential holder authors and maintains a compliant Metanorma document end-to-end and delivers validated outputs through the standard build and a PR review; converts ordinary legacy documents; uses (not builds) the org taste.
 - **Blueprint version:** 1.0 (2026-09-30). Versioned per the CNCF curriculum pattern; changes bump the version and are announced in this repo.
 - **Derived from:** the MNCA job/task analysis (issue #7 + delivery engagements); formal JTA interview round tracked under the ISO/IEC 17024 roadmap (issue #12).

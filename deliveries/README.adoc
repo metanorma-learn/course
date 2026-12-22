@@ -1,0 +1,7 @@
+= Deliveries
+
+Renderings of the Metanorma Official Training Course (MOTC,
+link:../motc/README.adoc) for delivery channels.
+
+* link:iho/[IHO Metanorma Project-2] — IHO e-Learning Centre programmes 1 and 2:
+  outlines, delivery spec.

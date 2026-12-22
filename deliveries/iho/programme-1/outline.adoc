@@ -72,11 +72,11 @@ and metanorma.org/learn lesson content, contextualized to IHO repositories
 == Modules, units and labs
 
 The lesson texts, knowledge checks and labs for each module are in the shared
-MOTC source: link:../../motc/author/module-1.adoc[Module 1],
-link:../../motc/author/module-2.adoc[Module 2],
-link:../../motc/author/module-3.adoc[Module 3],
-link:../../motc/author/module-4.adoc[Module 4],
-link:../../motc/author/module-5.adoc[Module 5].
+MOTC source: link:../../../motc/author/module-1.adoc[Module 1],
+link:../../../motc/author/module-2.adoc[Module 2],
+link:../../../motc/author/module-3.adoc[Module 3],
+link:../../../motc/author/module-4.adoc[Module 4],
+link:../../../motc/author/module-5.adoc[Module 5].
 This programme is the IHO rendering of that track (see <<motc-rendering>>).
 
 === Module 1 — Git version-control concepts (~75 min) → MNCA M1
@@ -201,8 +201,8 @@ Training records are held on the IHO e-Learning Centre (D3).
 == MOTC rendering
 
 This programme is the IHO rendering of the Metanorma Official Training Course
-(MOTC), authored once in link:../../motc/README.adoc[motc/]: the
-link:../../motc/author/[author track], modules 1–5.
+(MOTC), authored once in link:../../../motc/README.adoc[motc/]: the
+link:../../../motc/author/[author track], modules 1–5.
 
 The MOTC module content is shared; the IHO tailoring is: the
 `:mn-document-class: iho` flavour, the IHO repositories
