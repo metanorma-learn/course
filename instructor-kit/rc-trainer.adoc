@@ -1,0 +1,48 @@
+= RC- trainer certification programme
+
+The delivery-layer credential: **Ribose Certified trainer (RC-)** — certifies a
+person to deliver the MOTC instructor-led.
+
+== Claim
+
+An RC- trainer can deliver the MOTC author track instructor-led: run the
+bootcamp agenda, the labs and the knowledge checks, and supervise the exam
+rehearsal.
+
+== Prerequisites
+
+* an active MNC credential in the track being taught (e.g. MNCA for the author
+  track);
+* attendance at the RC- train-the-trainer workshop;
+* a co-delivery session observed by a serving RC- trainer.
+
+== Assessment
+
+[cols="1,3"]
+|===
+|Train-the-trainer workshop |One day: the agenda, facilitation rules, the
+labs and answer key, exam conduct.
+|Observed delivery |Deliver one full block to a real or mock cohort; observed
+and scored against the trainer rubric (clarity, pace, hands-on ratio,
+handling questions).
+|Sign-off |By the programme owner.
+|===
+
+== Validity
+
+One year; refreshed annually (a short refresher plus one observed delivery).
+The trainer credential does not expire with a blueprint version, but the
+trainer must teach the current MOTC version.
+
+== Register and quality
+
+* A register of RC- trainers (name, credential, validity) is kept.
+* Cohort feedback (Kirkpatrick level 1) and delivery review feed quality.
+* A trainer may be suspended for conduct that undermines the assessment
+  (e.g. leaking exam tasks or coaching candidates on specific exam fixtures).
+
+== Naming
+
+RC- is the delivery-layer credential; it certifies *trainers* (the Scrum
+Alliance CST slot), not a Metanorma competency — competencies are the MNC
+credentials.

@@ -1,4 +1,4 @@
-= Programme 2 — Module 2 — Clause structure and document elements
+= MOTC — Editorial track — Module 2 — Clause structure and document elements
 
 :duration: 90 min
 :units: 4

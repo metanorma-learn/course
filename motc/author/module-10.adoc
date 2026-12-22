@@ -1,0 +1,165 @@
+= MOTC — Author track — Module 10 — Legacy conversion with CoraDoc
+
+:duration: 105 min
+:units: 4
+:lab: Lab 10
+:knowledge-check: KC 10
+
+== Module outcomes
+
+* ingest a Word DOCX with Ceradoc (CoraDoc);
+* repair the converted source: structure, styles to blocks, references;
+* write the conversion-decision report;
+* verify the conversion by build and comparison.
+
+== Units
+
+=== Unit 10.1 — DOCX ingestion
+
+*Video lesson — 25 min*
+
+Legacy standards arrive as Word documents. CoraDoc — now Ceradoc — reads a
+DOCX through its `uniword` DOCX reader and converts it into Metanorma AsciiDoc
+through the CoreModel:
+
+----
+ceradoc convert document.docx -o document.adoc
+----
+
+The conversion is automatic but not perfect: Word styles are not Metanorma
+elements, and references are plain text. The automated pass gives you a first
+source; the editor's work starts where it ends.
+
+==== Key points
+
+* Ceradoc (CoraDoc) converts DOCX → Metanorma AsciiDoc through the CoreModel.
+* `ceradoc convert document.docx -o document.adoc`.
+* Automated conversion is a first pass, not a finished document.
+
+=== Unit 10.2 — The repair workflow: structure, styles to blocks, references
+
+*Video lesson — 30 min*
+
+Read the converted source and repair it, in this order:
+
+* *structure* — heading levels are the clause structure; fix levels so the
+  clauses nest as the document intends.
+* *styles to blocks* — Word styles become lists, tables, figures, notes; check
+  each one became the right Metanorma element.
+* *references* — cross-references typed as text become `<<anchor>>` references
+  to real anchors; add the anchors; fix broken targets.
+* *metadata* — complete the document header (identifier, edition, language,
+  flavor).
+
+Fix the source, not the rendered output.
+
+==== Key points
+
+* Repair order: structure → styles to blocks → references → metadata.
+* Word styles do not map one-to-one; verify each.
+* Text references become anchored xrefs.
+
+=== Unit 10.3 — The conversion-decision report
+
+*Video lesson — 20 min*
+
+The conversion is a set of decisions. The *conversion-decision report* records
+them:
+
+* what was lossy in the automated pass and what was done about it;
+* what was decided and why (e.g. a table rebuilt as two tables);
+* what needs human follow-up (an image without source, a missing reference).
+
+The report is what lets a reviewer trust the converted document.
+
+==== Key points
+
+* Record lossy items, decisions and follow-ups.
+* The decision report is part of the deliverable.
+* A reviewer reads it to trust the conversion.
+
+=== Unit 10.4 — Verification: build and comparison
+
+*Video lesson — 10 min*
+
+Verification is two checks:
+
+* the converted document builds cleanly — structure and references resolve;
+* the content matches the original — compare the converted document against the
+  source (text, tables, figures), not just one spot check.
+
+Only then is the conversion done.
+
+==== Key points
+
+* Build must be clean.
+* Compare content with the original — full check, not a spot check.
+* Verification closes the conversion.
+
+== Knowledge check 10
+
+. *Which tool converts a DOCX into Metanorma AsciiDoc?*
++
+* A. Ceradoc (CoraDoc)
+* B. the Metanorma CLI only
+* C. a word processor
+* D. GitHub Actions
++
+*Answer: A.* Ceradoc (CoraDoc) reads the DOCX and converts it to AsciiDoc.
+
+. *What does the automated DOCX conversion give you?*
++
+* A. a finished, compliant document
+* B. a first-pass source that needs editorial repair
+* C. a PDF only
+* D. a model in Enterprise Architect
++
+*Answer: B.* The automated pass produces a first source; the editor repairs it.
+
+. *In what order is the converted source repaired?*
++
+* A. references → metadata → structure
+* B. structure → styles to blocks → references → metadata
+* C. metadata only
+* D. tables → title → references
++
+*Answer: B.* Fix structure first, then styles as blocks, references, metadata.
+
+. *What belongs in the conversion-decision report?*
++
+* A. only the document title
+* B. lossy items, decisions and human follow-ups
+* C. the bibliography only
+* D. the reviewers' names
++
+*Answer: B.* It records what was lossy, what was decided, and what needs
+follow-up.
+
+. *What closes a conversion?*
++
+* A. the DOCX is deleted
+* B. a clean build and a content comparison with the original
+* C. a screenshot
+* D. a commit message
++
+*Answer: B.* Build clean and verify the content against the source.
+
+== Lab 10 — Convert the messy fixture DOCX
+
+*Objective.* Convert the fixture DOCX and bring it to a valid Metanorma
+document.
+
+*Steps.*
+
+. Convert the fixture DOCX with Ceradoc.
+. Repair the source in order: structure, styles to blocks, references,
+  metadata.
+. Write the conversion-decision report: lossy items, decisions, follow-ups.
+. Build the document; compare the content with the original DOCX.
+. Fix what the comparison finds.
+
+*Acceptance criteria.*
+
+* the converted document builds clean;
+* the conversion-decision report exists;
+* the content comparison shows no unexplained differences.

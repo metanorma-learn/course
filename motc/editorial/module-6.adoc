@@ -1,4 +1,4 @@
-= Programme 2 — Module 6 — Resolving build validation warnings
+= MOTC — Editorial track — Module 6 — Resolving build validation warnings
 
 :duration: 60 min
 :units: 3

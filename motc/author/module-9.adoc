@@ -1,0 +1,152 @@
+= MOTC — Author track — Module 9 — Localization and multilingual documents
+
+:duration: 60 min
+:units: 3
+:lab: Lab 9
+:knowledge-check: KC 9
+
+== Module outcomes
+
+* set language and script attributes and read localized labels;
+* build a bilingual document in the parallel-column format;
+* handle locale-specific formatting basics.
+
+== Units
+
+=== Unit 9.1 — Language and script attributes, and localized labels
+
+*Video lesson — 20 min*
+
+The document's language is a header attribute:
+
+----
+:language: fr
+:script: Latn
+:locale: CH
+----
+
+`:language:` is the ISO 639-2 language code (default `en`); `:script:` is the
+ISO 15924 script code (default `Latn`) where a language has more than one
+script; `:locale:` is the ISO 3166-1 country code, which fine-tunes localized
+punctuation. `:i18nyaml:` names a language template file when the language is
+not one the flavor carries by default.
+
+The flavor renders its labels in that language — "Foreword", cross-reference
+words, month names — from its localization strings, not from the text you
+write.
+
+==== Key points
+
+* `:language:` (639-2), `:script:` (15924), `:locale:` (3166-1).
+* The flavor localizes labels; do not type translated labels by hand.
+* `:i18nyaml:` for a language template the flavor lacks.
+
+=== Unit 9.2 — The bilingual column format
+
+*Video lesson — 20 min*
+
+A bilingual document carries the same clause in two languages, presented so
+the reader can compare the two side by side — the parallel-column layout:
+one column per language, clause for clause.
+
+The discipline is structural: both language versions have the same clause
+structure, the same anchors and the same numbering; only the text differs.
+Each language's text is marked with its language (`:language:` attribute on the
+block, or the language set for the parallel column), and the localized labels
+follow whichever language the passage is in.
+
+==== Key points
+
+* Parallel columns: one column per language, clause for clause.
+* Same anchors, same numbering, same structure in both languages.
+* Mark each language explicitly; labels follow the language.
+
+=== Unit 9.3 — Locale formatting basics
+
+*Video lesson — 5 min*
+
+Some formatting follows the written language rather than the document's
+structure: the punctuation tradition (e.g. quotation marks, space before a
+colon, decimal separator) and dates. The flavor applies the tradition of the
+document language by default; `:punctuation-profile:` and
+`:punctuation-variant:` select a specific national tradition where one
+language carries several.
+
+Failing to name a variant the tradition carries fails the build — read the
+message and pick a listed value.
+
+==== Key points
+
+* Punctuation tradition follows the language; override with
+  `:punctuation-profile:` / `:punctuation-variant:`.
+* Unknown profile or variant fails the build.
+* Dates and numbers follow the language.
+
+== Knowledge check 9
+
+. *Which attribute sets the document language?*
++
+* A. `:locale:`
+* B. `:language:`
+* C. `:script:`
+* D. `:edition:`
++
+*Answer: B.* `:language:` carries the ISO 639-2 language code.
+
+. *What does `:script:` name?*
++
+* A. the programming language
+* B. the ISO 15924 script code
+* C. the flavor
+* D. the page layout
++
+*Answer: B.* `:script:` is the ISO 15924 script code.
+
+. *Where do the translated labels ("Foreword", cross-reference words) come from?*
++
+* A. typed by the author
+* B. the flavor's localization strings for the document language
+* C. the document title
+* D. the bibliography
++
+*Answer: B.* The flavor localizes its labels from its strings for the
+document language.
+
+. *What must a bilingual document keep identical between the two languages?*
++
+* A. only the title
+* B. the clause structure, anchors and numbering
+* C. nothing
+* D. only the page count
++
+*Answer: B.* Both language versions share structure, anchors and numbering.
+
+. *Which attributes select the punctuation tradition?*
++
+* A. `:language:` only
+* B. `:punctuation-profile:` and `:punctuation-variant:`
+* C. `:script:` and `:locale:`
+* D. `:title:`
++
+*Answer: B.* The punctuation profile and variant name the written-language
+tradition.
+
+== Lab 9 — Produce the bilingual variant
+
+*Objective.* Produce a bilingual variant of the fixture.
+
+*Steps.*
+
+. Set the document language on the fixture and check that the labels render in
+  that language.
+. Produce the bilingual variant: the fixture clause in both languages in the
+  parallel-column layout, with the same anchors and numbering.
+. Build; check that the labels of each language version follow that language.
+. Set a punctuation variant and verify the build accepts it (and fails on an
+  unknown one).
+
+*Acceptance criteria.*
+
+* both language versions present with the same structure and anchors;
+* labels localized to each language;
+* build green.

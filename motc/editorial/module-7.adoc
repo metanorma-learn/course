@@ -1,4 +1,4 @@
-= Programme 2 — Module 7 — The change workflow end to end
+= MOTC — Editorial track — Module 7 — The change workflow end to end
 
 :duration: 90 min
 :units: 3

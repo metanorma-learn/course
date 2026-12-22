@@ -52,20 +52,22 @@ The programme has three layers and three delivery modes:
 [source,text]
 ----
 metanorma-learn/
-├── course/                  the programme source of truth (this repository)
+├── course/                  the programme source of truth
 │   ├── motc/                MOTC — the course: author/, editorial/, …
-│   ├── certifications/      MNC — blueprints, learning path, practice, cram
+│   ├── certifications/      MNC — blueprints, handbook, exam tasks, practice, cram
 │   ├── deliveries/          renderings: iho/, cie/ …, delivery specs
-│   └── docs/                architecture, conventions, versioning
-├── labs/                    lab fixtures + graders (planned)
-├── learn-site/              self-serve site, generated from course/motc (planned)
-├── instructor-kit/          instructor-led kit + RC- training (planned)
-├── credentials/             Open Badges 3.0 / VC definitions, registry, verifier (planned)
-└── exam/  (private)         secure exam tasks, rubrics, item banks (planned)
+│   ├── docs/                architecture, versioning, governance, records
+│   ├── credentials/         Open Badges 3.0 achievement, registry schema
+│   ├── instructor-kit/      instructor-led kit + RC- training
+│   ├── labs/                lab model and fixtures
+│   ├── scripts/             build-manifest.mjs
+│   ├── manifest.json        generated MOTC manifest (tracks → modules → units)
+│   └── capability-map.yml   MNC blueprint domains ↔ MOTC units
+└── learn-site/              self-serve site, generated from course/motc
 ----
 
-Planned repositories are created only when their artifact exists; `course` is
-the only repository today.
+`course` and `learn-site` are the repositories today; the other artifacts
+live inside `course` until a separate repository is justified.
 
 == Layers in detail
 

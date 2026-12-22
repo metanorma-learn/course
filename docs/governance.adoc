@@ -1,0 +1,55 @@
+= Programme governance
+
+Who owns and runs the Metanorma learning programme, and the rules that keep
+the certification trustworthy.
+
+== Roles
+
+[cols="1,3"]
+|===
+|Programme owner |Ribose, steward of Metanorma — owns the programme, the marks, and the
+issuance of credentials
+|Exam board |Sets and reviews the blueprints, approves exam task sets and
+rubrics, owns the standard-setting
+|Graders |Grade exam artifacts against the rubric; trained and calibrated
+|Appeals reviewer |A grader not involved in the original assessment
+|Course maintainers |Maintain the MOTC (content PRs)
+|===
+
+== Marks and trademark
+
+* The mark is *Metanorma Certified* with *MNC-* credential codes (MNCA, MNCP,
+  MNCM, MNCD, MNCX).
+* The issuer is Ribose; the issuer is named on every credential.
+* Trademark registration and a public trademark/usage policy: TODO.
+
+== Exam integrity
+
+* Exam tasks, fixtures and rubrics are confidential; candidates do not share
+  them.
+* The rubric for a session is fixed before the session.
+* Conflict of interest: a grader does not grade a candidate with whom they
+  have a relationship that compromises impartiality; declarations are recorded.
+* Grader calibration: graders train on the rubric; a sample is double-graded.
+* Item review: exam tasks and items are reviewed before use and rotated.
+
+== Complaints and appeals
+
+* A candidate can request a re-score against the rubric within the published
+  window; reviewed by a grader not involved in the original assessment.
+* Complaints about the programme go to the programme owner; the record is kept.
+
+== ISO/IEC 17024 alignment
+
+The certification scheme is aligned to ISO/IEC 17024 principles as a roadmap:
+
+. competences from job/task analysis (blueprint; formal JTA interviews
+  tracked);
+. scheme maintenance — the versioning and change policy;
+. impartiality — the roles and conflict-of-interest rules above;
+. structure and governance of the certification body.
+
+== Change control
+
+Changes to blueprints, rubrics or credential rules follow the versioning and
+change policy (`docs/versioning.adoc`).

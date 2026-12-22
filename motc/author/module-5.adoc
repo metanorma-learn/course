@@ -1,4 +1,4 @@
-= Programme 1 — Module 5 — Publication release management
+= MOTC — Author track — Module 5 — Publication release management
 
 :duration: 90 min
 :units: 4
