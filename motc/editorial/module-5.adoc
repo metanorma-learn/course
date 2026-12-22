@@ -1,4 +1,4 @@
-= Programme 2 — Module 5 — Tables and figures
+= MOTC — Editorial track — Module 5 — Tables and figures
 
 :duration: 90 min
 :units: 3

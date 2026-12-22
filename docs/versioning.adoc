@@ -1,0 +1,52 @@
+= Versioning and change policy
+
+How the MOTC (course), the MNC certification artifacts and their versions are
+numbered, linked and changed.
+
+== Versioned artifacts
+
+[cols="1,3"]
+|===
+|Artifact |Version
+
+|MOTC track |v0.x — the track's content (modules, units, knowledge checks, labs)
+|MNC blueprint |v1.0 — domains, weightings, task list, scoring
+|MNC exam |v1.0 — the fixed task set and rubric of a session
+|Credential |issued with a validity period; references the blueprint version
+|===
+
+Artifacts carry their version in the document; a change that affects the
+standard is a version bump.
+
+== Change classes
+
+* *editorial* — wording, typography, references: no version bump.
+* *additive* — a new unit, task family, clarification that does not change
+  expectations: minor bump.
+* *breaking* — a removed domain, a changed weighting, a changed scoring rule
+  or task expectation: major bump.
+
+== Linked versions
+
+The two sides of the programme name each other:
+
+* blueprint v1 ↔ exam v1 ↔ MOTC track v1
+
+A bump on one side is a *change event*: the program announces it, publishes
+the reason, and names the *sunset* — the date after which the old version no
+longer applies. Credentials remain valid for their own validity period;
+renewal uses the current version.
+
+== Where the version is recorded
+
+* MOTC: the track release in the repository (changelog and tag).
+* Certification artifacts: the top of the blueprint; the exam task set.
+* Site: the version of the course/blueprint shown on the learn-site.
+
+== Review cadence
+
+* MOTC and blueprint review at least annually; a review records its date and
+  outcome (changed / unchanged).
+* Exam task set reviewed before each session series; the rubric is fixed
+  before the session and does not change mid-session.
+* Implements and records changes through PRs in this repository.

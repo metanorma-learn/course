@@ -1,4 +1,4 @@
-= Programme 1 — Module 3 — Metanorma AsciiDoc authoring
+= MOTC — Author track — Module 3 — Metanorma AsciiDoc authoring
 
 :duration: 150 min
 :units: 5

@@ -1,0 +1,106 @@
+= MNCA — Candidate handbook
+
+:credential: Metanorma Certified Author (MNCA)
+:blueprint: 1.0
+:status: draft 1.0 — for review
+
+== The credential
+
+The **Metanorma Certified Author (MNCA)** is a Metanorma Certified credential.
+Its claim: given a source draft, the style guide and the org taste, the holder
+authors and maintains a compliant Metanorma document end-to-end and delivers
+validated outputs through the standard build and a PR review; converts ordinary
+legacy documents; uses (not builds) the org taste.
+
+The award is made on a performance exam graded on artifacts, not on course
+attendance. The full statement of the standard is the
+link:blueprint.md[exam blueprint] (v1.0).
+
+== Before the exam
+
+*Prerequisites:* none. An experienced practitioner may take the exam directly
+(the exam-only path) — the course is preparation, never a requirement.
+
+*Preparation:* the MOTC author track (`motc/author/`, modules 1–11) covers the
+blueprint domains; the
+link:practice-questions.md[free practice question set] and the cram sheet are
+the on-ramp.
+
+*Registration:* via the exam booking process; a session is one 4-hour slot.
+(Booking details: TBD — see the programme roadmap.)
+
+== Exam format
+
+[cols="1,3"]
+|===
+|Model |Performance-based: complete real tasks in a fixture repository; graded by artifact rubric.
+|Duration |One session, 4 hours.
+|Tasks |7 tasks.
+|Environment |Exam fixture repository in a browser workspace (or a local pinned toolchain); the candidate pushes a branch with the deliverables.
+|Scoring |Rubric checklist: all *critical* items must pass AND ≥80% of rubric points.
+|Terminology gate |Optional, for delivery at scale: ≤30 MCQ, ≥70%; the rubric is the credential.
+|Validity |2 years; renewal by re-examination or approved maintenance (see Renewal).
+|===
+
+The task families follow the blueprint domains: fundamentals and collaboration;
+document structure and metadata; content authoring; bibliography and citations;
+requirements encoding (ModSpec); data-driven authoring; localization; legacy
+conversion; build, outputs and validation.
+
+== Exam environment and rules
+
+* Work in the exam fixture repository: one branch per candidate, artefacts
+  committed to the branch.
+* No network beyond the toolchain; the fixture and the org taste are provided.
+* The assigned tasks are performed within the time limit; the clock stops the
+  session.
+* All deliverables are committed and pushed before the time limit.
+* Identity is checked at the start of the session.
+* The exam content is confidential; sharing it voids the attempt.
+
+== Scoring and results
+
+* The rubric has *critical* items (each must pass) and *points* (≥80% required).
+* A pass requires all critical items and the points threshold.
+* Results are communicated after grading; a failed critical item fails the
+  attempt regardless of points.
+* Failed attempts may be retaken — after the published waiting period; the
+  highest passing result is retained.
+
+== Appeals
+
+A candidate may appeal a result within the published window: the appeal asks
+for a re-score of the artifacts against the rubric. The appeal is reviewed by
+a grader not involved in the original assessment.
+
+== Validity and renewal
+
+* A credential is valid for *2 years* from issue.
+* Renewal: re-examination, or approved maintenance activity (CPD) in the
+  credential's domains, or re-certification through a renewed credential
+  version.
+* When a blueprint version is superseded, the credential is valid until its
+  own expiry; renewal uses the current blueprint.
+
+== Accommodations
+
+Requests for accommodations are made at booking: time adjustments or
+equivalent arrangements that preserve the assessment's integrity.
+
+== After a pass
+
+The credential is issued as a verifiable credential (Open Badges 3.0) by
+Ribose, the steward of Metanorma; it is recorded in the public credential
+registry and verifiable at its public URL.
+
+== Version alignment
+
+[cols="1,2"]
+|===
+|Blueprint |1.0
+|Exam |MNCA exam v1.0
+|MOTC author track |MOTC author track v0.1
+|===
+
+A blueprint or exam version bump is a change event with a sunset notice; see
+the programme versioning policy in `docs/versioning.adoc`.

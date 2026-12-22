@@ -1,0 +1,49 @@
+= Learner records
+
+What the programme records about a learner, how the record is structured, and
+how it maps to a client LMS.
+
+== What is recorded
+
+[cols="1,3"]
+|===
+|Event |Evidence
+
+|Unit studied |watch time on the unit video lesson (self-serve or LMS)
+|Knowledge check |quiz result per module
+|Lab |lab submission result (PR URL, rubric outcome)
+|Exam |exam result per credential (pass/fail, date)
+|Credential |issued credential (Open Badges 3.0 assertion)
+|===
+
+A learner's record is the collection of these events for one identity.
+
+== Identity
+
+* Self-serve: the learner's GitHub identity (or another authenticated
+  identity).
+* Client LMS: the learner record is held in the client's platform; the
+  programme keeps no copy unless agreed.
+* Credentials: the assertion names the recipient; verification is by the
+  credential's public URL.
+
+== Structure (xAPI)
+
+Events are stored as xAPI statements: actor (learner), verb (watched, passed,
+submitted, certified), object (unit, quiz, lab, credential), result and
+timestamp. A Comprehensive Learner Record (CLR) view can be exported per
+learner. A lean record (JSON lines of the same statements) is acceptable for
+small deployments.
+
+== Privacy
+
+* Only the record needed for completion evidence is kept.
+* The learner can export their record; deletion on request (except where the
+  credential registry must keep the issuance record).
+* Client LMS runs: completion evidence stays with the client.
+
+== Mapping to a client LMS (e.g. IHO)
+
+The IHO e-Learning Centre completion evidence — VOD watch time, quiz grades,
+lab assignments — is exported to the agreed training-report format (IHO
+deliverable D3) and folded with live-session attendance in the same record.

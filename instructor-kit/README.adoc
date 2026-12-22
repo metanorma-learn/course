@@ -1,0 +1,14 @@
+= Instructor kit — MOTC author track
+
+Materials for instructor-led delivery of the MOTC author track.
+
+[cols="1,3"]
+|===
+|`author-bootcamp.adoc` |Two-day instructor-led bootcamp agenda and facilitator notes
+|`knowledge-check-answers.adoc` |Answer key for the module knowledge checks (generated from the manifest)
+|`rc-trainer.adoc` |RC- trainer certification programme
+|===
+
+The kit is derived from the MOTC (`motc/author/`): the units are the lessons,
+the knowledge checks are the quizzes, the labs are the exercises. The
+self-serve course is the pre-work; the bootcamp is the live rehearsal.

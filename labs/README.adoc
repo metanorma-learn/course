@@ -1,0 +1,44 @@
+= Labs
+
+Lab environments and automated graders for the MOTC units.
+
+== Model
+
+* A lab runs in the learner's own copy of a *training template repository*:
+  "start lab" uses GitHub's "use this template" to copy a repository, and
+  GitHub Codespaces opens the workspace (no local install).
+* Where the task is checkable mechanically (structure, build, references,
+  required files), a GitHub Actions *grader* runs on push and reports pass/fail
+  and comments on the pull request.
+* Where the task needs judgement (tone, correctness of an editorial
+  decision), the submission is a pull request reviewed against the lab's
+  acceptance criteria (as in the lab definitions in `motc/*/module-*.adoc`).
+
+This is the GitHub Skills pattern: the lab is a repository, the check is an
+Action.
+
+== Fixtures
+
+The MNCA labs build on the fixture specification
+(`certifications/mnca/fixtures.md`):
+
+* Fixture A — `mnca-doc`, a document repository (labs 1–5, 8–9, 11)
+* Fixture B — `legacy-draft.docx`, the conversion corpus (lab 10)
+* Fixture C — `mnca-broken`, the break-fix corpus (lab 4)
+
+== Grader structure (proposed)
+
+----
+labs/
+  <lab-id>/
+    grader/.github/workflows/check.yml   # runs on push; asserts the artifacts
+    starter/                              # template repo the learner copies
+----
+
+A grader workflow builds the document and asserts the lab's acceptance
+criteria; the PR comment gives a checklist and points to the failing item.
+
+== Status
+
+Planned: `metanorma-learn/labs` repository (private). The lab definitions
+live in the MOTC module files under `== Lab …`.

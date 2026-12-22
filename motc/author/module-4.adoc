@@ -1,4 +1,4 @@
-= Programme 1 — Module 4 — Automated document generation with GitHub Actions
+= MOTC — Author track — Module 4 — Automated document generation with GitHub Actions
 
 :duration: 75 min
 :units: 3

@@ -1,0 +1,84 @@
+= MOTC — Author track — Module 11 — Exam rehearsal
+
+:duration: 90 min
+:units: 3
+:lab: Lab 11 (capstone)
+:lab-note: the full mock is the lab
+
+== Module outcomes
+
+* rehearse the whole MNCA blueprint from the cram sheet;
+* complete the 7 blueprint tasks under the clock in the lab environment;
+* self-score against the rubric.
+
+== Units
+
+=== Unit 11.1 — Walk the cram sheet
+
+*Video lesson — 20 min*
+
+The cram sheet condenses the whole blueprint into one page: the domains, the
+task shapes, the pitfalls, the syntax to remember.
+
+Walk it domain by domain, ticking what you can do from memory and writing down
+the rest. What you cannot tick is your revision list — go back to the
+corresponding units.
+
+==== Key points
+
+* The cram sheet is the one-page agenda of the exam.
+* Tick what you can do; the rest is your revision list.
+* Map each gap back to its unit.
+
+=== Unit 11.2 — Full mock: the 7 blueprint tasks under the clock
+
+*Video lesson — 60 min*
+
+The mock is the exam rehearsal: 7 tasks on the fixture repository, under the
+exam's time limit, in the lab environment.
+
+Solve the tasks as in the exam: work in the fixture repository, commit the
+artifacts to a branch, stop when the clock stops. Do not look at the solutions
+first — the value of the mock is the time pressure.
+
+==== Key points
+
+* 7 tasks, the whole blueprint, under the clock.
+* Work on the fixture repository as in the exam.
+* No solutions first; time pressure is the point.
+
+=== Unit 11.3 — Self-score against the rubric
+
+*Video lesson — 10 min*
+
+After the mock, score your own artifacts against the rubric: the critical
+items first, then the points. Record where you lost points; that is the list
+to fix before the real exam.
+
+A passing mock — all critical items and at least the points threshold — is the
+signal to book the exam.
+
+==== Key points
+
+* Score critical items first, then points.
+* Record where you lost points; fix before booking.
+* All critical items + points threshold = ready.
+
+== Lab 11 (capstone) — Full mock exam
+
+*Objective.* Complete the 7 blueprint tasks of the MNCA under the exam's time
+limit, then self-score.
+
+*Steps.*
+
+. In the exam fixture repository, create your working branch.
+. Complete the 7 tasks under the clock (the trainer starts the timer).
+. Stop at the time limit; commit and push the branch.
+. Score your artifacts against the rubric, critical items first.
+. Write your score and your revision list.
+
+*Acceptance criteria.*
+
+* the 7 tasks attempted within the time limit;
+* the branch pushed;
+* a self-score with the revision list.

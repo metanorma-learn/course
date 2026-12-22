@@ -1,4 +1,4 @@
-= Programme 1 — Module 2 — GitHub collaboration workflow
+= MOTC — Author track — Module 2 — GitHub collaboration workflow
 
 :duration: 90 min
 :units: 4

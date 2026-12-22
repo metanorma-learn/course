@@ -1,4 +1,4 @@
-= Programme 1 — Module 1 — Git version-control concepts
+= MOTC — Author track — Module 1 — Git version-control concepts
 
 :duration: 75 min
 :units: 4

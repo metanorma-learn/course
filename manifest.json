@@ -1,0 +1,1573 @@
+{
+  "name": "Metanorma Official Training Course",
+  "version": "0.1",
+  "source": "metanorma-learn/course (motc/)",
+  "tracks": [
+    {
+      "id": "author",
+      "title": "Author track",
+      "modules": [
+        {
+          "id": "author/1",
+          "number": 1,
+          "title": "Git version-control concepts",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "1.1",
+              "title": "Version control for document work: repositories, commits, history",
+              "minutes": 6
+            },
+            {
+              "id": "1.2",
+              "title": "Cloning and the working tree: what lives in a Metanorma document repo",
+              "minutes": 6
+            },
+            {
+              "id": "1.3",
+              "title": "Branches: why document work branches (isolated drafts, review units)",
+              "minutes": 7
+            },
+            {
+              "id": "1.4",
+              "title": "The commit discipline: messages, scope, reviewability",
+              "minutes": 7
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is a commit?",
+              "options": [
+                "a saved copy of a single file",
+                "a recorded snapshot of the project, with its message, author and timestamp",
+                "a branch that has been merged",
+                "the list of changes in the working tree"
+              ],
+              "answer": "B",
+              "explanation": "A commit records a snapshot of the whole project together with its message, author and time; a branch is only a pointer to a commit."
+            },
+            {
+              "question": "Which directory holds the AsciiDoc sources of a Metanorma document repository?",
+              "options": [
+                "`build/`",
+                "`outputs/`",
+                "`sources/`",
+                "`src/main/`"
+              ],
+              "answer": "C",
+              "explanation": "The Metanorma sources — the entry file, its included sections and images — live under `sources/`; the outputs are generated from them."
+            },
+            {
+              "question": "Why do document changes go on a branch instead of directly on `main`?",
+              "options": [
+                "branches make the build faster",
+                "a branch isolates the change so it can be reviewed on its own",
+                "branches are required by GitHub",
+                "otherwise the history is lost"
+              ],
+              "answer": "B",
+              "explanation": "A branch is the unit of review: it keeps the proposed change separate from the document until it has been reviewed."
+            },
+            {
+              "question": "Which commit message follows the repository convention?",
+              "options": [
+                "`Fixed stuff`",
+                "`update`",
+                "`fix: correct the cross-reference to Annex B`",
+                "`Changed some things in the text`"
+              ],
+              "answer": "C",
+              "explanation": "Use a type prefix and an imperative summary of the change."
+            },
+            {
+              "question": "After editing two files you only want to commit one of them. What do you run?",
+              "options": [
+                "`git add -A`",
+                "`git add .`",
+                "`git add <path to that file>`",
+                "`git commit -a`"
+              ],
+              "answer": "C",
+              "explanation": "Stage files explicitly by path; never stage everything blindly."
+            }
+          ],
+          "labs": [
+            {
+              "id": "1",
+              "title": "Lab 1 — Clone a Metanorma template repo, branch, and commit a text edit"
+            }
+          ],
+          "source": "motc/author/module-1.adoc"
+        },
+        {
+          "id": "author/2",
+          "number": 2,
+          "title": "GitHub collaboration workflow",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "2.1",
+              "title": "Pull requests: opening, describing, scoping a document change",
+              "minutes": 7
+            },
+            {
+              "id": "2.2",
+              "title": "Reviews: requesting, giving, and addressing review comments",
+              "minutes": 7
+            },
+            {
+              "id": "2.3",
+              "title": "CI on PRs: what a green build means; required checks in the repository",
+              "minutes": 7
+            },
+            {
+              "id": "2.4",
+              "title": "Merging: squash vs merge; keeping main releasable",
+              "minutes": 7
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does a pull request propose?",
+              "options": [
+                "a new repository",
+                "that a branch be merged into the target branch, and serves as the review record",
+                "a change of repository settings",
+                "a release of the document"
+              ],
+              "answer": "B",
+              "explanation": "A PR proposes the merge of a branch and is where the change is reviewed."
+            },
+            {
+              "question": "A review comment asks you to reword a clause. What do you do?",
+              "options": [
+                "reply \"ok\" and merge the PR",
+                "answer in the thread, push the change as a new commit, and resolve the thread",
+                "open a new pull request",
+                "close the pull request"
+              ],
+              "answer": "B",
+              "explanation": "The author addresses the comment in the thread with a commit, then resolves it."
+            },
+            {
+              "question": "The CI build on a pull request is green. What does that tell you?",
+              "options": [
+                "the change is correct",
+                "the document is still valid and builds — not that the change is correct",
+                "the reviewer has approved",
+                "the document has been published"
+              ],
+              "answer": "B",
+              "explanation": "The build validates structure and references; the content is the reviewer's job."
+            },
+            {
+              "question": "What is a required check in a document repository?",
+              "options": [
+                "a check that runs after merge",
+                "a CI check that must pass before the pull request can be merged",
+                "the reviewer's approval",
+                "the branch name convention"
+              ],
+              "answer": "B",
+              "explanation": "A required status check gates merging into the protected branch."
+            },
+            {
+              "question": "Which statement about merge styles is true?",
+              "options": [
+                "squash keeps one commit per branch on `main`",
+                "rebase merge always creates a merge commit",
+                "merge commit collapses the branch into one commit",
+                "merge styles do not affect history"
+              ],
+              "answer": "A",
+              "explanation": "Squash collapses the branch's commits into one; rebase merge keeps them individually in a linear history; merge commit adds a merge commit."
+            }
+          ],
+          "labs": [
+            {
+              "id": "2",
+              "title": "Lab 2 — Open a PR from Lab 1's branch against the template repo"
+            }
+          ],
+          "source": "motc/author/module-2.adoc"
+        },
+        {
+          "id": "author/3",
+          "number": 3,
+          "title": "Metanorma AsciiDoc authoring",
+          "duration_min": 150,
+          "units": [
+            {
+              "id": "3.1",
+              "title": "Document header anatomy: identifier, docnumber, edition, language, flavor attributes (examples)",
+              "minutes": 8
+            },
+            {
+              "id": "3.2",
+              "title": "Sections, clause structure, cross-references and anchors",
+              "minutes": 10
+            },
+            {
+              "id": "3.3",
+              "title": "Tables, figures, formulas (stem)",
+              "minutes": 10
+            },
+            {
+              "id": "3.4",
+              "title": "Terms and definitions clauses",
+              "minutes": 10
+            },
+            {
+              "id": "3.5",
+              "title": "Bibliography and citations with Relaton",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which header attribute selects the document flavor?",
+              "options": [
+                "`:docnumber:`",
+                "`:mn-document-class: iho`",
+                "`:edition:`",
+                "`:language: en`"
+              ],
+              "answer": "B",
+              "explanation": "`:mn-document-class:` selects the flavor — its labels, branding and document elements."
+            },
+            {
+              "question": "How do you write a cross-reference to the clause with anchor `sec-depth`?",
+              "options": [
+                "`see section 3.1`",
+                "`link:sec-depth[]`",
+                "`<<sec-depth>>`",
+                "`#sec-depth#`"
+              ],
+              "answer": "C",
+              "explanation": "The xref operator is `<<anchor>>`; manual clause numbers get out of date."
+            },
+            {
+              "question": "Which line marks a table row as a header row?",
+              "options": [
+                "`|===` only",
+                "a cell with `h|` instead of `|`",
+                "a `[header]` attribute",
+                "`====`"
+              ],
+              "answer": "B",
+              "explanation": "The `h|` cell separator marks a header cell."
+            },
+            {
+              "question": "Where does a term's source go in a terms and definitions clause?",
+              "options": [
+                "in the definition text only",
+                "in a source entry (e.g. `[.source]`) below the definition",
+                "in the bibliography only",
+                "it is not recorded"
+              ],
+              "answer": "B",
+              "explanation": "The term entry carries its own source below the definition."
+            },
+            {
+              "question": "How does Metanorma resolve a bibliographic reference?",
+              "options": [
+                "from the document identifier, via Relaton",
+                "from the text of the citation",
+                "from the filename",
+                "from the anchor name"
+              ],
+              "answer": "A",
+              "explanation": "Bibliography entries carry the document identifier, and Relaton resolves the bibliographic record."
+            }
+          ],
+          "labs": [
+            {
+              "id": "3a",
+              "title": "Lab 3a — Complete a Metanorma document header"
+            },
+            {
+              "id": "3b",
+              "title": "Lab 3b — Author a clause set with cross-references"
+            }
+          ],
+          "source": "motc/author/module-3.adoc"
+        },
+        {
+          "id": "author/4",
+          "number": 4,
+          "title": "Automated document generation with GitHub Actions",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "4.1",
+              "title": "The build pipeline in document repositories: triggers, artifacts, where PDFs land",
+              "minutes": 8
+            },
+            {
+              "id": "4.2",
+              "title": "Reading validation errors and fixing them (break-fix method)",
+              "minutes": 8
+            },
+            {
+              "id": "4.3",
+              "title": "Document collections and site generation (metanorma.yml)",
+              "minutes": 7
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What triggers the build workflow in a Metanorma document repository?",
+              "options": [
+                "only a push to `main`",
+                "a push to `main`, a pull request, or a manual dispatch",
+                "only a release",
+                "only a schedule"
+              ],
+              "answer": "B",
+              "explanation": "The workflow declares its triggers; these three cover the usual document repository."
+            },
+            {
+              "question": "Where do you find the PDF of a build run?",
+              "options": [
+                "in `sources/`",
+                "in the run's artifacts",
+                "in the repository README",
+                "in the commit message"
+              ],
+              "answer": "B",
+              "explanation": "The build uploads the outputs as run artifacts."
+            },
+            {
+              "question": "The log reports \"unresolved reference\". What is the likely cause?",
+              "options": [
+                "a missing font",
+                "a cross-reference whose anchor does not match any target",
+                "a slow network",
+                "a merge conflict"
+              ],
+              "answer": "B",
+              "explanation": "The xref target anchor is misspelled or does not exist."
+            },
+            {
+              "question": "When several errors are reported, which do you fix first?",
+              "options": [
+                "the last one",
+                "the first one",
+                "any of them",
+                "none — rebuild instead"
+              ],
+              "answer": "B",
+              "explanation": "Later errors are often consequences of the first."
+            },
+            {
+              "question": "What does `metanorma.yml` define?",
+              "options": [
+                "the document collection and its build/site layout",
+                "the document content",
+                "the repository access rules",
+                "the release version"
+              ],
+              "answer": "A",
+              "explanation": "It declares the collection of documents a repository builds."
+            }
+          ],
+          "labs": [
+            {
+              "id": "4",
+              "title": "Lab 4 — Trigger a build, download and verify the artifacts"
+            }
+          ],
+          "source": "motc/author/module-4.adoc"
+        },
+        {
+          "id": "author/5",
+          "number": 5,
+          "title": "Publication release management",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "5.1",
+              "title": "Release management on GitHub: tags, releases, and what \"publication\" means for standards documents",
+              "minutes": 7
+            },
+            {
+              "id": "5.2",
+              "title": "The metanorma-release workflow: inputs, version selection, gates",
+              "minutes": 8
+            },
+            {
+              "id": "5.3",
+              "title": "Versioning policy: editions, amendments, what never changes (anchors, identifiers)",
+              "minutes": 7
+            },
+            {
+              "id": "5.4",
+              "title": "Release verification: content assertions before publish",
+              "minutes": 8
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does a GitHub release attach to a tag?",
+              "options": [
+                "the source files only",
+                "the built outputs (HTML, PDF, XML, RXL) and notes",
+                "a new branch",
+                "a review comment"
+              ],
+              "answer": "B",
+              "explanation": "The release attaches the compiled outputs to the tag."
+            },
+            {
+              "question": "Which file declares the routing of a document to its release channel?",
+              "options": [
+                "`metanorma.yml`",
+                "`metanorma.release.yml`",
+                "`.gitignore`",
+                "`README.adoc`"
+              ],
+              "answer": "B",
+              "explanation": "The release manifest maps the document to channels with routing rules."
+            },
+            {
+              "question": "Which of these must never change after publication?",
+              "options": [
+                "the edition number",
+                "the published anchor of a clause",
+                "the commit hash of the tag",
+                "the release notes"
+              ],
+              "answer": "B",
+              "explanation": "Published anchors are permanent references; editions do change."
+            },
+            {
+              "question": "What does `metanorma-release aggregate` do?",
+              "options": [
+                "compiles the document sources",
+                "collects published releases of many repositories into one registry",
+                "creates a new edition",
+                "deletes old releases"
+              ],
+              "answer": "B",
+              "explanation": "It aggregates the releases into a site tree with an index."
+            },
+            {
+              "question": "What does proper release verification check?",
+              "options": [
+                "that a PDF file exists",
+                "that the artifact contains the expected content, edition and tables",
+                "the number of reviewers",
+                "the commit message"
+              ],
+              "answer": "B",
+              "explanation": "Content assertions on the artifact — existence alone proves nothing."
+            }
+          ],
+          "labs": [
+            {
+              "id": "5",
+              "title": "Lab 5 — Execute a metanorma-release run on a training repo"
+            }
+          ],
+          "source": "motc/author/module-5.adoc"
+        },
+        {
+          "id": "author/6",
+          "number": 6,
+          "title": "Orientation and toolchain",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "6.1",
+              "title": "What Metanorma is (and is not)",
+              "minutes": 10
+            },
+            {
+              "id": "6.2",
+              "title": "Flavors and tastes: the customization map",
+              "minutes": 10
+            },
+            {
+              "id": "6.3",
+              "title": "The Metanorma CLI: compile, formats, output selection",
+              "minutes": 15
+            },
+            {
+              "id": "6.4",
+              "title": "Anatomy of a document repository",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What are the three layers of Metanorma?",
+              "options": [
+                "editor, database, website",
+                "toolchain, document metamodels, XML schemas",
+                "markup, style, layout",
+                "author, reviewer, publisher"
+              ],
+              "answer": "B",
+              "explanation": "Metanorma is the toolchain, the document metamodels for standards, and the XML schemas that make the structure machine-checkable."
+            },
+            {
+              "question": "Which header attribute selects the flavor?",
+              "options": [
+                "`:language:`",
+                "`:edition:`",
+                "`:mn-document-class:`",
+                "`:docnumber:`"
+              ],
+              "answer": "C",
+              "explanation": "`:mn-document-class:` names the flavor — the document model."
+            },
+            {
+              "question": "What is a taste?",
+              "options": [
+                "an organisation's configuration overlay on a base flavor",
+                "a new document structure",
+                "a fork of the Metanorma CLI",
+                "a PDF template only"
+              ],
+              "answer": "A",
+              "explanation": "A taste is configuration — attributes, labels, notices, stylesheets — on a base flavor."
+            },
+            {
+              "question": "Which command compiles a document to HTML and PDF?",
+              "options": [
+                "`metanorma build doc.adoc`",
+                "`metanorma compile -t iso -x html,pdf doc.adoc`",
+                "`metanorma html pdf doc.adoc`",
+                "`metanorma pdf doc.adoc`"
+              ],
+              "answer": "B",
+              "explanation": "`compile` with `-t` (flavor) and `-x` (output extensions)."
+            },
+            {
+              "question": "Which of these belongs in `sources/`?",
+              "options": [
+                "the generated PDF",
+                "the AsciiDoc sources and images",
+                "the GitHub workflow",
+                "the release notes"
+              ],
+              "answer": "B",
+              "explanation": "`sources/` holds the AsciiDoc sources; outputs are generated by the build."
+            }
+          ],
+          "labs": [
+            {
+              "id": "6",
+              "title": "Lab 6 — Build the fixture document in all formats; open a PR"
+            }
+          ],
+          "source": "motc/author/module-6.adoc"
+        },
+        {
+          "id": "author/7",
+          "number": 7,
+          "title": "Requirements with ModSpec",
+          "duration_min": 105,
+          "units": [
+            {
+              "id": "7.1",
+              "title": "The requirements model: requirements, permissions, recommendations",
+              "minutes": 25
+            },
+            {
+              "id": "7.2",
+              "title": "Syntax: subjects, directives, labels",
+              "minutes": 30
+            },
+            {
+              "id": "7.3",
+              "title": "Conformance classes and conformance targets",
+              "minutes": 20
+            },
+            {
+              "id": "7.4",
+              "title": "Cross-references and the machine-readable extraction",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which block type encodes a requirement (SHALL)?",
+              "options": [
+                "`[requirement]`",
+                "`[recommendation]`",
+                "`[permission]`",
+                "`[conformance_class]`"
+              ],
+              "answer": "A",
+              "explanation": "The block type is the directive: requirement = SHALL."
+            },
+            {
+              "question": "Where is a requirement's identifier written?",
+              "options": [
+                "in the document title",
+                "in the `[%metadata]` definition list",
+                "in the filename",
+                "in the caption"
+              ],
+              "answer": "B",
+              "explanation": "The `identifier` component of the `[%metadata]` list is the label and anchor."
+            },
+            {
+              "question": "What does the `subject` component name?",
+              "options": [
+                "the reviewer",
+                "the standardisation target type the requirement is about",
+                "the flavor",
+                "the document language"
+              ],
+              "answer": "B",
+              "explanation": "`subject` is the standardisation target type."
+            },
+            {
+              "question": "What links a conformance class to a requirements class?",
+              "options": [
+                "its identifier",
+                "its `target`",
+                "its `subject`",
+                "its block type"
+              ],
+              "answer": "B",
+              "explanation": "The `target` of a conformance class is the requirements class identifier."
+            },
+            {
+              "question": "What confirms that the encoded requirements are complete?",
+              "options": [
+                "a green spelling check",
+                "the machine-readable extraction matches the authored set",
+                "the PDF is long enough",
+                "the reviewer approves the title"
+              ],
+              "answer": "B",
+              "explanation": "The build's requirements extraction is compared with the authored set: no missing, no duplicated identifiers."
+            }
+          ],
+          "labs": [
+            {
+              "id": "7",
+              "title": "Lab 7 — Encode the fixture requirements; verify the extraction"
+            }
+          ],
+          "source": "motc/author/module-7.adoc"
+        },
+        {
+          "id": "author/8",
+          "number": 8,
+          "title": "Data-driven authoring",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "8.1",
+              "title": "Data-to-text: generating content from YAML and JSON",
+              "minutes": 30
+            },
+            {
+              "id": "8.2",
+              "title": "The Liquid template: variables, filters, conditionals",
+              "minutes": 15
+            },
+            {
+              "id": "8.3",
+              "title": "Iteration and nested attribute patterns",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which block generates content from YAML or JSON?",
+              "options": [
+                "`[data2text]`",
+                "`[source]`",
+                "`[yaml]`",
+                "`[include]`"
+              ],
+              "answer": "A",
+              "explanation": "`data2text` loads the data and renders its Liquid template."
+            },
+            {
+              "question": "What are `yaml2text` and `json2text` relative to `data2text`?",
+              "options": [
+                "the current names",
+                "legacy macros that `data2text` supersedes",
+                "plug-ins",
+                "command-line tools"
+              ],
+              "answer": "B",
+              "explanation": "`data2text` supersedes `yaml2text` and `json2text`."
+            },
+            {
+              "question": "How do you reference a field of a loaded context?",
+              "options": [
+                "`{{ data.foo }}`",
+                "`[[ data.foo ]]`",
+                "`&data.foo`",
+                "`#{data.foo}`"
+              ],
+              "answer": "A",
+              "explanation": "Dot access inside Liquid braces: `{{ data.foo }}`."
+            },
+            {
+              "question": "Which Liquid expression gives the zero-based position inside a loop?",
+              "options": [
+                "`{{ forloop.index0 }}`",
+                "`{{ loop.i }}`",
+                "`{{ index }}`",
+                "`{{ forloop.count }}`"
+              ],
+              "answer": "A",
+              "explanation": "`forloop.index0` is the zero-based index of the current item."
+            },
+            {
+              "question": "In a data-driven table, what do you edit to change a row?",
+              "options": [
+                "the rendered document",
+                "the YAML or JSON data file",
+                "the Liquid braces",
+                "the caption"
+              ],
+              "answer": "B",
+              "explanation": "The data file is the source; rebuild to render the change."
+            }
+          ],
+          "labs": [
+            {
+              "id": "8",
+              "title": "Lab 8 — Generate the fixture tables from YAML and JSON"
+            }
+          ],
+          "source": "motc/author/module-8.adoc"
+        },
+        {
+          "id": "author/9",
+          "number": 9,
+          "title": "Localization and multilingual documents",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "9.1",
+              "title": "Language and script attributes, and localized labels",
+              "minutes": 20
+            },
+            {
+              "id": "9.2",
+              "title": "The bilingual column format",
+              "minutes": 20
+            },
+            {
+              "id": "9.3",
+              "title": "Locale formatting basics",
+              "minutes": 5
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which attribute sets the document language?",
+              "options": [
+                "`:locale:`",
+                "`:language:`",
+                "`:script:`",
+                "`:edition:`"
+              ],
+              "answer": "B",
+              "explanation": "`:language:` carries the ISO 639-2 language code."
+            },
+            {
+              "question": "What does `:script:` name?",
+              "options": [
+                "the programming language",
+                "the ISO 15924 script code",
+                "the flavor",
+                "the page layout"
+              ],
+              "answer": "B",
+              "explanation": "`:script:` is the ISO 15924 script code."
+            },
+            {
+              "question": "Where do the translated labels (\"Foreword\", cross-reference words) come from?",
+              "options": [
+                "typed by the author",
+                "the flavor's localization strings for the document language",
+                "the document title",
+                "the bibliography"
+              ],
+              "answer": "B",
+              "explanation": "The flavor localizes its labels from its strings for the document language."
+            },
+            {
+              "question": "What must a bilingual document keep identical between the two languages?",
+              "options": [
+                "only the title",
+                "the clause structure, anchors and numbering",
+                "nothing",
+                "only the page count"
+              ],
+              "answer": "B",
+              "explanation": "Both language versions share structure, anchors and numbering."
+            },
+            {
+              "question": "Which attributes select the punctuation tradition?",
+              "options": [
+                "`:language:` only",
+                "`:punctuation-profile:` and `:punctuation-variant:`",
+                "`:script:` and `:locale:`",
+                "`:title:`"
+              ],
+              "answer": "B",
+              "explanation": "The punctuation profile and variant name the written-language tradition."
+            }
+          ],
+          "labs": [
+            {
+              "id": "9",
+              "title": "Lab 9 — Produce the bilingual variant"
+            }
+          ],
+          "source": "motc/author/module-9.adoc"
+        },
+        {
+          "id": "author/10",
+          "number": 10,
+          "title": "Legacy conversion with CoraDoc",
+          "duration_min": 105,
+          "units": [
+            {
+              "id": "10.1",
+              "title": "DOCX ingestion",
+              "minutes": 25
+            },
+            {
+              "id": "10.2",
+              "title": "The repair workflow: structure, styles to blocks, references",
+              "minutes": 30
+            },
+            {
+              "id": "10.3",
+              "title": "The conversion-decision report",
+              "minutes": 20
+            },
+            {
+              "id": "10.4",
+              "title": "Verification: build and comparison",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which tool converts a DOCX into Metanorma AsciiDoc?",
+              "options": [
+                "Ceradoc (CoraDoc)",
+                "the Metanorma CLI only",
+                "a word processor",
+                "GitHub Actions"
+              ],
+              "answer": "A",
+              "explanation": "Ceradoc (CoraDoc) reads the DOCX and converts it to AsciiDoc."
+            },
+            {
+              "question": "What does the automated DOCX conversion give you?",
+              "options": [
+                "a finished, compliant document",
+                "a first-pass source that needs editorial repair",
+                "a PDF only",
+                "a model in Enterprise Architect"
+              ],
+              "answer": "B",
+              "explanation": "The automated pass produces a first source; the editor repairs it."
+            },
+            {
+              "question": "In what order is the converted source repaired?",
+              "options": [
+                "references → metadata → structure",
+                "structure → styles to blocks → references → metadata",
+                "metadata only",
+                "tables → title → references"
+              ],
+              "answer": "B",
+              "explanation": "Fix structure first, then styles as blocks, references, metadata."
+            },
+            {
+              "question": "What belongs in the conversion-decision report?",
+              "options": [
+                "only the document title",
+                "lossy items, decisions and human follow-ups",
+                "the bibliography only",
+                "the reviewers' names"
+              ],
+              "answer": "B",
+              "explanation": "It records what was lossy, what was decided, and what needs follow-up."
+            },
+            {
+              "question": "What closes a conversion?",
+              "options": [
+                "the DOCX is deleted",
+                "a clean build and a content comparison with the original",
+                "a screenshot",
+                "a commit message"
+              ],
+              "answer": "B",
+              "explanation": "Build clean and verify the content against the source."
+            }
+          ],
+          "labs": [
+            {
+              "id": "10",
+              "title": "Lab 10 — Convert the messy fixture DOCX"
+            }
+          ],
+          "source": "motc/author/module-10.adoc"
+        },
+        {
+          "id": "author/11",
+          "number": 11,
+          "title": "Exam rehearsal",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "11.1",
+              "title": "Walk the cram sheet",
+              "minutes": 20
+            },
+            {
+              "id": "11.2",
+              "title": "Full mock: the 7 blueprint tasks under the clock",
+              "minutes": 60
+            },
+            {
+              "id": "11.3",
+              "title": "Self-score against the rubric",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [],
+          "labs": [
+            {
+              "id": "11",
+              "title": "Lab 11 (capstone) — Full mock exam"
+            }
+          ],
+          "source": "motc/author/module-11.adoc"
+        }
+      ]
+    },
+    {
+      "id": "editorial",
+      "title": "Editorial track",
+      "modules": [
+        {
+          "id": "editorial/1",
+          "number": 1,
+          "title": "The deliverable development manual as the editing contract",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "1.1",
+              "title": "How the manual maps to Metanorma structure: clause hierarchy, document elements, mandatory elements",
+              "minutes": 8
+            },
+            {
+              "id": "1.2",
+              "title": "The flavor: what `:mn-document-class:` adds (labels, branding, document types)",
+              "minutes": 7
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which part of the manual defines the element types a publication uses?",
+              "options": [
+                "the principles",
+                "the structure of document elements",
+                "the bibliography",
+                "the document history"
+              ],
+              "answer": "B",
+              "explanation": "The manual's \"Structure of document elements\" section defines version, references, terms, guidance text and cross-references."
+            },
+            {
+              "question": "Which header attribute selects the flavor?",
+              "options": [
+                "`:docnumber:`",
+                "`:edition:`",
+                "`:mn-document-class: iho`",
+                "`:language: en`"
+              ],
+              "answer": "C",
+              "explanation": "`:mn-document-class:` selects the flavor."
+            },
+            {
+              "question": "Which is a guidance-text element named by the manual?",
+              "options": [
+                "Editorial Note",
+                "Appendix title",
+                "Cover photograph",
+                "Version number"
+              ],
+              "answer": "A",
+              "explanation": "The manual lists NOTE, Example, Editorial Note, Table note and Footnote as the guidance-text types."
+            },
+            {
+              "question": "Why should an editor not type labels or clause numbers by hand?",
+              "options": [
+                "it is faster",
+                "the flavor generates labels and numbering precisely, and keeps them consistent",
+                "the manual forbids capital letters",
+                "the build ignores them"
+              ],
+              "answer": "B",
+              "explanation": "The flavor generates labels and numbering; hand-typed text diverges from them."
+            },
+            {
+              "question": "What does the manual's authoring and publication workflow cover?",
+              "options": [
+                "only the purchase of software",
+                "environment, repository, templates, GitHub, GitHub Actions, validation, handover",
+                "only the PDF export",
+                "only the document history"
+              ],
+              "answer": "B",
+              "explanation": "The manual covers the Metanorma environment, repository, templates, collaboration, automated publication, validation and handover."
+            }
+          ],
+          "labs": [
+            {
+              "id": "1",
+              "title": "Lab 1 — Annotate a real PS against the manual's element checklist"
+            }
+          ],
+          "source": "motc/editorial/module-1.adoc"
+        },
+        {
+          "id": "editorial/2",
+          "number": 2,
+          "title": "Clause structure and document elements",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "2.1",
+              "title": "Clauses and levels: numbering conventions, anchors, and why document identities never renumber",
+              "minutes": 8
+            },
+            {
+              "id": "2.2",
+              "title": "Foreword, introduction, scope: editing the boilerplate safely",
+              "minutes": 8
+            },
+            {
+              "id": "2.3",
+              "title": "Notes, examples, admonitions: when each applies",
+              "minutes": 8
+            },
+            {
+              "id": "2.4",
+              "title": "Amendments and change marks: how revisions are expressed",
+              "minutes": 8
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "You change a `==` clause to `===`. What happens?",
+              "options": [
+                "only that clause is renumbered",
+                "it becomes a subclause, and the numbering of the document follows the level",
+                "the anchor is deleted",
+                "the build fails"
+              ],
+              "answer": "B",
+              "explanation": "The number is generated from the level — changing the level renumbers according to the new structure."
+            },
+            {
+              "question": "What happens if you rename a published anchor?",
+              "options": [
+                "nothing",
+                "every cross-reference to it breaks",
+                "it is automatically redirected",
+                "GitHub fixes it"
+              ],
+              "answer": "B",
+              "explanation": "References resolve by anchor; renaming breaks them."
+            },
+            {
+              "question": "A requirement needs an explanation. What do you write?",
+              "options": [
+                "a NOTE before the requirement",
+                "a requirement clause plus (if informative) a NOTE",
+                "only a note",
+                "an Editorial Note"
+              ],
+              "answer": "B",
+              "explanation": "The requirement is a clause; an advisory clarification may be a NOTE."
+            },
+            {
+              "question": "Which type is a comment for the editor rather than the reader?",
+              "options": [
+                "NOTE",
+                "Example",
+                "Editorial Note",
+                "Footnote"
+              ],
+              "answer": "C",
+              "explanation": "The Editorial Note is the editor-facing type."
+            },
+            {
+              "question": "An amendment changes the text of clause 4.2. What stays the same?",
+              "options": [
+                "the clause number only",
+                "the anchor of the clause",
+                "the document identifier",
+                "both the anchor and the document identifier"
+              ],
+              "answer": "D",
+              "explanation": "The anchor and the document identifier are stable; the change is at a stable address."
+            }
+          ],
+          "labs": [
+            {
+              "id": "2",
+              "title": "Lab 2 — Restructure a mis-leveled clause set with anchors intact"
+            }
+          ],
+          "source": "motc/editorial/module-2.adoc"
+        },
+        {
+          "id": "editorial/3",
+          "number": 3,
+          "title": "Terms and definitions",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "3.1",
+              "title": "Anatomy of a term entry: term, abbreviation, source, definition, examples",
+              "minutes": 8
+            },
+            {
+              "id": "3.2",
+              "title": "Term sources: citing other standards correctly",
+              "minutes": 7
+            },
+            {
+              "id": "3.3",
+              "title": "Adaptive text and nested terms: what the renderer does with what you write",
+              "minutes": 7
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which are the parts of a term entry?",
+              "options": [
+                "title, body, footnote",
+                "term, definition, source, optional examples and notes",
+                "only the definition",
+                "clause number and heading"
+              ],
+              "answer": "B",
+              "explanation": "A term entry is composed of term, definition, source, and optional examples and notes."
+            },
+            {
+              "question": "How is a term's source written?",
+              "options": [
+                "in prose (\"as is well known\")",
+                "as a citation to the document, by its identifier",
+                "in the title",
+                "as a footnote"
+              ],
+              "answer": "B",
+              "explanation": "The source is the cited document, by identifier."
+            },
+            {
+              "question": "What does the renderer do with a term used inside a definition?",
+              "options": [
+                "ignores it",
+                "turns it into a cross-reference to the term's entry",
+                "deletes it",
+                "prints it twice"
+              ],
+              "answer": "B",
+              "explanation": "Nested terms become links to their entries."
+            },
+            {
+              "question": "Why not hand-type \"the term\" in a sentence?",
+              "options": [
+                "it is discouraged by prose style",
+                "adaptive text is applied by the renderer",
+                "it slows the build",
+                "it is not allowed in AsciiDoc"
+              ],
+              "answer": "B",
+              "explanation": "Adaptive text is generated by the renderer from the term."
+            },
+            {
+              "question": "You take a definition from another standard but reword it. What should the source say?",
+              "options": [
+                "nothing — the definition is now yours",
+                "that the definition is adapted from the cited standard",
+                "only the standard's name in italics",
+                "that no source exists"
+              ],
+              "answer": "B",
+              "explanation": "Adaptation is recorded against the source."
+            }
+          ],
+          "labs": [
+            {
+              "id": "3",
+              "title": "Lab 3 — Add a new term with a Relaton source; repair a broken source"
+            }
+          ],
+          "source": "motc/editorial/module-3.adoc"
+        },
+        {
+          "id": "editorial/4",
+          "number": 4,
+          "title": "Cross-references",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "4.1",
+              "title": "Anchors and xrefs: clause, table, figure, and external references",
+              "minutes": 8
+            },
+            {
+              "id": "4.2",
+              "title": "External citations: referencing S-100 family parts and other standards",
+              "minutes": 7
+            },
+            {
+              "id": "4.3",
+              "title": "The build as the xref validator: resolving \"unresolved reference\" errors",
+              "minutes": 7
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which is a cross-reference to a table with anchor `tbl-4`?",
+              "options": [
+                "`<<tbl-4>>`",
+                "`link:tbl-4[]`",
+                "`#tbl-4`",
+                "`see Table 4`"
+              ],
+              "answer": "A",
+              "explanation": "Cross-references use `<<anchor>>`, the same for clauses, tables and figures."
+            },
+            {
+              "question": "How is an S-100 family part cited?",
+              "options": [
+                "by its full URL in the text",
+                "by its document identifier as a bibliography entry (e.g. S-102)",
+                "by its title only",
+                "by its edition number in the text"
+              ],
+              "answer": "B",
+              "explanation": "Cite the family part by its identifier from the bibliography."
+            },
+            {
+              "question": "The build says \"unresolved reference: sec-depth\". What is the first thing to check?",
+              "options": [
+                "the build log colour",
+                "whether an anchor `sec-depth` exists and is spelled the same",
+                "the document history",
+                "the release version"
+              ],
+              "answer": "B",
+              "explanation": "Compare the reference with the anchor definition for a typo or a renamed target."
+            },
+            {
+              "question": "A reference points to a clause in another document part. What may be the problem?",
+              "options": [
+                "the locality — the target is outside the document's own part",
+                "the font",
+                "the chapter numbering",
+                "the language setting"
+              ],
+              "answer": "A",
+              "explanation": "A reference must point inside its own document part."
+            },
+            {
+              "question": "What is the correct way to give custom cross-reference text?",
+              "options": [
+                "`<<sec-depth, the depth clause>>`",
+                "`<<sec-depth>> the depth clause`",
+                "`[sec-depth] the depth clause`",
+                "`see the depth clause`"
+              ],
+              "answer": "A",
+              "explanation": "The second argument of the xref is the custom link text."
+            }
+          ],
+          "labs": [
+            {
+              "id": "4",
+              "title": "Lab 4 — Fix the seeded broken-xref set in the working repo"
+            }
+          ],
+          "source": "motc/editorial/module-4.adoc"
+        },
+        {
+          "id": "editorial/5",
+          "number": 5,
+          "title": "Tables and figures",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "5.1",
+              "title": "Table anatomy: headers, spanning, footnotes, styles that publications use",
+              "minutes": 10
+            },
+            {
+              "id": "5.2",
+              "title": "Figures: images, captions, numbering, placement",
+              "minutes": 7
+            },
+            {
+              "id": "5.3",
+              "title": "Data-driven tables (yaml2text) for repeating PS content",
+              "minutes": 8
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does `h|` mark in a table cell?",
+              "options": [
+                "a footnote",
+                "a header cell",
+                "a spanned cell",
+                "an image"
+              ],
+              "answer": "B",
+              "explanation": "`h|` is the header-cell separator."
+            },
+            {
+              "question": "What does `.2+` before a cell mean?",
+              "options": [
+                "the cell spans two rows",
+                "the cell spans two columns",
+                "the column width is 2",
+                "the cell is bold"
+              ],
+              "answer": "A",
+              "explanation": "The `.2+` row-span syntax spans the cell down two rows."
+            },
+            {
+              "question": "Where does a figure's number come from?",
+              "options": [
+                "typed in the caption by the author",
+                "generated from the figure's caption",
+                "the image file name",
+                "the anchor"
+              ],
+              "answer": "B",
+              "explanation": "The caption supplies the figure number; the anchor gives identity."
+            },
+            {
+              "question": "A table repeats one structure for many rows. What is the standard way?",
+              "options": [
+                "copy-paste the rows",
+                "yaml2text from a YAML data file",
+                "a screenshot of a spreadsheet",
+                "a plain list"
+              ],
+              "answer": "B",
+              "explanation": "Repeating content is generated from data with yaml2text."
+            },
+            {
+              "question": "In a yaml2text table, what do you edit to change a row?",
+              "options": [
+                "the rendered table",
+                "the YAML data file",
+                "the column header",
+                "the caption"
+              ],
+              "answer": "B",
+              "explanation": "The data file is the source of the rendered rows."
+            }
+          ],
+          "labs": [
+            {
+              "id": "5",
+              "title": "Lab 5 — Author the seeded table set in the working repo"
+            }
+          ],
+          "source": "motc/editorial/module-5.adoc"
+        },
+        {
+          "id": "editorial/6",
+          "number": 6,
+          "title": "Resolving build validation warnings",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "6.1",
+              "title": "The validation workflow: build log, warning classes, triage order",
+              "minutes": 7
+            },
+            {
+              "id": "6.2",
+              "title": "Common warning families in PS maintenance and their fixes",
+              "minutes": 8
+            },
+            {
+              "id": "6.3",
+              "title": "When to ask: escalating genuine flavor/tooling defects (issue pattern)",
+              "minutes": 8
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "In which order do you triage a build report?",
+              "options": [
+                "style, warnings, errors",
+                "errors, warnings by class, style",
+                "alphabetical by message",
+                "warnings only"
+              ],
+              "answer": "B",
+              "explanation": "Errors stop the build; then the most frequent warning class; then style."
+            },
+            {
+              "question": "A warning repeats 40 times across the document. What does that tell you?",
+              "options": [
+                "40 different problems",
+                "it is likely one problem with 40 occurrences",
+                "the build is broken",
+                "ignore it"
+              ],
+              "answer": "B",
+              "explanation": "A repeated message is usually a single root cause."
+            },
+            {
+              "question": "Which is a typical fix for \"missing table title\"?",
+              "options": [
+                "add an anchor",
+                "add the table caption",
+                "add a footnote",
+                "change the column alignment"
+              ],
+              "answer": "B",
+              "explanation": "The caption supplies the generated table title/number."
+            },
+            {
+              "question": "The source is correct per the manual, but the build still reports the warning. What do you do?",
+              "options": [
+                "work around it in the source",
+                "open an issue with a minimal reproduction, expected, actual, version",
+                "ignore it",
+                "delete the clause"
+              ],
+              "answer": "B",
+              "explanation": "That pattern indicates a flavor/tooling defect to escalate."
+            },
+            {
+              "question": "Which is a common warning family in PS maintenance?",
+              "options": [
+                "missing term source",
+                "broken image link",
+                "web page offline",
+                "slow network"
+              ],
+              "answer": "A",
+              "explanation": "A term entry without its source citation is a typical warning family."
+            }
+          ],
+          "labs": [
+            {
+              "id": "6",
+              "title": "Lab 6 — Clear all seeded warnings in the sabotaged working copy"
+            }
+          ],
+          "source": "motc/editorial/module-6.adoc"
+        },
+        {
+          "id": "editorial/7",
+          "number": 7,
+          "title": "The change workflow end to end",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "7.1",
+              "title": "Branch → edit → build → PR → review: the full cycle on a real PS",
+              "minutes": 8
+            },
+            {
+              "id": "7.2",
+              "title": "Review etiquette: responding to editorial review comments",
+              "minutes": 7
+            },
+            {
+              "id": "7.3",
+              "title": "Release-awareness: how your edit reaches the published edition",
+              "minutes": 8
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is the right order of the change cycle?",
+              "options": [
+                "edit → branch → build → PR → review → merge",
+                "branch → edit → build → PR → review → merge",
+                "PR → branch → edit → merge → build",
+                "build → PR → branch → edit → merge"
+              ],
+              "answer": "B",
+              "explanation": "Branch, edit, build, PR, review, merge."
+            },
+            {
+              "question": "A reviewer comments on your PR. What do you do?",
+              "options": [
+                "resolve the thread and merge",
+                "answer in the thread with a commit that addresses it",
+                "open a new PR",
+                "ignore it"
+              ],
+              "answer": "B",
+              "explanation": "The author answers with a change (or an agreement) in the thread."
+            },
+            {
+              "question": "When do you request review?",
+              "options": [
+                "before building",
+                "after the build is green and you have cleared the errors",
+                "after merge",
+                "only if the reviewer asks"
+              ],
+              "answer": "B",
+              "explanation": "Build first; the review is about the change, not about build errors."
+            },
+            {
+              "question": "What does \"release-awareness\" mean for an editor?",
+              "options": [
+                "knowing the release date",
+                "knowing that the merged edit goes into the next edition and its anchors are permanent",
+                "writing the release notes",
+                "tagging the release"
+              ],
+              "answer": "B",
+              "explanation": "A merged change flows to the next edition; identities stay permanent."
+            },
+            {
+              "question": "What must be in place before merging?",
+              "options": [
+                "an approval and a green build, with all threads resolved",
+                "only the build",
+                "only the approval",
+                "a release tag"
+              ],
+              "answer": "A",
+              "explanation": "Review approved, build green, threads resolved."
+            }
+          ],
+          "labs": [
+            {
+              "id": "7",
+              "title": "Lab 7 (capstone) — Execute a complete change through a merged, reviewed PR"
+            }
+          ],
+          "source": "motc/editorial/module-7.adoc"
+        }
+      ]
+    }
+  ]
+}

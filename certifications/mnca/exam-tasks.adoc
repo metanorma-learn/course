@@ -1,0 +1,113 @@
+= MNCA exam — task set and rubric (v1.0)
+
+Candidate-facing descriptor of the MNCA performance exam: the seven task
+families, their inputs and deliverables, and how they are scored. The
+concrete exam fixture and the exact instructions are given at the session.
+
+== Task set
+
+=== Task 1 — Document header and repository workflow (D1, D2)
+
+*Given:* a document draft and the org taste.
+*Deliver:* the document header (identifier, docnumber, edition, language,
+document type, flavor attributes) and the clause structure (scope, terms,
+annex), on a branch, proposed by a pull request.
+
+*Critical items.*
+
+* the header identifies the document — identifier, edition, language, doc type;
+* the clause hierarchy is correct and numbers generate;
+* the PR comes from a branch and builds.
+
+=== Task 2 — Content authoring (D3)
+
+*Given:* the fixture content brief.
+*Deliver:* a table with header cells and a spanning cell, a captioned figure,
+a formula, and terms-and-definitions entries with sources.
+
+*Critical items.*
+
+* the table has a caption and anchor; values match the brief;
+* the figure is captioned and referenced from the text;
+* the term entries carry a source.
+
+=== Task 3 — Bibliography and citations (D4)
+
+*Given:* a list of references.
+*Deliver:* bibliography entries resolved by identifier, cited in text with
+localities.
+
+*Critical items.*
+
+* every reference resolves (no unresolved bibliography references);
+* normative and informative references are distinguished.
+
+=== Task 4 — Requirements with ModSpec (D5)
+
+*Given:* prose requirements and a requirements brief.
+*Deliver:* ModSpec requirement instances (with identifiers and subjects), one
+recommendation or permission, a conformance class, and a cross-reference to a
+requirement; the machine-readable requirements extraction.
+
+*Critical items.*
+
+* every requirement has an identifier and a subject;
+* the extraction contains the authored requirements (no missing, no duplicate);
+* the conformance class targets the requirements class.
+
+=== Task 5 — Data-driven authoring (D6)
+
+*Given:* a YAML (and/or JSON) data file.
+*Deliver:* a table generated from the data with `data2text` (Liquid: loop,
+filter, conditional).
+
+*Critical items.*
+
+* the generated rows match the data;
+* the template loops over the data rather than repeating rows.
+
+=== Task 6 — Localization (D7)
+
+*Given:* a clause and a second language.
+*Deliver:* the clause's language attributes set; the bilingual passage in
+parallel format; labels localized to each language.
+
+*Critical items.*
+
+* language (and script where relevant) attributes are set correctly;
+* both language versions share anchors and numbering;
+* labels follow the language of the passage.
+
+=== Task 7 — Legacy conversion and build validation (D8, D9)
+
+*Given:* a DOCX draft.
+*Deliver:* the converted Metanorma source repaired (structure, styles to
+blocks, references), the conversion-decision report, and a clean build.
+
+*Critical items.*
+
+* the build is clean (no errors; warnings addressed or justified);
+* the conversion-decision report records lossy items and decisions;
+* content comparison with the original shows no unexplained differences.
+
+== Scoring
+
+[cols="1,3"]
+|===
+|Critical items |Every critical item must pass.
+|Points |At least 80% of the total rubric points.
+|Result |Pass when both conditions are met; otherwise fail.
+|===
+
+Points are assigned per rubric item within the blueprint domain weights
+(D1 15%, D2 10%, D3 15%, D4 10%, D5 15%, D6 10%, D7 10%, D8 10%, D9 5%).
+The rubric used to grade a session is fixed before the session.
+
+== Notes
+
+* The exam is performance-based: the artifacts are graded, not the candidate's
+  prose about them.
+* The fixture repository and the org taste are provided; no network beyond the
+  toolchain is required.
+* See link:handbook.adoc[Candidate handbook] for the exam rules, validity,
+  renewal and appeals.

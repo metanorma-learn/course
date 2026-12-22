@@ -1,0 +1,203 @@
+= MOTC — Author track — Module 7 — Requirements with ModSpec
+
+:duration: 105 min
+:units: 4
+:lab: Lab 7
+:knowledge-check: KC 7
+
+== Module outcomes
+
+* encode requirements, permissions and recommendations as ModSpec models;
+* write subjects, directives and labels;
+* define conformance classes and conformance targets;
+* cross-reference requirements and verify the machine-readable extraction.
+
+== Units
+
+=== Unit 7.1 — The requirements model: requirements, permissions, recommendations
+
+*Video lesson — 25 min*
+
+Requirements are the normative statements of a specification. The OGC Modular
+Specification (ModSpec) gives them a machine-readable model:
+
+* a *requirements class* groups requirements about one standardisation target;
+* a *requirement* is a condition a single standardisation target type must
+  satisfy;
+* a *conformance class* groups conformance tests; each test checks a set of
+  requirements;
+* a *conformance test* checks a single standardisation target against its
+  requirements.
+
+In Metanorma the normative statements are blocks — `[requirement]`,
+`[recommendation]`, `[permission]`. The block type carries the obligation:
+
+----
+[requirement]
+====
+[%metadata]
+identifier:: /req/world/hello
+subject:: system
+part:: A requirement statement encoded as a ModSpec instance.
+====
+----
+
+*Requirement* states what must hold (SHALL); *recommendation* states what
+should hold (SHOULD); *permission* states what may be done (MAY).
+
+==== Key points
+
+* ModSpec: requirements class → requirements; conformance class → conformance
+  tests.
+* `[requirement]`, `[recommendation]`, `[permission]` encode the normative
+  statements.
+* The block type is the directive: SHALL, SHOULD, MAY.
+
+=== Unit 7.2 — Syntax: subjects, directives, labels
+
+*Video lesson — 30 min*
+
+A ModSpec instance carries its components in a `[%metadata]` definition list:
+
+* `identifier` — the label of the instance (e.g. `/req/world/hello`), and the
+  anchor other clauses cross-reference;
+* `subject` — the standardisation target type the requirement is about;
+* `part` / `description` — the statement of the requirement;
+* `test-method` — the steps that test it.
+
+The directive comes from the block type, not from the text: write the statement
+normally, and the block decides SHALL / SHOULD / MAY.
+
+When the document's default requirements model is not ModSpec, say so on the
+block: `[requirement,model=ogc]`. Conformance models use their own block types:
+`[conformance_class]` and `[conformance_test]`.
+
+==== Key points
+
+* `[%metadata]` carries identifier, subject, statement, test-method.
+* The identifier is the label and the cross-reference anchor.
+* Directive = block type. Use `model=ogc` when the default model differs.
+
+=== Unit 7.3 — Conformance classes and conformance targets
+
+*Video lesson — 20 min*
+
+A conformance class groups the conformance tests that apply to one requirements
+class. Its `target` is the identifier of that requirements class. A conformance
+test's `target` is the identifier of the requirement it tests:
+
+----
+[conformance_class]
+====
+[%metadata]
+identifier:: /conf/hello
+target:: /req/hello
+====
+
+[conformance_test]
+====
+[%metadata]
+identifier:: /conf/hello/test-1
+target:: /req/world/hello
+====
+----
+
+The conformance claim names a conformance class; following the targets leads
+back to the requirements it verifies.
+
+==== Key points
+
+* `[conformance_class]` → target is the requirements class identifier.
+* `[conformance_test]` → target is the requirement identifier.
+* Conformance claims name classes; targets tie classes to requirements.
+
+=== Unit 7.4 — Cross-references and the machine-readable extraction
+
+*Video lesson — 10 min*
+
+A requirement is referenced like any anchored clause: by its identifier.
+
+The build also emits a *machine-readable requirements extraction* — the full
+set of requirement instances with their metadata. After you encode
+requirements, read the extraction and check that it contains exactly the
+requirements you authored (identifiers, subjects, statements): a missing or
+duplicated identifier is a defect in the source.
+
+==== Key points
+
+* Cross-reference a requirement by its identifier.
+* The build emits the machine-readable extraction; compare it with the authored
+  set.
+* No missing, no duplicated identifiers.
+
+== Knowledge check 7
+
+. *Which block type encodes a requirement (SHALL)?*
++
+* A. `[requirement]`
+* B. `[recommendation]`
+* C. `[permission]`
+* D. `[conformance_class]`
++
+*Answer: A.* The block type is the directive: requirement = SHALL.
+
+. *Where is a requirement's identifier written?*
++
+* A. in the document title
+* B. in the `[%metadata]` definition list
+* C. in the filename
+* D. in the caption
++
+*Answer: B.* The `identifier` component of the `[%metadata]` list is the
+label and anchor.
+
+. *What does the `subject` component name?*
++
+* A. the reviewer
+* B. the standardisation target type the requirement is about
+* C. the flavor
+* D. the document language
++
+*Answer: B.* `subject` is the standardisation target type.
+
+. *What links a conformance class to a requirements class?*
++
+* A. its identifier
+* B. its `target`
+* C. its `subject`
+* D. its block type
++
+*Answer: B.* The `target` of a conformance class is the requirements class
+identifier.
+
+. *What confirms that the encoded requirements are complete?*
++
+* A. a green spelling check
+* B. the machine-readable extraction matches the authored set
+* C. the PDF is long enough
+* D. the reviewer approves the title
++
+*Answer: B.* The build's requirements extraction is compared with the
+authored set: no missing, no duplicated identifiers.
+
+== Lab 7 — Encode the fixture requirements; verify the extraction
+
+*Objective.* Encode a set of requirements as ModSpec instances and check the
+machine-readable extraction.
+
+*Steps.*
+
+. Open the fixture repository's requirements seed.
+. Encode three requirements as `[requirement]` blocks with identifiers and
+  subjects; add one `[recommendation]` and one `[permission]`.
+. Add a `[conformance_class]` with its target, and a `[conformance_test]`
+  targeting one requirement.
+. Build; open the requirements extraction; verify every authored requirement
+  appears once.
+. Fix any missing or duplicated identifier.
+
+*Acceptance criteria.*
+
+* requirement, recommendation and permission instances encoded with metadata;
+* conformance class and test present with correct targets;
+* extraction matches the authored set.
