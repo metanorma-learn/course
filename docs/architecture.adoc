@@ -1,7 +1,7 @@
 = metanorma-learn — learning programme architecture
 
 :status: working note
-:rev: 2026-12-22
+:rev: 2026-12-23
 
 == Scope
 
@@ -171,15 +171,17 @@ live inside `course` until a separate repository is justified.
 
 Have: MOTC tracks — author (11 modules), editorial (7), publisher (9),
 model-driven (7), developer (7); `manifest.json` and `capability-map.yml`
-(4 credentials); the MNCA certification artifacts (blueprint, handbook, exam
-tasks, practice set, cram sheet) and the other credential blueprints;
-credentials (Open Badges 3.0 definition, registry schema); instructor kit and
-RC- trainer; versioning, governance and records policies; the labs template and
-graders; the IHO and CIE delivery renderings; learn-site (self-serve site,
-practice engine). CI: manifest/audit gate (course), site build (learn-site).
+(4 credentials); certification artifacts for all four credentials (blueprints,
+handbooks, practice sets, cram sheets, Open Badges 3.0 achievements; MNCA exam
+tasks); instructor kit and RC- trainer; versioning, governance and records
+policies; labs template, graders and fixtures (A/B/C); the IHO and CIE delivery
+renderings; learn-site (self-serve site: 5 tracks, per-credential practice
+engines, progress and completion certificate). CI: manifest/audit gate
+(course), site build (learn-site).
 
 Next:
 
+. Improvements backlog: link:improvements.md[improvements.md].
 . IHO production and handover (M3).
 . CIE training handover.
 . Publish learn-site once visibility is decided.

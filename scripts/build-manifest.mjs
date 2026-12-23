@@ -11,6 +11,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outArg = process.argv.indexOf('--out');
 const outFile = outArg > 0 ? process.argv[outArg + 1] : join(root, 'manifest.json');
 
+// Tracks are emitted in this order: add a new motc/<track>/ directory here
+// first (it is otherwise ignored) and set its display title.
 const TRACK_TITLES = {
   author: 'Author track',
   editorial: 'Editorial track',
@@ -132,6 +134,7 @@ for (const track of TRACK_ORDER) {
       units,
       knowledge_check: kc,
       labs: parseLabs(text),
+      ...(attrs.start === 'true' ? { start: true } : {}),
       source: `motc/${track}/${file}`,
     });
   }

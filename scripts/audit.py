@@ -60,8 +60,44 @@ try:
             for u in d["units"]:
                 if u not in all_units:
                     issue(f"capability-map {name}/{code}: unknown unit {u}")
+    # duplicate unit references
+    seen = {}
+    for cname, cred in cap.get("credentials", {}).items():
+        for code, d in cred["domains"].items():
+            for u in d["units"]:
+                seen.setdefault(u, []).append(f"{cname}/{code}")
+    for k, v in cap.get("supporting_units", {}).items():
+        for u in v:
+            seen.setdefault(u, []).append(f"supporting:{k}")
+    for u, where in seen.items():
+        if len(where) > 1:
+            issue(f"capability-map: unit {u} referenced more than once ({where})")
 except Exception as e:  # pragma: no cover
     issue(f"capability-map: {e}")
+
+# CIE delivery structure
+for prog in (1, 2):
+    files = sorted((ROOT / "deliveries" / "cie" / f"programme-{prog}").glob("module-*.adoc"))
+    if len(files) != 6:
+        issue(f"CIE programme {prog}: {len(files)} modules (expected 6)")
+    for f in files:
+        t = f.read_text()
+        n_units = len(re.findall(r"^=== Unit ", t, re.M))
+        m = re.search(r":units:\s*(\d+)", t)
+        if m and int(m.group(1)) != n_units:
+            issue(f"{f.name}: :units: {m.group(1)} != {n_units} headings")
+        if t.count("*Answer:") != 5:
+            issue(f"{f.name}: {t.count('*Answer:')} knowledge-check answers (expected 5)")
+        if ":duration:" not in t:
+            issue(f"{f.name}: no :duration:")
+
+# fixtures present
+for fx in ["labs/fixtures/mnca-doc/README.adoc",
+           "labs/fixtures/mnca-broken/README.adoc",
+           "labs/fixtures/legacy-draft.docx",
+           "labs/fixtures/generate-fixture-b.py"]:
+    if not (ROOT / fx).exists():
+        issue(f"fixture missing: {fx}")
 
 # relative links
 for f in list(ROOT.glob("**/*.adoc")) + list(ROOT.glob("**/*.md")):

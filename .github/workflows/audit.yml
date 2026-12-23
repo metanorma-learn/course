@@ -17,9 +17,12 @@ jobs:
           python-version: '3.12'
       - name: Install Python deps
         run: pip install pyyaml
-      - name: Rebuild the manifest and check it is current
+      - name: Rebuild the manifest and answer key and check they are current
         run: |
           node scripts/build-manifest.mjs
-          git diff --exit-code manifest.json
+          node scripts/build-answer-key.mjs
+          git diff --exit-code manifest.json instructor-kit/knowledge-check-answers.adoc
       - name: Consistency audit
         run: python3 scripts/audit.py
+      - name: Verify the credential example
+        run: python3 scripts/verify-credential.py credentials/examples/mnca-credential.example.json credentials/examples/mnca-registry-entry.example.json

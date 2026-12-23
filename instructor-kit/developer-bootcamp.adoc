@@ -1,0 +1,38 @@
+= MOTC Developer track — instructor-led bootcamp
+
+Instructor-led rendering of the MOTC developer track: a hands-on cohort
+bootcamp. The self-serve MOTC track is the pre-work and the reference afterwards.
+
+[cols="1,3"]
+|===
+|Audience | Learners taking the MOTC developer track (see the credential handbook in `certifications/`)
+|Format | Instructor-led, cohort up to 20, in the fixture
+|Pre-work | the self-serve MOTC developer track
+|Length | about 10 hours
+|===
+
+== Agenda
+
+[cols="1,4,1"]
+|===
+|Block |Module |Duration
+
+|1 |1. The customization tier map: what a taste can and cannot change |90 min
+|2 |2. metanorma-taste deep dive: config, inheritance, packaging |150 min
+|3 |3. HTML theming: CSS and the theme layer |90 min
+|4 |4. Presentation assets and i18n dictionaries |60 min
+|5 |5. Fontist: manifests, licensing and embedding |90 min
+|6 |6. Versioning, distribution and upgrade QA |60 min
+|7 |7. Rehearsal: full 6-task mock |60 min
+|===
+
+== Facilitator notes
+
+* Learners type: every block has a hands-on exercise from the module's lab.
+* Knowledge-check answers: link:knowledge-check-answers.adoc[the answer key].
+* Close with the rehearsal module (Rehearsal: full 6-task mock).
+
+== Materials
+
+* The MOTC modules: `motc/developer/`.
+* The module labs and knowledge checks.

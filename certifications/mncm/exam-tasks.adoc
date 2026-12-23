@@ -1,0 +1,61 @@
+= MNCM exam — task set and rubric (v1.0)
+
+Candidate-facing descriptor of the MNCM performance exam: the six task
+families, their inputs and deliverables, and how they are scored. The concrete
+exam fixture and the exact instructions are given at the session.
+
+== Task set
+
+=== Task 1 — EA integration (D2, D5)
+
+*Deliver:* configure the EA integration: parse the `.qea` model; wire
+diagram/table generation into the document.
+
+=== Task 2 — EXPRESS integration (D3, D5)
+
+*Deliver:* integrate the EXPRESS schema: schema-derived definitions and tables.
+
+=== Task 3 — Glossarist integration (D4) — critical
+
+*Deliver:* integrate the Glossarist dataset: the document's terms resolve from
+the managed concept set.
+
+*Critical item.*
+
+* terms resolve from the concept set (definition and source).
+
+=== Task 4 — Connecting prose (D5)
+
+*Deliver:* author the connecting prose and structure around the generated
+artifacts.
+
+=== Task 5 — Model change and regeneration (D6) — critical gate
+
+*Given:* a supplied model change (add a class or attribute; change a schema
+type).
+*Deliver:* mutate the model; regenerate; the rebuilt document must reflect the
+change.
+
+*Critical item.*
+
+* the regeneration delta shows the model change propagated into the document.
+
+=== Task 6 — Build and validation (D5)
+
+*Deliver:* build all outputs; validation passes.
+
+== Scoring
+
+[cols="1,3"]
+|===
+|Critical gates |Glossarist integration; the regeneration delta (Task 5).
+|Points |At least 80% of the total rubric points.
+|Result |Pass when all critical gates pass and the points threshold is met.
+|===
+
+== Notes
+
+* The fixture is a model fixture: an EA `.qea` model, an EXPRESS schema, and a
+  document skeleton.
+* See link:handbook.adoc[Candidate handbook] for the exam rules, validity,
+  renewal and appeals.
