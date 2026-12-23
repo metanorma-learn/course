@@ -34,6 +34,11 @@ The programme has three layers and three delivery modes:
 * The glue is *stable identity*: MOTC units have IDs, blueprint domains map to
   them (capability map), deliveries map them to platform objects.
 
+The sections up to <<cross-cutting>> describe the *intended model*. The status
+of each capability — implemented, in progress or planned — is recorded in
+<<current-state>>; where a section names something that does not exist yet, it
+says so there.
+
 == Vocabulary
 
 [cols="1,3"]
@@ -53,14 +58,14 @@ The programme has three layers and three delivery modes:
 ----
 metanorma-learn/
 ├── course/                  the programme source of truth
-│   ├── motc/                MOTC — the course: author/, editorial/, …
-│   ├── certifications/      MNC — blueprints, handbook, exam tasks, practice, cram
+│   ├── motc/                MOTC — the course: author/, editorial/, … (5 tracks)
+│   ├── certifications/      MNC — blueprints, handbooks, exam tasks, practice, cram
 │   ├── deliveries/          renderings: iho/, cie/ …, delivery specs
-│   ├── docs/                architecture, versioning, governance, records
-│   ├── credentials/         Open Badges 3.0 achievement, registry schema
+│   ├── docs/                architecture, versioning, governance, records, FAQ
+│   ├── credentials/         Open Badges 3.0 achievements, registry schema, examples
 │   ├── instructor-kit/      instructor-led kit + RC- training
-│   ├── labs/                lab model and fixtures
-│   ├── scripts/             build-manifest.mjs, audit.py
+│   ├── labs/                lab model, template repository, graders, fixtures
+│   ├── scripts/             build-manifest, build-answer-key, audit, verify-credential
 │   ├── manifest.json        generated MOTC manifest (tracks → modules → units,
 │   │                        with module outcomes and unit capability IDs)
 │   └── capability-map.yml   MNC blueprint domains ↔ MOTC units
@@ -74,13 +79,15 @@ live inside `course` until a separate repository is justified.
 
 === MOTC — the course
 
-* `motc/<track>/module-N.adoc` — module content: unit lesson texts (one video
-  lesson per unit), a knowledge check (5 items, per-option explanations) and
-  a lab.
+* `motc/<track>/module-N.adoc` — module content: the unit texts (one *text
+  lesson* per unit — unit videos, captions and transcripts are planned, not
+  produced, #56), a knowledge check (5 items, each with its answer and an
+  explanation; per-option explanations await an owner decision, #60) and a lab.
 * Tracks: `author` (MNCA — 11 modules), `editorial` (IHO Programme 2 delivery — 7), `publisher` (MNCP — 9), `model-driven` (MNCM — 7), `developer` (MNCD — 7). The editorial track is delivery-specific and is not mapped to an MNC credential.
 * A *capability map* links the MNC blueprint domains to MOTC units, so
   practice diagnostics can point back to the units to revise. The generated
-  manifest carries the mapping as per-unit capability IDs.
+  manifest carries the mapping as per-unit capability IDs; the site's practice
+  diagnostics consume them (learn-site #28).
 * Units carry stable IDs (`motc/<track>/<module>.<unit>`) that deliveries and
   the site refer to.
 
@@ -88,11 +95,14 @@ live inside `course` until a separate repository is justified.
 
 * `certifications/<cred>/` — blueprint (domains and weightings, task list,
   sample task, scoring), learning path, practice question set, cram sheet,
-  badge and issuance spec.
+  badge and issuance spec. [the artifacts exist for all four credentials; the
+  issuance procedure in `credentials/README.adoc` is prose — no issuance
+  tooling is implemented]
 * The credential is awarded by a *performance exam* graded on artifacts with a
   rubric (critical items + points threshold) — not by course attendance.
 * Credential lifecycle: Open Badges 3.0 / W3C VC 2.0, issuer Ribose, public
   registry and verifier, revocation, validity period, version-sunset renewal.
+  [specified; the registry and verifier service are planned]
 * Linked versions: blueprint v1 ↔ exam v1 ↔ MOTC track v1; a version bump is
   a change event with a sunset notice.
 
@@ -104,7 +114,8 @@ live inside `course` until a separate repository is justified.
 * IHO rendering: `deliveries/iho/` — Programme 1 (author track modules 1–5)
   and Programme 2 (editorial track modules 1–7), delivered on the IHO
   e-Learning Centre (`ubstopics`, chapter-named VOD lessons, Exam quizzes,
-  labs, records).
+  labs, records). The outlines and the delivery spec exist; the unit videos and
+  the deployment do not (planned, #56).
 * CIE rendering: `deliveries/cie/` — Programme 1 (CIE Publication Register and
   dissemination workflows in Conormis) and Programme 2 (CIE Metanorma authoring
   and editorial workflows), with outline, module content, delivery plan and
@@ -112,88 +123,182 @@ live inside `course` until a separate repository is justified.
 
 == Delivery modes
 
+Each bullet below is the design; its status is in square brackets —
+*implemented*, *in progress* or *planned* — with the audit issue where one is
+open.
+
 === Self-serve
 
+The self-serve site is the `learn-site` repository, generated from
+`course/motc`.
+
 * Role-based learning paths; units 5–15 min (Microsoft Learn unit model).
-* Knowledge check per module with per-option explanations; free practice set
-  and timed mock with domain diagnostics (AWS Skill Builder / Tutorials Dojo
-  practice modes).
+  [implemented: five tracks, one page per module]
+* Knowledge check per module; free practice set and timed mock (AWS Skill
+  Builder / Tutorials Dojo practice modes). [implemented: 5 items per module
+  graded in the page, a practice set and a mock per credential; per-option
+  explanations are an owner decision pending (#60); domain-scored diagnostics
+  wait on manifest capability IDs (#55)]
 * Browser labs (GitHub Codespaces) with automated graders via GitHub Actions;
   "start course" copies a template repository (GitHub Skills pattern).
+  [in progress: the lab model, the training template repository and its grader
+  workflow are in `labs/`; no lab is wired into the site yet]
 * Progress and resume; free completion certificate (a certificate of
-  completion is not a credential).
-* Accessibility (captions, transcripts), localization, search; free learning,
-  the certification is the assessed part.
+  completion is not a credential). [implemented; the progress marker is held in
+  the learner's browser, not in a record]
+* Accessibility (captions, transcripts) [planned — no unit video exists (#56)];
+  localization [planned — owner decision pending, learn-site #38]; search
+  [implemented]; free learning, the certification is the assessed part.
 
 === Official certification
 
 * Performance exam on artifacts: task list, time limit, rubric with critical
-  items and a points threshold (MNCA blueprint).
+  items and a points threshold (MNCA blueprint). [the blueprint, task lists and
+  rubrics exist; no exam has been run]
 * Public blueprint (domains × weights), candidate handbook (rules,
   accommodations, retakes, validity), sample tasks, free practice exam,
-  exam-only path.
+  exam-only path. [artifacts written for all four credentials; nothing is public
+  until visibility is decided]
 * Credential: Open Badges 3.0 / W3C VC 2.0; public registry + verifier;
   revocation; validity 2–3 years; version-sunset renewal; ISO/IEC 17024
-  alignment roadmap.
+  alignment roadmap. [in progress: achievement definitions, registry schema, a
+  sample credential and its verifier exist in `credentials/`; issuance and the
+  public registry/verifier service are planned, and 17024 alignment is a
+  roadmap item]
 * Governance: exam board, item rotation, appeals, conflict of interest.
+  [policy: link:governance.adoc[governance]]
 
 === Instructor-led
 
-* Instructor kit generated from the MOTC: slides, timing, facilitator notes,
-  lab answer keys, quiz answers.
+* Instructor kit derived from the MOTC. [implemented: bootcamp agendas with
+  timing and facilitator notes for all five tracks, and quiz answers generated
+  from the manifest; the lab answer keys are the labs' acceptance criteria in
+  the module files; slides are planned — no deck exists]
 * RC- trainer certification: prerequisite MNC credential, train-the-trainer,
-  observed delivery, annual refresh.
+  observed delivery, annual refresh. [programme specified in
+  `instructor-kit/rc-trainer.adoc`; no trainer has been certified yet]
 * Formats: 1–2 day bootcamp, live online cohort, editorial clinic; public
   calendar and private cohorts; blended: self-serve pre-work → live →
-  certification.
+  certification. [agendas written; no cohort has run]
 * Cohort operations: roster, attendance, evaluation (Kirkpatrick levels 1–3),
-  feedback into the content.
+  feedback into the content. [planned]
 
 === Client LMS rendering
 
 * A rendering manifest maps MOTC unit IDs to platform objects (e.g. IHO:
   `ubstopics` topic → module; `vod` → unit video; `quiz` → knowledge check;
-  `assign` → lab submission).
+  `assign` → lab submission). [planned: the IHO delivery spec defines the
+  mapping; the CIE delivery manifest is an open item (#58)]
 * The delivery spec and ingestion kit live in `deliveries/<client>/`; the LMS
   hosts the delivery, not the source.
 
+[[cross-cutting]]
 == Cross-cutting
 
-* One source: MOTC in AsciiDoc; a generated manifest (`scripts/build-manifest.mjs`)
-  feeds the site, the LMS and the slides. Its shape today is
-  `tracks → modules → units`, where a module carries its `outcomes`, its
-  `knowledge_check` and its `labs`, and a unit carries `id`, `title`, `minutes`
-  and the `capabilities` (capability IDs, `MNCA/D1`…) that `capability-map.yml`
-  maps to it.
+* One source: MOTC in AsciiDoc. The generated manifest (`manifest.json`, built
+  by `scripts/build-manifest.mjs`) feeds the site and the deliveries. Its shape
+  today is `tracks → modules → units`, where a module carries its `outcomes`,
+  its `knowledge_check` and its `labs`, and a unit carries `id`, `title`,
+  `minutes` and the `capabilities` (capability IDs, `MNCA/D1`…) that
+  `capability-map.yml` maps to it. [implemented]
 * *Per-unit objectives are planned, not authored:* the module sources state
   outcomes per module (`== Module outcomes`), so the manifest carries them per
   module. Per-unit objectives are added once the module sources carry them —
-  they are not derived or invented at build time.
+  they are not derived or invented at build time. [planned]
 * `scripts/audit.py` re-derives all of it from the sources on every run: the
   manifest, the module and delivery outlines, the capability map, the practice
-  sets, the credentials, the labs and the links.
+  sets, the credentials, the labs and the links. [implemented]
 * Versioning: semver for MOTC and certifications; changelog; deprecation and
-  sunset policy.
+  sunset policy. [policy in link:versioning.adoc[versioning]; `CHANGELOG.md` is
+  kept, no release tag yet — the version number is the owner's decision (#63)]
 * Learner records: xAPI / CLR or a lean record; privacy; portable credentials.
-* Quality: pass rates, reaction surveys, content review cadence.
+  [specified in link:records.adoc[records]; no record store is implemented —
+  planned]
+* Quality: pass rates, reaction surveys, content review cadence. [planned —
+  no exam or survey data is collected yet]
 * Visibility: all `metanorma-learn` repositories are private; nothing becomes
   public without an explicit owner decision.
 
-== Current state (2026-12-22)
+[[current-state]]
+== Current state (2026-12-23)
 
-Have: MOTC tracks — author (11 modules), editorial (7), publisher (9),
-model-driven (7), developer (7); `manifest.json` and `capability-map.yml`
-(4 credentials); certification artifacts for all four credentials (blueprints,
-handbooks, practice sets, cram sheets, Open Badges 3.0 achievements; MNCA exam
-tasks); instructor kit and RC- trainer; versioning, governance and records
-policies; labs template, graders and fixtures (A/B/C); the IHO and CIE delivery
-renderings; learn-site (self-serve site: 5 tracks, per-credential practice
-engines, progress and completion certificate). CI: manifest/audit gate
-(course), site build (learn-site).
+Every capability is marked *implemented* (in this repository, or in the sibling
+`learn-site` repository), *in progress* (being added now — the audit issue is
+linked) or *planned* (designed, not built). Issue numbers refer to this
+repository's audit tracker, issue #64.
 
-Next:
+=== Implemented
 
-. Improvements backlog: link:improvements.md[improvements.md].
-. IHO production and handover (M3).
+* *MOTC* — 41 modules in five tracks: author (11), publisher (9),
+  model-driven (7), developer (7), editorial (7); 133 units and 205
+  knowledge-check items, a lab per module. A unit is a text lesson today: no
+  video, caption or transcript asset exists (#56). Author module 6 carries the
+  "start here" marker.
+* *Manifest* — `manifest.json`, generated from the module sources; the CI gate
+  requires it to be current.
+* *Capability map* — `capability-map.yml`: the MNCA, MNCP, MNCM and MNCD
+  blueprint domains ↔ MOTC units (the editorial track is delivery-specific and
+  unmapped).
+* *Certification artifacts* — for MNCA, MNCP, MNCM and MNCD: blueprint,
+  candidate handbook, exam tasks, 20-item practice set, cram sheet and Open
+  Badges 3.0 achievement definition; for MNCX: blueprint and achievement
+  definition.
+* *Credential definitions* — `credentials/`: the achievement definitions, the
+  registry schema, and a sample credential and registry entry verified in CI
+  by `scripts/verify-credential.py`.
+* *Instructor kit* — bootcamp agendas with facilitator notes for all five
+  tracks, the RC- trainer programme, and the knowledge-check answer key
+  generated from the manifest.
+* *Labs* — the lab model, the training template repository with its grader
+  workflow, and the MNCA fixtures (A/B/C).
+* *Deliveries* — IHO: two programme outlines and the e-Learning Centre delivery
+  spec. CIE: two programmes with outlines, module content, delivery plan and
+  runbook.
+* *Policies and docs* — versioning, governance, records and FAQ;
+  `CHANGELOG.md`.
+* *Self-serve site* (`learn-site`) — five tracks with module pages and
+  knowledge checks, a practice set and a mock per credential, search, progress
+  markers and a completion certificate (all learner-local), mobile navigation,
+  sitemap. Private until the owner decides visibility.
+* *CI* — `.github/workflows/audit.yml`: rebuild the manifest and the answer
+  key and require them to be current, run the consistency audit
+  (`scripts/audit.py`), and verify the credential example.
+
+=== In progress
+
+* Manifest unit objectives and capability IDs (#55).
+* Audit coverage of the deliveries, practice sets, credentials and fixtures
+  (#53, #54); CIE lab fixtures (#57); the CIE delivery manifest and cohort
+  records (#58); MNCA practice set gaps (#59).
+
+=== Planned
+
+* *Unit video lessons*, with captions and transcripts, and watch-time records
+  (#56). The design is the IHO delivery spec: one `vod` item per unit, watch
+  time as completion evidence. Nothing is recorded today, because no video
+  exists.
+* *Localization* of the course and the site (learn-site #38) — owner decision
+  pending; the course is authored in English only.
+* *Per-option explanations* in the knowledge checks and the practice engines
+  (#60) — owner decision pending; today each item carries one answer and one
+  explanation.
+* *Learner records* — the statement store, CLR export and the client-LMS record
+  exchange (IHO D3), per link:records.adoc[records].
+* *Credential issuance* and the public registry and verifier service;
+  ISO/IEC 17024 alignment.
+* *Instructor-led operations* — slide decks, cohort roster, attendance and
+  evaluation.
+* *Deployment* of the IHO and CIE deliveries on the client platforms.
+
+== Next
+
+The backlog is the audit tracker — issue #64 holds the findings and their
+priorities (the source audit is link:improvements.md[improvements.md]); this
+list is no longer maintained by hand. Beyond the audit items:
+
+. IHO production and handover (M3) — unit videos, then deployment on the
+  e-Learning Centre.
 . CIE training handover.
-. Publish learn-site once visibility is decided.
+. Publish learn-site once visibility is decided (owner decision).
+. First release: the version number and the tag are the owner's decision
+  (#63).
