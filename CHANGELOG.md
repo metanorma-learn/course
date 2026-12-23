@@ -3,6 +3,21 @@
 All notable changes to the metanorma-learn/course repository.
 (The version number is not yet assigned; releases are the owner's decision.)
 
+## 2026-12-23 — audit coverage and manifest capability IDs
+
+- `scripts/audit.py` validates the manifest against the module sources of every
+  track, both CIE programmes and both IHO outlines (units, numbering, durations,
+  knowledge checks, labs, outline totals), the capability map and the
+  blueprints, the practice question sets, the OB3 credentials and registry
+  entries, the lab fixtures (including the pinned sha256) and the lab template,
+  and every `link:`/`xref:`/`image:`/`include:` target and `<<anchor>>`.
+- `manifest.json` (additive): modules carry `outcomes` (the `== Module
+  outcomes` bullets of the module source) and units carry `capabilities` (the
+  capability IDs `capability-map.yml` maps to them). Per-unit objectives are not
+  authored in the sources and are not emitted.
+- `scripts/verify-credential.py` gained a dependency-free JSON Schema subset
+  validator; `audit.py` imports it instead of duplicating the checks.
+
 ## 2026-12-23 — programme implementation
 
 - MOTC tracks: author (11 modules), publisher (9), model-driven (7),
