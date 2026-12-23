@@ -16,22 +16,34 @@
             {
               "id": "1.1",
               "title": "Version control for document work: repositories, commits, history",
-              "minutes": 6
+              "minutes": 6,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "1.2",
               "title": "Cloning and the working tree: what lives in a Metanorma document repo",
-              "minutes": 6
+              "minutes": 6,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "1.3",
               "title": "Branches: why document work branches (isolated drafts, review units)",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "1.4",
               "title": "The commit discipline: messages, scope, reviewability",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             }
           ],
           "knowledge_check": [
@@ -97,6 +109,12 @@
               "title": "Lab 1 — Clone a Metanorma template repo, branch, and commit a text edit"
             }
           ],
+          "outcomes": [
+            "explain why document work uses version control, and what a repository, commit, branch and working tree are;",
+            "identify what lives in a Metanorma document repository and where the sources are;",
+            "create a branch for a unit of document work;",
+            "write a commit with a clear message and a reviewable scope."
+          ],
           "source": "motc/author/module-1.adoc"
         },
         {
@@ -108,22 +126,34 @@
             {
               "id": "2.1",
               "title": "Pull requests: opening, describing, scoping a document change",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "2.2",
               "title": "Reviews: requesting, giving, and addressing review comments",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "2.3",
               "title": "CI on PRs: what a green build means; required checks in the repository",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "2.4",
               "title": "Merging: squash vs merge; keeping main releasable",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             }
           ],
           "knowledge_check": [
@@ -189,6 +219,12 @@
               "title": "Lab 2 — Open a PR from Lab 1's branch against the template repo"
             }
           ],
+          "outcomes": [
+            "open a pull request that describes the change and its reason;",
+            "request, give and address review comments;",
+            "read the CI checks on a pull request and understand what a green build means;",
+            "merge a reviewed change and keep `main` releasable."
+          ],
           "source": "motc/author/module-2.adoc"
         },
         {
@@ -200,27 +236,42 @@
             {
               "id": "3.1",
               "title": "Document header anatomy: identifier, docnumber, edition, language, flavor attributes (examples)",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": [
+                "MNCA/D2"
+              ]
             },
             {
               "id": "3.2",
               "title": "Sections, clause structure, cross-references and anchors",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D2"
+              ]
             },
             {
               "id": "3.3",
               "title": "Tables, figures, formulas (stem)",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D3"
+              ]
             },
             {
               "id": "3.4",
               "title": "Terms and definitions clauses",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D3"
+              ]
             },
             {
               "id": "3.5",
               "title": "Bibliography and citations with Relaton",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D4"
+              ]
             }
           ],
           "knowledge_check": [
@@ -290,6 +341,13 @@
               "title": "Lab 3b — Author a clause set with cross-references"
             }
           ],
+          "outcomes": [
+            "read and complete a Metanorma document header for a Metanorma document;",
+            "write sections, clauses, anchors and cross-references;",
+            "author tables, figures and formulas;",
+            "author terms and definitions entries;",
+            "cite documents from a Relaton bibliography."
+          ],
           "source": "motc/author/module-3.adoc"
         },
         {
@@ -301,17 +359,26 @@
             {
               "id": "4.1",
               "title": "The build pipeline in document repositories: triggers, artifacts, where PDFs land",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": [
+                "MNCA/D9"
+              ]
             },
             {
               "id": "4.2",
               "title": "Reading validation errors and fixing them (break-fix method)",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": [
+                "MNCA/D9"
+              ]
             },
             {
               "id": "4.3",
               "title": "Document collections and site generation (metanorma.yml)",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": [
+                "MNCA/D9"
+              ]
             }
           ],
           "knowledge_check": [
@@ -377,6 +444,12 @@
               "title": "Lab 4 — Trigger a build, download and verify the artifacts"
             }
           ],
+          "outcomes": [
+            "explain how a push or pull request triggers the document build in document repositories;",
+            "find the build artifacts (HTML, PDF, XML) of a run;",
+            "read a validation error and fix the source that caused it;",
+            "understand the document collection and how a site is generated from `metanorma.yml`."
+          ],
           "source": "motc/author/module-4.adoc"
         },
         {
@@ -388,22 +461,26 @@
             {
               "id": "5.1",
               "title": "Release management on GitHub: tags, releases, and what \"publication\" means for standards documents",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             },
             {
               "id": "5.2",
               "title": "The metanorma-release workflow: inputs, version selection, gates",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "5.3",
               "title": "Versioning policy: editions, amendments, what never changes (anchors, identifiers)",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             },
             {
               "id": "5.4",
               "title": "Release verification: content assertions before publish",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -469,6 +546,12 @@
               "title": "Lab 5 — Execute a metanorma-release run on a training repo"
             }
           ],
+          "outcomes": [
+            "explain what a publication release is for a Metanorma document on GitHub;",
+            "run the metanorma-release workflow: inputs, version selection, gates;",
+            "apply the versioning policy: editions, amendments, and what never changes;",
+            "verify a release before publishing."
+          ],
           "source": "motc/author/module-5.adoc"
         },
         {
@@ -480,22 +563,34 @@
             {
               "id": "6.1",
               "title": "What Metanorma is (and is not)",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "6.2",
               "title": "Flavors and tastes: the customization map",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "6.3",
               "title": "The Metanorma CLI: compile, formats, output selection",
-              "minutes": 15
+              "minutes": 15,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             },
             {
               "id": "6.4",
               "title": "Where the toolchain fits: edit, build, review",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D1"
+              ]
             }
           ],
           "knowledge_check": [
@@ -561,6 +656,12 @@
               "title": "Lab 6 — Build the fixture document in all formats; open a PR"
             }
           ],
+          "outcomes": [
+            "say what Metanorma is and is not, and name its three layers;",
+            "choose a flavor for a document type and consume an organisation's taste;",
+            "compile a document with the Metanorma CLI;",
+            "recognise the anatomy of a document repository and the Git/GitHub moves around it."
+          ],
           "start": true,
           "source": "motc/author/module-6.adoc"
         },
@@ -573,22 +674,34 @@
             {
               "id": "7.1",
               "title": "The requirements model: requirements, permissions, recommendations",
-              "minutes": 25
+              "minutes": 25,
+              "capabilities": [
+                "MNCA/D5"
+              ]
             },
             {
               "id": "7.2",
               "title": "Syntax: subjects, directives, labels",
-              "minutes": 30
+              "minutes": 30,
+              "capabilities": [
+                "MNCA/D5"
+              ]
             },
             {
               "id": "7.3",
               "title": "Conformance classes and conformance targets",
-              "minutes": 20
+              "minutes": 20,
+              "capabilities": [
+                "MNCA/D5"
+              ]
             },
             {
               "id": "7.4",
               "title": "Cross-references and the machine-readable extraction",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D5"
+              ]
             }
           ],
           "knowledge_check": [
@@ -654,6 +767,12 @@
               "title": "Lab 7 — Encode the fixture requirements; verify the extraction"
             }
           ],
+          "outcomes": [
+            "encode requirements, permissions and recommendations as ModSpec models;",
+            "write subjects, directives and labels;",
+            "define conformance classes and conformance targets;",
+            "cross-reference requirements and verify the machine-readable extraction."
+          ],
           "source": "motc/author/module-7.adoc"
         },
         {
@@ -665,17 +784,26 @@
             {
               "id": "8.1",
               "title": "Data-to-text: generating content from YAML and JSON",
-              "minutes": 30
+              "minutes": 30,
+              "capabilities": [
+                "MNCA/D6"
+              ]
             },
             {
               "id": "8.2",
               "title": "The Liquid template: variables, filters, conditionals",
-              "minutes": 15
+              "minutes": 15,
+              "capabilities": [
+                "MNCA/D6"
+              ]
             },
             {
               "id": "8.3",
               "title": "Iteration and nested attribute patterns",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D6"
+              ]
             }
           ],
           "knowledge_check": [
@@ -741,6 +869,11 @@
               "title": "Lab 8 — Generate the fixture tables from YAML and JSON"
             }
           ],
+          "outcomes": [
+            "generate document content from YAML and JSON data with the data2text block;",
+            "use Liquid expressions — variables, filters, conditionals — in a data block;",
+            "iterate over arrays and reach nested attributes."
+          ],
           "source": "motc/author/module-8.adoc"
         },
         {
@@ -752,17 +885,26 @@
             {
               "id": "9.1",
               "title": "Language and script attributes, and localized labels",
-              "minutes": 20
+              "minutes": 20,
+              "capabilities": [
+                "MNCA/D7"
+              ]
             },
             {
               "id": "9.2",
               "title": "The bilingual column format",
-              "minutes": 20
+              "minutes": 20,
+              "capabilities": [
+                "MNCA/D7"
+              ]
             },
             {
               "id": "9.3",
               "title": "Locale formatting basics",
-              "minutes": 5
+              "minutes": 5,
+              "capabilities": [
+                "MNCA/D7"
+              ]
             }
           ],
           "knowledge_check": [
@@ -828,6 +970,11 @@
               "title": "Lab 9 — Produce the bilingual variant"
             }
           ],
+          "outcomes": [
+            "set language and script attributes and read localized labels;",
+            "build a bilingual document in the parallel-column format;",
+            "handle locale-specific formatting basics."
+          ],
           "source": "motc/author/module-9.adoc"
         },
         {
@@ -839,22 +986,34 @@
             {
               "id": "10.1",
               "title": "DOCX ingestion",
-              "minutes": 25
+              "minutes": 25,
+              "capabilities": [
+                "MNCA/D8"
+              ]
             },
             {
               "id": "10.2",
               "title": "The repair workflow: structure, styles to blocks, references",
-              "minutes": 30
+              "minutes": 30,
+              "capabilities": [
+                "MNCA/D8"
+              ]
             },
             {
               "id": "10.3",
               "title": "The conversion-decision report",
-              "minutes": 20
+              "minutes": 20,
+              "capabilities": [
+                "MNCA/D8"
+              ]
             },
             {
               "id": "10.4",
               "title": "Verification: build and comparison",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCA/D8"
+              ]
             }
           ],
           "knowledge_check": [
@@ -920,6 +1079,12 @@
               "title": "Lab 10 — Convert the messy fixture DOCX"
             }
           ],
+          "outcomes": [
+            "ingest a Word DOCX with Ceradoc (CoraDoc);",
+            "repair the converted source: structure, styles to blocks, references;",
+            "write the conversion-decision report;",
+            "verify the conversion by build and comparison."
+          ],
           "source": "motc/author/module-10.adoc"
         },
         {
@@ -931,17 +1096,20 @@
             {
               "id": "11.1",
               "title": "Walk the cram sheet",
-              "minutes": 20
+              "minutes": 20,
+              "capabilities": []
             },
             {
               "id": "11.2",
               "title": "Full mock: the 7 blueprint tasks under the clock",
-              "minutes": 60
+              "minutes": 60,
+              "capabilities": []
             },
             {
               "id": "11.3",
               "title": "Self-score against the rubric",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -1007,6 +1175,11 @@
               "title": "Lab 11 (capstone) — Full mock exam"
             }
           ],
+          "outcomes": [
+            "rehearse the whole MNCA blueprint from the cram sheet;",
+            "complete the 7 blueprint tasks under the clock in the lab environment;",
+            "self-score against the rubric."
+          ],
           "source": "motc/author/module-11.adoc"
         }
       ]
@@ -1024,12 +1197,14 @@
             {
               "id": "1.1",
               "title": "How the manual maps to Metanorma structure: clause hierarchy, document elements, mandatory elements",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "1.2",
               "title": "The flavor: what `:mn-document-class:` adds (labels, branding, document types)",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -1095,6 +1270,11 @@
               "title": "Lab 1 — Annotate a real PS against the manual's element checklist"
             }
           ],
+          "outcomes": [
+            "read the deliverable development manual as the editing contract for a Product Specification;",
+            "map the manual's document elements to Metanorma structure;",
+            "explain what the flavor adds to a document."
+          ],
           "source": "motc/editorial/module-1.adoc"
         },
         {
@@ -1106,22 +1286,26 @@
             {
               "id": "2.1",
               "title": "Clauses and levels: numbering conventions, anchors, and why document identities never renumber",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "2.2",
               "title": "Foreword, introduction, scope: editing the boilerplate safely",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "2.3",
               "title": "Notes, examples, admonitions: when each applies",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "2.4",
               "title": "Amendments and change marks: how revisions are expressed",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -1187,6 +1371,12 @@
               "title": "Lab 2 — Restructure a mis-leveled clause set with anchors intact"
             }
           ],
+          "outcomes": [
+            "structure clauses at the correct level with stable anchors;",
+            "edit foreword, introduction and scope boilerplate safely;",
+            "choose correctly between notes, examples and admonitions;",
+            "express amendments and change marks the way the manual requires."
+          ],
           "source": "motc/editorial/module-2.adoc"
         },
         {
@@ -1198,17 +1388,20 @@
             {
               "id": "3.1",
               "title": "Anatomy of a term entry: term, abbreviation, source, definition, examples",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "3.2",
               "title": "Term sources: citing other standards correctly",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             },
             {
               "id": "3.3",
               "title": "Adaptive text and nested terms: what the renderer does with what you write",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -1274,6 +1467,11 @@
               "title": "Lab 3 — Add a new term with a Relaton source; repair a broken source"
             }
           ],
+          "outcomes": [
+            "author a complete term entry: term, definition, source, examples;",
+            "cite term sources correctly;",
+            "understand what the renderer does with adaptive text and nested terms."
+          ],
           "source": "motc/editorial/module-3.adoc"
         },
         {
@@ -1285,17 +1483,20 @@
             {
               "id": "4.1",
               "title": "Anchors and xrefs: clause, table, figure, and external references",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "4.2",
               "title": "External citations: referencing S-100 family parts and other standards",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             },
             {
               "id": "4.3",
               "title": "The build as the xref validator: resolving \"unresolved reference\" errors",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -1361,6 +1562,11 @@
               "title": "Lab 4 — Fix the seeded broken-xref set in the working repo"
             }
           ],
+          "outcomes": [
+            "write and repair cross-references to clauses, tables, figures and external documents;",
+            "cite S-100 family parts and other standards correctly;",
+            "resolve \"unresolved reference\" errors from the build."
+          ],
           "source": "motc/editorial/module-4.adoc"
         },
         {
@@ -1372,17 +1578,20 @@
             {
               "id": "5.1",
               "title": "Table anatomy: headers, spanning, footnotes, styles that publications use",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             },
             {
               "id": "5.2",
               "title": "Figures: images, captions, numbering, placement",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             },
             {
               "id": "5.3",
               "title": "Data-driven tables (yaml2text) for repeating PS content",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -1448,6 +1657,11 @@
               "title": "Lab 5 — Author the seeded table set in the working repo"
             }
           ],
+          "outcomes": [
+            "author standard table shapes: headers, spanning, footnotes, cell styles;",
+            "place and caption figures correctly;",
+            "generate repeating tables from YAML with yaml2text."
+          ],
           "source": "motc/editorial/module-5.adoc"
         },
         {
@@ -1459,17 +1673,20 @@
             {
               "id": "6.1",
               "title": "The validation workflow: build log, warning classes, triage order",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             },
             {
               "id": "6.2",
               "title": "Common warning families in PS maintenance and their fixes",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "6.3",
               "title": "When to ask: escalating genuine flavor/tooling defects (issue pattern)",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -1535,6 +1752,11 @@
               "title": "Lab 6 — Clear all seeded warnings in the sabotaged working copy"
             }
           ],
+          "outcomes": [
+            "triage a build log: read warnings by class and priority;",
+            "fix the common warning families of Product Specification maintenance;",
+            "escalate a genuine flavor or tooling defect with an issue."
+          ],
           "source": "motc/editorial/module-6.adoc"
         },
         {
@@ -1546,17 +1768,20 @@
             {
               "id": "7.1",
               "title": "Branch → edit → build → PR → review: the full cycle on a real PS",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             },
             {
               "id": "7.2",
               "title": "Review etiquette: responding to editorial review comments",
-              "minutes": 7
+              "minutes": 7,
+              "capabilities": []
             },
             {
               "id": "7.3",
               "title": "Release-awareness: how your edit reaches the published edition",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -1622,6 +1847,11 @@
               "title": "Lab 7 (capstone) — Execute a complete change through a merged, reviewed PR"
             }
           ],
+          "outcomes": [
+            "run the full change cycle on a real Product Specification: branch → edit → build → PR → review → merge;",
+            "respond to editorial review comments;",
+            "understand how an edit reaches the published edition."
+          ],
           "source": "motc/editorial/module-7.adoc"
         }
       ]
@@ -1639,17 +1869,26 @@
             {
               "id": "1.1",
               "title": "The release lifecycle: compile → package → release → aggregate",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D1"
+              ]
             },
             {
               "id": "1.2",
               "title": "The `metanorma-release` CLI: package, release, aggregate",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D1"
+              ]
             },
             {
               "id": "1.3",
               "title": "The two config files: `metanorma.release.yml` and `metanorma.aggregate.yml`",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D1"
+              ]
             }
           ],
           "knowledge_check": [
@@ -1715,6 +1954,11 @@
               "title": "Lab 1 — Run the release lifecycle on a fixture repository"
             }
           ],
+          "outcomes": [
+            "explain the release lifecycle: compile → package → release → aggregate;",
+            "name the `metanorma-release` commands and the two config files;",
+            "run a release end to end on a fixture repository."
+          ],
           "source": "motc/publisher/module-1.adoc"
         },
         {
@@ -1726,17 +1970,26 @@
             {
               "id": "2.1",
               "title": "Channels and their labels",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D2"
+              ]
             },
             {
               "id": "2.2",
               "title": "Routing rules: slug pattern, stage, doctype",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D2"
+              ]
             },
             {
               "id": "2.3",
               "title": "Members-only channels and draft visibility",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D2"
+              ]
             }
           ],
           "knowledge_check": [
@@ -1802,6 +2055,11 @@
               "title": "Lab 2 — Write routing rules and apply channel governance"
             }
           ],
+          "outcomes": [
+            "explain channels and their labels;",
+            "write routing rules from slug pattern, stage and doctype;",
+            "apply members-only channels and draft visibility policy."
+          ],
           "source": "motc/publisher/module-2.adoc"
         },
         {
@@ -1813,17 +2071,26 @@
             {
               "id": "3.1",
               "title": "Identifiers in the bibliographic record",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": [
+                "MNCP/D3"
+              ]
             },
             {
               "id": "3.2",
               "title": "Slug strategies: default and the version strategy",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": [
+                "MNCP/D3"
+              ]
             },
             {
               "id": "3.3",
               "title": "Non-default publisher documents",
-              "minutes": 8
+              "minutes": 8,
+              "capabilities": [
+                "MNCP/D3"
+              ]
             }
           ],
           "knowledge_check": [
@@ -1889,6 +2156,11 @@
               "title": "Lab 3 — Configure slug strategies and verify the tag names"
             }
           ],
+          "outcomes": [
+            "explain how the document identifier reaches the release",
+            "configure slug strategies, including the version strategy",
+            "handle a non-default publisher document"
+          ],
           "source": "motc/publisher/module-3.adoc"
         },
         {
@@ -1900,17 +2172,26 @@
             {
               "id": "4.1",
               "title": "Stage-based routing: drafts to standards",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D4"
+              ]
             },
             {
               "id": "4.2",
               "title": "Errata, amendments and corrigenda releases",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D4"
+              ]
             },
             {
               "id": "4.3",
               "title": "Withdrawal and obsolescence",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D4"
+              ]
             }
           ],
           "knowledge_check": [
@@ -1976,6 +2257,11 @@
               "title": "Lab 4 — Process an errata release and a withdrawal"
             }
           ],
+          "outcomes": [
+            "route documents by stage",
+            "release errata and amendments",
+            "execute a withdrawal"
+          ],
           "source": "motc/publisher/module-4.adoc"
         },
         {
@@ -1987,12 +2273,18 @@
             {
               "id": "5.1",
               "title": "Adopting an external standard: embed, declared mode",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D5"
+              ]
             },
             {
               "id": "5.2",
               "title": "Cross-SDO co-publication",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D5"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2058,6 +2350,10 @@
               "title": "Lab 5 — Adopt an external standard into a collection"
             }
           ],
+          "outcomes": [
+            "adopt an external standard into a collection",
+            "publish a cross-SDO co-publication"
+          ],
           "source": "motc/publisher/module-5.adoc"
         },
         {
@@ -2069,12 +2365,18 @@
             {
               "id": "6.1",
               "title": "Collections and cross-links",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D6"
+              ]
             },
             {
               "id": "6.2",
               "title": "Aggregate discovery: organisations and topics",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D6"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2140,6 +2442,10 @@
               "title": "Lab 6 — Build a collection and configure discovery"
             }
           ],
+          "outcomes": [
+            "build a collection with cross-links between documents",
+            "configure aggregate discovery by organisation and topic"
+          ],
           "source": "motc/publisher/module-6.adoc"
         },
         {
@@ -2151,22 +2457,34 @@
             {
               "id": "7.1",
               "title": "The registry: index.json and the file tree",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D7"
+              ]
             },
             {
               "id": "7.2",
               "title": "Display categories",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D7"
+              ]
             },
             {
               "id": "7.3",
               "title": "File routing and output layout",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D7"
+              ]
             },
             {
               "id": "7.4",
               "title": "The schema validation gate",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D7"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2232,6 +2550,11 @@
               "title": "Lab 7 — Build a registry site with categories and pass the schema gate"
             }
           ],
+          "outcomes": [
+            "explain the registry file tree and index.json",
+            "define display categories",
+            "configure file routing and pass the schema gate"
+          ],
           "source": "motc/publisher/module-7.adoc"
         },
         {
@@ -2243,17 +2566,26 @@
             {
               "id": "8.1",
               "title": "The reusable release workflow: triggers, permissions, secrets",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D8"
+              ]
             },
             {
               "id": "8.2",
               "title": "The aggregate cache and incremental runs",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D8"
+              ]
             },
             {
               "id": "8.3",
               "title": "Proving the loop: push → release → registry → site",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCP/D8"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2319,6 +2651,11 @@
               "title": "Lab 8 — Wire the release workflow and prove the loop"
             }
           ],
+          "outcomes": [
+            "wire the reusable release workflow",
+            "explain the aggregate cache",
+            "prove the full push → release → registry → site loop"
+          ],
           "source": "motc/publisher/module-8.adoc"
         },
         {
@@ -2330,17 +2667,20 @@
             {
               "id": "9.1",
               "title": "The 8 exam tasks",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             },
             {
               "id": "9.2",
               "title": "The critical gates",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             },
             {
               "id": "9.3",
               "title": "Self-score against the rubric",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -2406,6 +2746,11 @@
               "title": "Lab 9 — Full MNCP mock exam"
             }
           ],
+          "outcomes": [
+            "rehearse the 8 MNCP exam tasks",
+            "explain the critical gates",
+            "self-score against the rubric"
+          ],
           "source": "motc/publisher/module-9.adoc"
         }
       ]
@@ -2423,22 +2768,34 @@
             {
               "id": "1.1",
               "title": "Model-driven documents: what generated from models means",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D1"
+              ]
             },
             {
               "id": "1.2",
               "title": "lutaml-model: the model layer",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D1"
+              ]
             },
             {
               "id": "1.3",
               "title": "LML: the modelling DSL",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D1"
+              ]
             },
             {
               "id": "1.4",
               "title": "Path queries with lutaml-path",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D1"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2504,6 +2861,11 @@
               "title": "Lab 1 — Query a model with LutaML"
             }
           ],
+          "outcomes": [
+            "explain what a model-driven document is",
+            "describe lutaml-model and LML",
+            "query a model with lutaml-path"
+          ],
           "source": "motc/model-driven/module-1.adoc"
         },
         {
@@ -2515,22 +2877,34 @@
             {
               "id": "2.1",
               "title": "Enterprise Architect and the native .qea format",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D2"
+              ]
             },
             {
               "id": "2.2",
               "title": "Parsing QEA/EAP with lutaml/ea",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D2"
+              ]
             },
             {
               "id": "2.3",
               "title": "XMI as legacy interop",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D2"
+              ]
             },
             {
               "id": "2.4",
               "title": "The lutaml-uml bridge",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D2"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2596,6 +2970,11 @@
               "title": "Lab 2 — Parse the EA fixture and generate a diagram"
             }
           ],
+          "outcomes": [
+            "parse an Enterprise Architect .qea model",
+            "explain the XMI legacy path",
+            "use the lutaml-uml bridge"
+          ],
           "source": "motc/model-driven/module-2.adoc"
         },
         {
@@ -2607,17 +2986,26 @@
             {
               "id": "3.1",
               "title": "EXPRESS: schemas and the data model",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D3"
+              ]
             },
             {
               "id": "3.2",
               "title": "Expressir: parsing and querying a schema",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D3"
+              ]
             },
             {
               "id": "3.3",
               "title": "From schema to document: definitions and tables",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D3"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2683,6 +3071,11 @@
               "title": "Lab 3 — Integrate the EXPRESS schema into the document"
             }
           ],
+          "outcomes": [
+            "explain EXPRESS schemas",
+            "query a schema with Expressir",
+            "generate definitions and tables from the schema"
+          ],
           "source": "motc/model-driven/module-3.adoc"
         },
         {
@@ -2694,17 +3087,26 @@
             {
               "id": "4.1",
               "title": "Glossarist concept sets",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D4"
+              ]
             },
             {
               "id": "4.2",
               "title": "Datasets and vocabularies",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D4"
+              ]
             },
             {
               "id": "4.3",
               "title": "Integrating a concept set into a document",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D4"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2770,6 +3172,11 @@
               "title": "Lab 4 — Integrate the Glossarist dataset"
             }
           ],
+          "outcomes": [
+            "explain Glossarist concept sets",
+            "work with datasets and vocabularies",
+            "integrate a concept set into a document"
+          ],
           "source": "motc/model-driven/module-4.adoc"
         },
         {
@@ -2781,22 +3188,34 @@
             {
               "id": "5.1",
               "title": "The plugin: blocks that generate content from a model",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D5"
+              ]
             },
             {
               "id": "5.2",
               "title": "Diagram generation",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D5"
+              ]
             },
             {
               "id": "5.3",
               "title": "Table generation",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D5"
+              ]
             },
             {
               "id": "5.4",
               "title": "Document integration patterns",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D5"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2862,6 +3281,11 @@
               "title": "Lab 5 — Generate diagrams and tables with the lutaml plugin"
             }
           ],
+          "outcomes": [
+            "use the lutaml plugin blocks",
+            "generate diagrams and tables from a model",
+            "apply the integration patterns"
+          ],
           "source": "motc/model-driven/module-5.adoc"
         },
         {
@@ -2873,17 +3297,26 @@
             {
               "id": "6.1",
               "title": "Regeneration: change the model and rebuild",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D6"
+              ]
             },
             {
               "id": "6.2",
               "title": "The regeneration delta",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D6"
+              ]
             },
             {
               "id": "6.3",
               "title": "Diff discipline and change management",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCM/D6"
+              ]
             }
           ],
           "knowledge_check": [
@@ -2949,6 +3382,11 @@
               "title": "Lab 6 — Mutate the model and verify the regeneration delta"
             }
           ],
+          "outcomes": [
+            "regenerate after a model change",
+            "explain the regeneration delta",
+            "keep a disciplined change record"
+          ],
           "source": "motc/model-driven/module-6.adoc"
         },
         {
@@ -2960,17 +3398,20 @@
             {
               "id": "7.1",
               "title": "The 6 exam tasks",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             },
             {
               "id": "7.2",
               "title": "The critical gates",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             },
             {
               "id": "7.3",
               "title": "Self-score against the rubric",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -3036,6 +3477,11 @@
               "title": "Lab 7 — Full MNCM mock exam"
             }
           ],
+          "outcomes": [
+            "rehearse the 6 MNCM exam tasks",
+            "explain the critical gates",
+            "self-score against the rubric"
+          ],
           "source": "motc/model-driven/module-7.adoc"
         }
       ]
@@ -3053,17 +3499,26 @@
             {
               "id": "1.1",
               "title": "The three tiers: flavor, taste, theme",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D1"
+              ]
             },
             {
               "id": "1.2",
               "title": "The boundary: no product code",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D1"
+              ]
             },
             {
               "id": "1.3",
               "title": "Decisioning a brief: taste vs theme vs escalate",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D1"
+              ]
             }
           ],
           "knowledge_check": [
@@ -3129,6 +3584,11 @@
               "title": "Lab 1 — Write the tier decision memo"
             }
           ],
+          "outcomes": [
+            "distinguish flavor, taste and theme",
+            "state the boundary of the extension surface",
+            "decision a brief across the tiers"
+          ],
           "source": "motc/developer/module-1.adoc"
         },
         {
@@ -3140,22 +3600,34 @@
             {
               "id": "2.1",
               "title": "TasteConfig: attributes and defaults",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D2"
+              ]
             },
             {
               "id": "2.2",
               "title": "Inheritance: base-flavor and base-taste chains",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D2"
+              ]
             },
             {
               "id": "2.3",
               "title": "Packaging the taste",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D2"
+              ]
             },
             {
               "id": "2.4",
               "title": "Testing the taste on the corpus",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D2"
+              ]
             }
           ],
           "knowledge_check": [
@@ -3221,6 +3693,11 @@
               "title": "Lab 2 — Implement a TasteConfig and test it on the corpus"
             }
           ],
+          "outcomes": [
+            "configure a TasteConfig",
+            "use base-flavor and base-taste inheritance",
+            "package and test a taste"
+          ],
           "source": "motc/developer/module-2.adoc"
         },
         {
@@ -3232,17 +3709,26 @@
             {
               "id": "3.1",
               "title": "The HTML theme layer",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D3"
+              ]
             },
             {
               "id": "3.2",
               "title": "Templates and components",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D3"
+              ]
             },
             {
               "id": "3.3",
               "title": "Rendering QA checklist",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D3"
+              ]
             }
           ],
           "knowledge_check": [
@@ -3308,6 +3794,11 @@
               "title": "Lab 3 — Implement the brand in the HTML theme layer"
             }
           ],
+          "outcomes": [
+            "implement the theme layer",
+            "customize templates and components",
+            "run the rendering QA checklist"
+          ],
           "source": "motc/developer/module-3.adoc"
         },
         {
@@ -3319,12 +3810,18 @@
             {
               "id": "4.1",
               "title": "Presentation assets: covers, notices",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D4"
+              ]
             },
             {
               "id": "4.2",
               "title": "i18n dictionaries",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D4"
+              ]
             }
           ],
           "knowledge_check": [
@@ -3390,6 +3887,10 @@
               "title": "Lab 4 — Add presentation assets and an i18n dictionary"
             }
           ],
+          "outcomes": [
+            "package presentation assets",
+            "write i18n dictionaries for a taste"
+          ],
           "source": "motc/developer/module-4.adoc"
         },
         {
@@ -3401,17 +3902,26 @@
             {
               "id": "5.1",
               "title": "Fontist manifests",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D5"
+              ]
             },
             {
               "id": "5.2",
               "title": "Licensing and embedding",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D5"
+              ]
             },
             {
               "id": "5.3",
               "title": "Verify the font in outputs",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D5"
+              ]
             }
           ],
           "knowledge_check": [
@@ -3477,6 +3987,11 @@
               "title": "Lab 5 — Declare a Fontist manifest and verify font embedding"
             }
           ],
+          "outcomes": [
+            "declare a Fontist manifest",
+            "account for font licensing",
+            "verify the font in the outputs"
+          ],
           "source": "motc/developer/module-5.adoc"
         },
         {
@@ -3488,17 +4003,26 @@
             {
               "id": "6.1",
               "title": "Versioning the taste",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D6"
+              ]
             },
             {
               "id": "6.2",
               "title": "Distribution and consuming-repo instructions",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D6"
+              ]
             },
             {
               "id": "6.3",
               "title": "Surviving a base-flavor upgrade",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": [
+                "MNCD/D6"
+              ]
             }
           ],
           "knowledge_check": [
@@ -3564,6 +4088,11 @@
               "title": "Lab 6 — Version the taste, distribute it, and survive a base upgrade"
             }
           ],
+          "outcomes": [
+            "version the taste package",
+            "distribute it with instructions",
+            "survive a base-flavor upgrade"
+          ],
           "source": "motc/developer/module-6.adoc"
         },
         {
@@ -3575,17 +4104,20 @@
             {
               "id": "7.1",
               "title": "The 6 exam tasks",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             },
             {
               "id": "7.2",
               "title": "The critical gates",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             },
             {
               "id": "7.3",
               "title": "Self-score against the rubric",
-              "minutes": 10
+              "minutes": 10,
+              "capabilities": []
             }
           ],
           "knowledge_check": [
@@ -3650,6 +4182,11 @@
               "id": "7",
               "title": "Lab 7 — Full MNCD mock exam"
             }
+          ],
+          "outcomes": [
+            "rehearse the 6 MNCD exam tasks",
+            "explain the critical gates",
+            "self-score against the rubric"
           ],
           "source": "motc/developer/module-7.adoc"
         }
