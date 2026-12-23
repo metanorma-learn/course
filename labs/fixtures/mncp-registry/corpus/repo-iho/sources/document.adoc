@@ -1,0 +1,18 @@
+= Calibration guidance for hydrographic instruments
+
+:series: S
+:docnumber: 900
+:edition: 1.0.0
+:stage: 60
+:doctype: report
+:language: en
+:mn-document-class: cc
+:copyright-year: 2026
+
+== Scope
+
+This report gives calibration guidance for hydrographic instruments.
+
+== Guidance
+
+Calibration shall be recorded for every instrument in the field.

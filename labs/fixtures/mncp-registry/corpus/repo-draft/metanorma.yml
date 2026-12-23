@@ -1,0 +1,5 @@
+metanorma:
+  collection:
+    name: NSI 102 (draft)
+    build:
+      - sources/document.adoc

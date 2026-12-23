@@ -1,0 +1,5 @@
+metanorma:
+  collection:
+    name: IHO S 900
+    build:
+      - sources/document.adoc

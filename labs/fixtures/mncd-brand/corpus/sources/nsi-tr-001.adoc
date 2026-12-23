@@ -1,0 +1,25 @@
+= Calibration intervals for field instruments
+
+:series: NSI TR
+:docnumber: 001
+:edition: 1.0
+:stage: 60
+:doctype: technical-report
+:language: en
+:mn-document-class: cc
+:copyright-year: 2026
+
+== Scope
+
+This technical report gives guidance on choosing calibration intervals for
+field instruments.
+
+== Introduction
+
+Calibration intervals balance the cost of verification against the risk of a
+drifted instrument.
+
+== Approach
+
+The report describes interval selection by history, by risk and by
+manufacturer guidance.

@@ -1,0 +1,5 @@
+metanorma:
+  collection:
+    name: Measurement model report
+    build:
+      - sources/document.adoc

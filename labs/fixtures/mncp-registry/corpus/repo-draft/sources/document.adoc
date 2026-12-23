@@ -1,0 +1,18 @@
+= Photometric measurement vocabulary
+
+:series: NSI
+:docnumber: 102
+:edition: 0.3
+:stage: 30
+:doctype: standard
+:language: en
+:mn-document-class: cc
+:copyright-year: 2026
+
+== Scope
+
+This draft standard defines the vocabulary of photometric measurement.
+
+== Terms
+
+The draft collects terms and definitions for review.

@@ -1,0 +1,7 @@
+metanorma:
+  collection:
+    name: Northbridge Standards Institute corpus
+    build:
+      - sources/nsi-100.adoc
+      - sources/nsi-tr-001.adoc
+      - sources/nsi-spec-010.adoc

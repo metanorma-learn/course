@@ -1,0 +1,36 @@
+= Measurement model report
+
+:series: NSI
+:docnumber: 900
+:edition: 1.0
+:stage: 60
+:doctype: report
+:language: en
+:mn-document-class: cc
+:copyright-year: 2026
+
+== Scope
+
+This report describes the Measurement model fixture.
+
+NOTE: The class diagram, the model tables, the EXPRESS definitions and the
+term entries are generated artifacts; do not hand-type them. This skeleton
+carries only the connecting structure and the section titles the generated
+content fills.
+
+== Model diagrams
+
+<!-- Generated: class diagram from the EA model (lutaml/ea). -->
+
+== Data dictionary
+
+<!-- Generated: model-derived tables for the classes and the enumeration. -->
+
+== EXPRESS definitions
+
+<!-- Generated: schema-derived definitions and tables (Expressir). -->
+
+[appendix]
+== Terms and definitions
+
+<!-- Generated: the term entries resolve from the Glossarist concept set. -->

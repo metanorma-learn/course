@@ -1,0 +1,6 @@
+---
+name: Measurement vocabulary
+description: Synthetic Glossarist concept set for the MNCM exam fixture
+subregisters:
+  eng: {}
+schema_version: '1'

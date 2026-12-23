@@ -1,0 +1,16 @@
+---
+termid: 'M-01'
+term: measurement
+eng:
+  terms:
+    - type: expression
+      designation: measurement
+      normative_status: preferred
+  definition:
+    - content: process of obtaining one or more quantity values relating to a physical quantity
+  language_code: eng
+  entry_status: valid
+  date_accepted: '2026-01-01T00:00:00+00:00'
+  dates:
+    - type: accepted
+      date: '2026-01-01T00:00:00+00:00'

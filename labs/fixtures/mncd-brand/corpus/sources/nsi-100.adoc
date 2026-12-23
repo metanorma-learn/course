@@ -1,0 +1,33 @@
+= Reference measurement procedures for field instruments
+
+:series: NSI
+:docnumber: 100
+:edition: 1.0
+:stage: 60
+:doctype: standard
+:language: en
+:mn-document-class: cc
+:copyright-year: 2026
+
+== Scope
+
+This standard specifies reference measurement procedures for field
+instruments used by Northbridge Standards Institute members.
+
+== Normative references
+
+The following documents are referred to in the text in such a way that some
+or all of their content constitutes requirements of this document.
+
+== Terms and definitions
+
+For the purposes of this document, the terms and definitions given in this
+clause apply.
+
+=== instrument
+
+device used to carry out a measurement
+
+== Requirements
+
+Field instruments shall be calibrated at intervals not exceeding twelve months.

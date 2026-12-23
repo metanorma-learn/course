@@ -1,0 +1,24 @@
+= Photometric measurement specification
+
+:series: NSI S
+:docnumber: 010
+:edition: 1.0
+:stage: 60
+:doctype: specification
+:language: en
+:mn-document-class: cc
+:copyright-year: 2026
+
+== Scope
+
+This specification defines the quantities and units used in photometric
+measurement.
+
+== Quantities
+
+The specification defines luminous flux, illuminance and luminance.
+
+== Conformance
+
+A measuring system conforms to this specification when it reports each
+quantity in the defined unit within the stated uncertainty.

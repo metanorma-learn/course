@@ -1,0 +1,16 @@
+---
+termid: 'M-02'
+term: instrument
+eng:
+  terms:
+    - type: expression
+      designation: instrument
+      normative_status: preferred
+  definition:
+    - content: device used to carry out a measurement
+  language_code: eng
+  entry_status: valid
+  date_accepted: '2026-01-01T00:00:00+00:00'
+  dates:
+    - type: accepted
+      date: '2026-01-01T00:00:00+00:00'

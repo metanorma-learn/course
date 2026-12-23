@@ -1,0 +1,74 @@
+= Northbridge Standards Institute — brand brief
+
+Synthetic brand brief for the MNCD exam fixture. Northbridge Standards
+Institute (NSI) is a fictional organisation.
+
+== Identity
+
+* Organisation: Northbridge Standards Institute (NSI)
+* Document series: NSI Standards, NSI Technical Reports, NSI Specifications
+* Wordmark text: "Northbridge Standards Institute"
+* Cover block: organisation name, series, document number, edition
+
+== Palette
+
+[cols="1,1,2"]
+|===
+|Token |Value |Use
+
+|`primary` |`#0F4C5C` |headings, rules, cover band
+|`primary-dark` |`#0A3540` |cover background
+|`accent` |`#E36414` |links, highlights, stage banners
+|`ink` |`#1B1F24` |body text
+|`paper` |`#FAF7F0` |page background
+|===
+
+== Typography
+
+* Headings: "Source Serif 4"
+* Body: "Source Sans 3"
+* Monospace: "Source Code Pro"
+
+The Fontist manifest must cover all three families with the weights the
+documents use (headings bold, body regular and bold), and the outputs must
+embed them.
+
+== Notices and copyright
+
+* Copyright block: "© 2026 Northbridge Standards Institute. All rights
+  reserved."
+* Preliminary/stage notice: documents below stage 60 carry "DRAFT — NOT FOR
+  PUBLICATION".
+* Stage 60 standards carry the NSI approval notice.
+
+== Bilingual labels
+
+English / French labels the taste must override in the bilingual documents:
+
+[cols="1,1"]
+|===
+|English |French
+
+|Clause |Article
+|Table |Tableau
+|Figure |Figure
+|Annex |Annexe
+|Bibliography |Bibliographie
+|===
+
+== Stage and doctype styling
+
+* Stage 60 standard: accent band on the cover.
+* Stage 30 draft: DRAFT notice and watermark styling.
+* Technical report and specification: their own cover labels.
+
+== Change request (Task 1 — decision memo)
+
+A programme manager asks for a *new clause structure* (a new mandatory
+"Conformity" part with its own number series and validation) to be delivered
+with the brand package.
+
+Write the decision memo: state the tier — a taste, a theme-only package, or
+escalate beyond the taste surface (upstream or product engagement) — and
+justify the decision against what a taste can change (configuration and
+assets only; no document structure or validation).
