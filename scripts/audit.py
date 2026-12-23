@@ -46,7 +46,7 @@ stats = []
 KNOWN_PRACTICE_GAPS = {("mnca", "D9"): "#59"}
 
 # The break-fix corpus is defective by design: its references are not checked.
-DEFECT_FIXTURES = ("labs/fixtures/mnca-broken",)
+DEFECT_FIXTURES = ("labs/fixtures/mnca-broken", "deliveries/cie/fixtures/cie-note-broken")
 
 KC_ITEMS = 5           # knowledge-check items per module
 KC_OPTIONS = 4         # options per knowledge-check item
