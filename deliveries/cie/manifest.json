@@ -1,0 +1,1282 @@
+{
+  "name": "CIE training programmes",
+  "version": "0.1",
+  "source": "metanorma-learn/course (deliveries/cie/)",
+  "flavour": "metanorma-cie",
+  "records": "docs/records.adoc",
+  "cohort_record_schema": "deliveries/cie/cohort-record.schema.json",
+  "fixtures": [
+    {
+      "id": "register",
+      "path": "deliveries/cie/fixtures/cie-register.yml",
+      "description": "Synthetic CIE Publication Register export (Programme 1)"
+    },
+    {
+      "id": "lead-database-extract",
+      "path": "deliveries/cie/fixtures/cie-lead-database-extract.csv",
+      "description": "Synthetic Excel lead-database extract reconciled in Programme 1 Module 3 (Lab 3)"
+    },
+    {
+      "id": "note",
+      "path": "deliveries/cie/fixtures/cie-note/sources/cie-tn-900-2025.adoc",
+      "description": "The CIE Technical Note the Programme 2 labs author"
+    },
+    {
+      "id": "note-broken",
+      "path": "deliveries/cie/fixtures/cie-note-broken/sources/cie-tn-900-2025.adoc",
+      "description": "The sabotaged note of Programme 2 Module 5 (Lab 5)"
+    }
+  ],
+  "programmes": [
+    {
+      "id": "cie/programme-1",
+      "number": 1,
+      "title": "CIE Programme 1 — CIE Publication Register and dissemination workflows in Conormis",
+      "length": "6 modules · 19 units · about 7 hours",
+      "source": "deliveries/cie/programme-1/outline.adoc",
+      "modules": [
+        {
+          "id": "cie/programme-1/1",
+          "number": 1,
+          "title": "The CIE Publication Register: the authoritative record",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "1.1",
+              "title": "What the CIE Publication Register is",
+              "minutes": 10
+            },
+            {
+              "id": "1.2",
+              "title": "The publication metadata model",
+              "minutes": 10
+            },
+            {
+              "id": "1.3",
+              "title": "Identifiers: Publication ID, PubID CIE, DOI, ISBN",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is the CIE Publication Register?",
+              "options": [
+                "the authoritative structured record of every CIE publication",
+                "a PDF archive",
+                "a spreadsheet to edit",
+                "a website template"
+              ],
+              "answer": "A",
+              "explanation": "The register is the authoritative record — one record per Publication ID."
+            },
+            {
+              "question": "How many records does the register have per publication?",
+              "options": [
+                "one per Publication ID",
+                "one per language",
+                "one per format",
+                "one per author"
+              ],
+              "answer": "A",
+              "explanation": "One record per Publication ID."
+            },
+            {
+              "question": "Which identifier is the register's record key?",
+              "options": [
+                "Publication ID",
+                "DOI",
+                "ISBN",
+                "ONIX"
+              ],
+              "answer": "A",
+              "explanation": "The Publication ID is the register's record key."
+            },
+            {
+              "question": "Which identifiers can a publication carry?",
+              "options": [
+                "Publication ID, PubID CIE, DOI, ISBN",
+                "only the title",
+                "only the filename",
+                "the color"
+              ],
+              "answer": "A",
+              "explanation": "Publication ID, PubID CIE, DOI and ISBN each serve a purpose."
+            },
+            {
+              "question": "What is the metadata model for?",
+              "options": [
+                "the contract between the register and every export",
+                "a page layout",
+                "a font list",
+                "an invoice"
+              ],
+              "answer": "A",
+              "explanation": "The metadata model defines fields and their rules for all exports."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "1",
+              "title": "Lab 1 — Read a register record and its identifiers"
+            }
+          ],
+          "declared_lab": "Lab 1",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 1",
+          "source": "deliveries/cie/programme-1/module-1.adoc"
+        },
+        {
+          "id": "cie/programme-1/2",
+          "number": 2,
+          "title": "Register operations: validation, version history, exports, audit",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "2.1",
+              "title": "The staff editing workflow",
+              "minutes": 10
+            },
+            {
+              "id": "2.2",
+              "title": "Validation rules",
+              "minutes": 10
+            },
+            {
+              "id": "2.3",
+              "title": "Version history, exports and the audit trail",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does the register staff interface support?",
+              "options": [
+                "create, edit, validate, filter, export",
+                "only reading",
+                "only deletion",
+                "only printing"
+              ],
+              "answer": "A",
+              "explanation": "The interface covers record create/edit/validation/exports."
+            },
+            {
+              "question": "What is the audit trail?",
+              "options": [
+                "a record of every change, who and when",
+                "a PDF",
+                "a font",
+                "a schedule"
+              ],
+              "answer": "A",
+              "explanation": "The audit trail records each change with actor and time."
+            },
+            {
+              "question": "What does a validation report name?",
+              "options": [
+                "the field and the rule",
+                "the reviewer",
+                "the price",
+                "the font size"
+              ],
+              "answer": "A",
+              "explanation": "The report names the field and the rule violated."
+            },
+            {
+              "question": "What does the register keep per record?",
+              "options": [
+                "version history",
+                "the reviewers",
+                "the invoice",
+                "the font"
+              ],
+              "answer": "A",
+              "explanation": "Every record has version history."
+            },
+            {
+              "question": "Why does the audit trail matter for exports?",
+              "options": [
+                "a dataset can be traced to the record state it came from",
+                "it makes exports smaller",
+                "it sets the DOI",
+                "it signs the DOI"
+              ],
+              "answer": "A",
+              "explanation": "Traceability from export to record state."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "2",
+              "title": "Lab 2 — Work a register record through validation and history"
+            }
+          ],
+          "declared_lab": "Lab 2",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 2",
+          "source": "deliveries/cie/programme-1/module-2.adoc"
+        },
+        {
+          "id": "cie/programme-1/3",
+          "number": 3,
+          "title": "Migration and reconciliation: the Excel lead database",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "3.1",
+              "title": "Receiving the Excel lead database",
+              "minutes": 10
+            },
+            {
+              "id": "3.2",
+              "title": "Importing one record per Publication ID with provenance",
+              "minutes": 10
+            },
+            {
+              "id": "3.3",
+              "title": "Duplicates, conflicts and gaps — decisions recorded",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What becomes of the Excel lead database after migration?",
+              "options": [
+                "an export; the register replaces it",
+                "the source of truth",
+                "deleted",
+                "unchanged forever"
+              ],
+              "answer": "A",
+              "explanation": "The register replaces the workbook; the workbook becomes an export."
+            },
+            {
+              "question": "What does an imported record carry besides its data?",
+              "options": [
+                "provenance — the workbook row it came from",
+                "a font",
+                "a colour",
+                "a price"
+              ],
+              "answer": "A",
+              "explanation": "Provenance ties the record to the source row."
+            },
+            {
+              "question": "What does the import do with a row that has no Publication ID?",
+              "options": [
+                "reports it, does not silently drop it",
+                "drops it",
+                "deletes the workbook",
+                "ignores the register"
+              ],
+              "answer": "A",
+              "explanation": "Unresolved rows are reported."
+            },
+            {
+              "question": "What happens to duplicates and conflicts?",
+              "options": [
+                "each is decided and the decision recorded",
+                "ignored",
+                "deleted without record",
+                "duplicated again"
+              ],
+              "answer": "A",
+              "explanation": "Decide and record the decision in the reconciliation report."
+            },
+            {
+              "question": "What is the reconciliation report?",
+              "options": [
+                "the record of the migration decisions and exceptions",
+                "a PDF style",
+                "a CI workflow",
+                "a font license"
+              ],
+              "answer": "A",
+              "explanation": "It records decisions, exceptions and gaps."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "3",
+              "title": "Lab 3 — Reconcile a lead-database extract"
+            }
+          ],
+          "declared_lab": "Lab 3",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 3",
+          "source": "deliveries/cie/programme-1/module-3.adoc"
+        },
+        {
+          "id": "cie/programme-1/4",
+          "number": 4,
+          "title": "Dissemination: catalogue, Crossref, Google Scholar/Books, Relaton, open data",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "4.1",
+              "title": "The catalogue and public search",
+              "minutes": 10
+            },
+            {
+              "id": "4.2",
+              "title": "Crossref DOI and Google Scholar/Books metadata",
+              "minutes": 10
+            },
+            {
+              "id": "4.3",
+              "title": "Relaton and citation exports",
+              "minutes": 10
+            },
+            {
+              "id": "4.4",
+              "title": "Open data and the first public dataset",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Where does the public catalogue page get its content?",
+              "options": [
+                "from the register record",
+                "typed by hand per page",
+                "from a PDF",
+                "from a font"
+              ],
+              "answer": "A",
+              "explanation": "The catalogue page is driven by the register record."
+            },
+            {
+              "question": "What does a Crossref deposit provide?",
+              "options": [
+                "the metadata that makes the DOI resolve",
+                "a font",
+                "the page layout",
+                "the price"
+              ],
+              "answer": "A",
+              "explanation": "The Crossref deposit carries the metadata for DOI resolution."
+            },
+            {
+              "question": "What format is the Google Scholar/Books metadata?",
+              "options": [
+                "schema.org JSON-LD",
+                "CSV",
+                "PDF",
+                "XML only"
+              ],
+              "answer": "A",
+              "explanation": "Scholar/Books metadata is schema.org JSON-LD."
+            },
+            {
+              "question": "Which citation model is used for exports?",
+              "options": [
+                "Relaton",
+                "CalConnect",
+                "ONIX",
+                "Fontist"
+              ],
+              "answer": "A",
+              "explanation": "Relaton is the citation model behind exports."
+            },
+            {
+              "question": "What is the first public dataset derived from?",
+              "options": [
+                "the register",
+                "the website HTML",
+                "a spreadsheet file",
+                "an email"
+              ],
+              "answer": "A",
+              "explanation": "The first public dataset is generated from the register."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "4",
+              "title": "Lab 4 — Generate the dissemination artifacts from the register"
+            }
+          ],
+          "declared_lab": "Lab 4",
+          "declared_units": 4,
+          "declared_knowledge_check": "KC 4",
+          "source": "deliveries/cie/programme-1/module-4.adoc"
+        },
+        {
+          "id": "cie/programme-1/5",
+          "number": 5,
+          "title": "Book trade and licensing: ONIX, ISBN, distributors, collective licensing",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "5.1",
+              "title": "ONIX 3.0 and ISBN",
+              "minutes": 10
+            },
+            {
+              "id": "5.2",
+              "title": "Distributor metadata and price feeds",
+              "minutes": 10
+            },
+            {
+              "id": "5.3",
+              "title": "Collective licensing exports",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What is ONIX 3.0?",
+              "options": [
+                "a book-trade metadata format",
+                "a font",
+                "a DOI",
+                "a website theme"
+              ],
+              "answer": "A",
+              "explanation": "ONIX 3.0 is the book-trade metadata format."
+            },
+            {
+              "question": "What does the ISBN identify?",
+              "options": [
+                "the book-trade edition",
+                "the register record",
+                "the DOI",
+                "the URL"
+              ],
+              "answer": "A",
+              "explanation": "ISBN identifies the book-trade edition."
+            },
+            {
+              "question": "Where does ONIX export data come from?",
+              "options": [
+                "the register record",
+                "a separate spreadsheet",
+                "the PDF",
+                "a font manifest"
+              ],
+              "answer": "A",
+              "explanation": "ONIX data is generated from the register record."
+            },
+            {
+              "question": "What happens when a price changes?",
+              "options": [
+                "the record changes and the feed follows",
+                "the feed is edited by hand",
+                "nothing",
+                "the book is deleted"
+              ],
+              "answer": "A",
+              "explanation": "Price is a register field; the feed is its export."
+            },
+            {
+              "question": "What feeds the collective licensing export?",
+              "options": [
+                "the licence metadata in the register",
+                "the page layout",
+                "the font",
+                "the citations"
+              ],
+              "answer": "A",
+              "explanation": "Licence metadata feeds the collective licensing export."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "5",
+              "title": "Lab 5 — Produce book-trade and licensing exports"
+            }
+          ],
+          "declared_lab": "Lab 5",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 5",
+          "source": "deliveries/cie/programme-1/module-5.adoc"
+        },
+        {
+          "id": "cie/programme-1/6",
+          "number": 6,
+          "title": "Website integration and publication actions",
+          "duration_min": 60,
+          "units": [
+            {
+              "id": "6.1",
+              "title": "Website integration",
+              "minutes": 10
+            },
+            {
+              "id": "6.2",
+              "title": "Publication actions and their records",
+              "minutes": 10
+            },
+            {
+              "id": "6.3",
+              "title": "End-to-end: a publication action from the register to the website",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "How does the CIE website get its data?",
+              "options": [
+                "from the register exports",
+                "from a separate copy",
+                "from a spreadsheet",
+                "from the PDFs"
+              ],
+              "answer": "A",
+              "explanation": "The site reads the register's exports."
+            },
+            {
+              "question": "What is a publication action?",
+              "options": [
+                "a recorded operation on a publication, linked to its register record",
+                "a font change",
+                "a page layout",
+                "an invoice"
+              ],
+              "answer": "A",
+              "explanation": "A publication action records what was done, to which publication, when."
+            },
+            {
+              "question": "What does a publication action record?",
+              "options": [
+                "what, which publication, when",
+                "the font",
+                "the colour",
+                "the invoice"
+              ],
+              "answer": "A",
+              "explanation": "The action's record names the action, the publication and time."
+            },
+            {
+              "question": "What does the end-to-end flow test?",
+              "options": [
+                "register change → action → exports → website",
+                "the font",
+                "the invoice",
+                "the exam"
+              ],
+              "answer": "A",
+              "explanation": "The end-to-end flow is the register-to-website chain."
+            },
+            {
+              "question": "Where is the publication action linked?",
+              "options": [
+                "to the register record",
+                "to a font",
+                "to the exam",
+                "to the invoice"
+              ],
+              "answer": "A",
+              "explanation": "Actions link to the register record."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "6",
+              "title": "Lab 6 — Run a publication action end-to-end to the website"
+            }
+          ],
+          "declared_lab": "Lab 6",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 6",
+          "source": "deliveries/cie/programme-1/module-6.adoc"
+        }
+      ],
+      "totals": {
+        "modules": 6,
+        "units": 19,
+        "knowledge_check_items": 30,
+        "labs": 6,
+        "duration_min": 435
+      },
+      "outline": {
+        "modules": [
+          {
+            "number": 1,
+            "title": "The CIE Publication Register: the authoritative record",
+            "duration": "60 min",
+            "units": 3,
+            "lab": "Lab 1",
+            "knowledge_check": 1
+          },
+          {
+            "number": 2,
+            "title": "Register operations: validation, version history, exports, audit",
+            "duration": "75 min",
+            "units": 3,
+            "lab": "Lab 2",
+            "knowledge_check": 2
+          },
+          {
+            "number": 3,
+            "title": "Migration and reconciliation: the Excel lead database",
+            "duration": "75 min",
+            "units": 3,
+            "lab": "Lab 3",
+            "knowledge_check": 3
+          },
+          {
+            "number": 4,
+            "title": "Dissemination: catalogue, Crossref, Google Scholar/Books, Relaton, open data",
+            "duration": "90 min",
+            "units": 4,
+            "lab": "Lab 4",
+            "knowledge_check": 4
+          },
+          {
+            "number": 5,
+            "title": "Book trade and licensing: ONIX, ISBN, distributors, collective licensing",
+            "duration": "75 min",
+            "units": 3,
+            "lab": "Lab 5",
+            "knowledge_check": 5
+          },
+          {
+            "number": 6,
+            "title": "Website integration and publication actions",
+            "duration": "60 min",
+            "units": 3,
+            "lab": "Lab 6",
+            "knowledge_check": 6
+          }
+        ],
+        "total": {
+          "duration": "~7 h",
+          "units": 19,
+          "labs": 6,
+          "knowledge_checks": 6
+        }
+      }
+    },
+    {
+      "id": "cie/programme-2",
+      "number": 2,
+      "title": "CIE Programme 2 — CIE Metanorma authoring and editorial workflows",
+      "length": "6 modules · 19 units · about 8 hours",
+      "source": "deliveries/cie/programme-2/outline.adoc",
+      "modules": [
+        {
+          "id": "cie/programme-2/1",
+          "number": 1,
+          "title": "Metanorma and the CIE flavour",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "1.1",
+              "title": "What Metanorma is, and the CIE flavour",
+              "minutes": 10
+            },
+            {
+              "id": "1.2",
+              "title": "Installing the toolchain and compiling a CIE document",
+              "minutes": 10
+            },
+            {
+              "id": "1.3",
+              "title": "The CIE sample repository: mn-samples-cie",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which header attribute selects the CIE flavour?",
+              "options": [
+                ":mn-document-class: cie",
+                ":doctype: cie",
+                ":language: cie",
+                ":series: CIE"
+              ],
+              "answer": "A",
+              "explanation": "`:mn-document-class: cie` selects the CIE flavour."
+            },
+            {
+              "question": "Which command compiles a CIE document to HTML and PDF?",
+              "options": [
+                "metanorma compile -t cie -x html,pdf doc.adoc",
+                "metanorma build doc.adoc",
+                "metanorma doc adoc",
+                "metanorma pdf doc.adoc"
+              ],
+              "answer": "A",
+              "explanation": "`compile` with `-t cie` and `-x html,pdf`."
+            },
+            {
+              "question": "What does the CIE flavour add to the ISO structure?",
+              "options": [
+                "CIE document types, identifiers, EN/FR/DE labels and branding",
+                "a different markup language",
+                "a database",
+                "a registry"
+              ],
+              "answer": "A",
+              "explanation": "The CIE flavour adds CIE types, identifiers, languages and branding."
+            },
+            {
+              "question": "What is mn-samples-cie?",
+              "options": [
+                "the CIE sample corpus: five CIE Technical Notes in Metanorma",
+                "a font package",
+                "a register",
+                "an exam"
+              ],
+              "answer": "A",
+              "explanation": "It holds five CIE Technical Note transcriptions."
+            },
+            {
+              "question": "Where are the sampling decisions recorded?",
+              "options": [
+                "in TRANSCRIPTION-NOTES.adoc",
+                "in the PDF only",
+                "in an email",
+                "in the exam"
+              ],
+              "answer": "A",
+              "explanation": "The transcription notes record the decisions."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "1",
+              "title": "Lab 1 — Compile a CIE sample document"
+            }
+          ],
+          "declared_lab": "Lab 1",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 1",
+          "source": "deliveries/cie/programme-2/module-1.adoc"
+        },
+        {
+          "id": "cie/programme-2/2",
+          "number": 2,
+          "title": "The CIE document model: document types and identifiers",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "2.1",
+              "title": "Document types: technical note, report, standard, position statement, proceedings",
+              "minutes": 10
+            },
+            {
+              "id": "2.2",
+              "title": "The CIE identifier from doctype, docnumber and year",
+              "minutes": 10
+            },
+            {
+              "id": "2.3",
+              "title": "Co-publication with ISO and IEC",
+              "minutes": 10
+            },
+            {
+              "id": "2.4",
+              "title": "Languages: en, fr, de and the language code",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which `:doctype:` gives `CIE TN 001:2014`?",
+              "options": [
+                "technical-note",
+                "technical-report",
+                "international-standard",
+                "proceedings"
+              ],
+              "answer": "A",
+              "explanation": "`technical-note` produces the CIE TN nnn:yyyy identifier."
+            },
+            {
+              "question": "Which attribute adds the part to an identifier?",
+              "options": [
+                ":partnumber:",
+                ":edition:",
+                ":isbn:",
+                ":doi:"
+              ],
+              "answer": "A",
+              "explanation": "`:partnumber:` adds the part, e.g. CIE S 014-1/E:2019."
+            },
+            {
+              "question": "Which attribute makes a CIE-led joint identifier with ISO?",
+              "options": [
+                ":copublisher: ISO",
+                ":iso-reference:",
+                ":docidentifier-additional:",
+                ":doctype:"
+              ],
+              "answer": "A",
+              "explanation": "`:copublisher: ISO` produces the CIE-led joint identifier."
+            },
+            {
+              "question": "What does `:iso-reference:` produce?",
+              "options": [
+                "the identical-to-ISO identifier",
+                "a font",
+                "a colour",
+                "a price"
+              ],
+              "answer": "A",
+              "explanation": "`:iso-reference:` produces the identical-to-ISO identifier."
+            },
+            {
+              "question": "Which languages are the CIE official languages for standards?",
+              "options": [
+                "English, French, German",
+                "English only",
+                "English and Spanish",
+                "all languages"
+              ],
+              "answer": "A",
+              "explanation": "EN, FR, DE — the flavour ships labels for all three."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "2",
+              "title": "Lab 2 — Author the header and identifiers of a CIE note"
+            }
+          ],
+          "declared_lab": "Lab 2",
+          "declared_units": 4,
+          "declared_knowledge_check": "KC 2",
+          "source": "deliveries/cie/programme-2/module-2.adoc"
+        },
+        {
+          "id": "cie/programme-2/3",
+          "number": 3,
+          "title": "Clause structure, terms and definitions, cross-references",
+          "duration_min": 90,
+          "units": [
+            {
+              "id": "3.1",
+              "title": "Clauses and levels",
+              "minutes": 10
+            },
+            {
+              "id": "3.2",
+              "title": "Anchors and cross-references",
+              "minutes": 10
+            },
+            {
+              "id": "3.3",
+              "title": "Terms and definitions",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What does `==` mark?",
+              "options": [
+                "a clause",
+                "a table",
+                "a footnote",
+                "a font"
+              ],
+              "answer": "A",
+              "explanation": "`==` is a clause heading; numbering is generated."
+            },
+            {
+              "question": "How do you cross-reference a clause with anchor sec-depth?",
+              "options": [
+                "<<sec-depth>>",
+                "see 3.1",
+                "link:sec-depth[]",
+                "#sec-depth#"
+              ],
+              "answer": "A",
+              "explanation": "`<<anchor>>` is the cross-reference."
+            },
+            {
+              "question": "What does a term entry need?",
+              "options": [
+                "term, definition and source",
+                "only the term",
+                "only the source",
+                "a colour"
+              ],
+              "answer": "A",
+              "explanation": "Term, definition and source are separate elements."
+            },
+            {
+              "question": "Why not type clause numbers in references?",
+              "options": [
+                "they go stale; anchors follow identity",
+                "it is slower",
+                "it is hard to type",
+                "numbers are banned"
+              ],
+              "answer": "A",
+              "explanation": "Use anchors; numbers move with structure."
+            },
+            {
+              "question": "Who numbers terms entries and builds the glossary?",
+              "options": [
+                "the renderer",
+                "the author",
+                "the reviewer",
+                "the font"
+              ],
+              "answer": "A",
+              "explanation": "The renderer numbers entries and builds the glossary."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "3",
+              "title": "Lab 3 — Author clauses, terms and xrefs in a CIE note"
+            }
+          ],
+          "declared_lab": "Lab 3",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 3",
+          "source": "deliveries/cie/programme-2/module-3.adoc"
+        },
+        {
+          "id": "cie/programme-2/4",
+          "number": 4,
+          "title": "Tables, figures and formulas",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "4.1",
+              "title": "Tables: headers, spanning, footnotes",
+              "minutes": 10
+            },
+            {
+              "id": "4.2",
+              "title": "Figures: images, captions, numbering",
+              "minutes": 10
+            },
+            {
+              "id": "4.3",
+              "title": "Formulas and symbols",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which cell separator marks a header cell?",
+              "options": [
+                "h|",
+                "|",
+                "a|",
+                "d|"
+              ],
+              "answer": "A",
+              "explanation": "`h|` marks a header cell."
+            },
+            {
+              "question": "What does `.2+` before a cell do?",
+              "options": [
+                "spans the cell down two rows",
+                "spans two columns",
+                "sets width 2",
+                "bolds the text"
+              ],
+              "answer": "A",
+              "explanation": "The `.2+` row span spans two rows."
+            },
+            {
+              "question": "Where does a figure's number come from?",
+              "options": [
+                "its caption",
+                "the file name",
+                "the anchor",
+                "the author"
+              ],
+              "answer": "A",
+              "explanation": "The caption gives the figure number."
+            },
+            {
+              "question": "How is an inline formula written?",
+              "options": [
+                "stem:[…]",
+                "*…*",
+                "`…`",
+                "{…}"
+              ],
+              "answer": "A",
+              "explanation": "Inline math uses the `stem:[…]` macro."
+            },
+            {
+              "question": "What does every table need?",
+              "options": [
+                "an anchor and a caption",
+                "only a caption",
+                "nothing",
+                "a font"
+              ],
+              "answer": "A",
+              "explanation": "Anchor and caption; the number is generated."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "4",
+              "title": "Lab 4 — Add a table, a figure and a formula to a CIE note"
+            }
+          ],
+          "declared_lab": "Lab 4",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 4",
+          "source": "deliveries/cie/programme-2/module-4.adoc"
+        },
+        {
+          "id": "cie/programme-2/5",
+          "number": 5,
+          "title": "Validation warnings, comments and dispositions",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "5.1",
+              "title": "Reading the validation report and fixing warnings",
+              "minutes": 10
+            },
+            {
+              "id": "5.2",
+              "title": "Reviewer comments and TODOs",
+              "minutes": 10
+            },
+            {
+              "id": "5.3",
+              "title": "Dispositions: answering review comments",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "What do you fix first in a validation report?",
+              "options": [
+                "errors, then the largest warning class",
+                "only style warnings",
+                "the first warning you see",
+                "nothing"
+              ],
+              "answer": "A",
+              "explanation": "Errors first, then the largest warning class."
+            },
+            {
+              "question": "Where should a validation fix go?",
+              "options": [
+                "the source",
+                "the output",
+                "the PDF",
+                "the email"
+              ],
+              "answer": "A",
+              "explanation": "Fix the source, rebuild."
+            },
+            {
+              "question": "How is a reviewer comment marked in AsciiDoc?",
+              "options": [
+                "a reviewer-attribute block with a **** delimited comment",
+                "a footnote",
+                "a table",
+                "a font"
+              ],
+              "answer": "A",
+              "explanation": "The comment block names the reviewer and spans anchors."
+            },
+            {
+              "question": "What is a disposition?",
+              "options": [
+                "the recorded answer to a comment",
+                "a font",
+                "a colour",
+                "a release"
+              ],
+              "answer": "A",
+              "explanation": "A disposition answers a comment: accepted, rejected or deferred."
+            },
+            {
+              "question": "What does a `TODO` become?",
+              "options": [
+                "a reviewer note",
+                "a table",
+                "a font",
+                "an identifier"
+              ],
+              "answer": "A",
+              "explanation": "Metanorma treats TODO as an admonition label — a reviewer note."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "5",
+              "title": "Lab 5 — Fix a warning set and disposition a comment"
+            }
+          ],
+          "declared_lab": "Lab 5",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 5",
+          "source": "deliveries/cie/programme-2/module-5.adoc"
+        },
+        {
+          "id": "cie/programme-2/6",
+          "number": 6,
+          "title": "HTML/PDF generation and the sample exercise",
+          "duration_min": 75,
+          "units": [
+            {
+              "id": "6.1",
+              "title": "Generating HTML and PDF for a CIE document",
+              "minutes": 10
+            },
+            {
+              "id": "6.2",
+              "title": "The CIE HTML theme and PDF template",
+              "minutes": 10
+            },
+            {
+              "id": "6.3",
+              "title": "The capstone: transcribe and build a CIE note from the samples",
+              "minutes": 10
+            }
+          ],
+          "knowledge_check": [
+            {
+              "question": "Which command generates the CIE HTML and PDF?",
+              "options": [
+                "metanorma compile -t cie -x html,pdf file.adoc",
+                "metanorma build",
+                "metanorma pdf file.adoc",
+                "metanorma html file.adoc"
+              ],
+              "answer": "A",
+              "explanation": "Compile with the cie flavour and the output extensions."
+            },
+            {
+              "question": "What does the CIE HTML theme provide?",
+              "options": [
+                "the CIE logo, cover layout and palette",
+                "the document content",
+                "the identifiers",
+                "the fonts only"
+              ],
+              "answer": "A",
+              "explanation": "The `themes/cie` theme supplies the CIE branding."
+            },
+            {
+              "question": "What does the PDF engine apply for CIE?",
+              "options": [
+                "the CIE stylesheet over the ISO structure",
+                "nothing",
+                "a font only",
+                "the HTML theme"
+              ],
+              "answer": "A",
+              "explanation": "CIE applies the CIE XSL over the ISO international-standard style."
+            },
+            {
+              "question": "What is the capstone exercise?",
+              "options": [
+                "transcribe and build one CIE note from the samples",
+                "write a font",
+                "run a registry",
+                "send an email"
+              ],
+              "answer": "A",
+              "explanation": "Read, compile, compare, correct — one sample note."
+            },
+            {
+              "question": "What do you do when the output differs from the published note?",
+              "options": [
+                "correct the source and record a transcription note",
+                "ignore it",
+                "edit the PDF",
+                "delete the note"
+              ],
+              "answer": "A",
+              "explanation": "Correct the source and record the decision."
+            }
+          ],
+          "knowledge_check_count": 5,
+          "labs": [
+            {
+              "id": "6",
+              "title": "Lab 6 — Compile a CIE sample end-to-end and compare"
+            }
+          ],
+          "declared_lab": "Lab 6",
+          "declared_units": 3,
+          "declared_knowledge_check": "KC 6",
+          "source": "deliveries/cie/programme-2/module-6.adoc"
+        }
+      ],
+      "totals": {
+        "modules": 6,
+        "units": 19,
+        "knowledge_check_items": 30,
+        "labs": 6,
+        "duration_min": 480
+      },
+      "outline": {
+        "modules": [
+          {
+            "number": 1,
+            "title": "Metanorma and the CIE flavour",
+            "duration": "75 min",
+            "units": 3,
+            "lab": "Lab 1",
+            "knowledge_check": 1
+          },
+          {
+            "number": 2,
+            "title": "The CIE document model: document types and identifiers",
+            "duration": "90 min",
+            "units": 4,
+            "lab": "Lab 2",
+            "knowledge_check": 2
+          },
+          {
+            "number": 3,
+            "title": "Clause structure, terms and definitions, cross-references",
+            "duration": "90 min",
+            "units": 3,
+            "lab": "Lab 3",
+            "knowledge_check": 3
+          },
+          {
+            "number": 4,
+            "title": "Tables, figures and formulas",
+            "duration": "75 min",
+            "units": 3,
+            "lab": "Lab 4",
+            "knowledge_check": 4
+          },
+          {
+            "number": 5,
+            "title": "Validation warnings, comments and dispositions",
+            "duration": "75 min",
+            "units": 3,
+            "lab": "Lab 5",
+            "knowledge_check": 5
+          },
+          {
+            "number": 6,
+            "title": "HTML/PDF generation and the sample exercise",
+            "duration": "75 min",
+            "units": 3,
+            "lab": "Lab 6",
+            "knowledge_check": 6
+          }
+        ],
+        "total": {
+          "duration": "~8 h",
+          "units": 19,
+          "labs": 6,
+          "knowledge_checks": 6
+        }
+      }
+    }
+  ]
+}
