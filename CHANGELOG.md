@@ -33,6 +33,9 @@ All notable changes to the metanorma-learn/course repository.
   versioning, governance, records and FAQ docs.
 - Scripts: `build-manifest.mjs`, `build-answer-key.mjs`, `audit.py`,
   `verify-credential.py`; CI audit gate.
+- Docs: unit labels read "Lesson — N min" (no video, caption or transcript
+  asset exists yet), and the architecture and records docs mark each capability
+  implemented / in progress / planned with the open audit issues (#62, #56).
 
 ## 2026-12-22 — MOTC restructure and architecture
 
