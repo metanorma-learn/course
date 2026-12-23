@@ -14,7 +14,37 @@ Each programme has an outline (`outline.adoc`) and module content
 |===
 |link:delivery-plan.adoc[Delivery plan] |Scope, materials, approach, roles, schedule, handover.
 |link:runbook.adoc[Runbook] |Setup, session plan, lab operation, records, troubleshooting.
+|link:fixtures/README.adoc[Fixtures] |The synthetic CIE register, the lead-database extract and the CIE note the labs run on.
 |===
+
+== Fixtures
+
+The labs run on four synthetic fixtures, kept with the delivery under
+`fixtures/` (index: link:fixtures/README.adoc[fixtures/README.adoc]):
+
+[cols="3,2,2"]
+|===
+|Fixture |Programme |Used by
+
+|link:fixtures/cie-register.yml[fixtures/cie-register.yml] — the CIE Publication Register export |1 |Labs 1, 2, 4, 5, 6
+|link:fixtures/cie-lead-database-extract.csv[fixtures/cie-lead-database-extract.csv] — the Excel lead-database extract |1 |Lab 3
+|link:fixtures/cie-note/README.adoc[fixtures/cie-note/] — the CIE note (and its brief) |2 |Labs 2, 3, 4, 6
+|link:fixtures/cie-note-broken/README.adoc[fixtures/cie-note-broken/] — the sabotaged note |2 |Lab 5
+|===
+
+All four are synthetic training data, not CIE system exports.
+
+== Manifest and cohort records
+
+* link:manifest.json[manifest.json] — the delivery manifest: programme →
+  module → units, knowledge-check counts, labs, durations. Built with
+  `node scripts/build-delivery-manifest.mjs`; the same script's `--check` mode
+  verifies module counts (6 per programme), unit structure and knowledge-check
+  counts. It is separate from the repository root `manifest.json`, which is the
+  MOTC catalogue and stays MOTC-only.
+* link:cohort-record.schema.json[cohort-record.schema.json] — the cohort record
+  format, per `docs/records.adoc`; link:cohort-record-example.json[cohort-record-example.json]
+  is a worked example of one Programme 1 cohort.
 
 The programmes use the CIE flavour (`metanorma/metanorma-cie`) and the CIE
 sample corpus (`metanorma/mn-samples-cie`). See `metanorma/metanorma-cie#30`

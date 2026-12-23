@@ -104,7 +104,7 @@ the site.
 
 *Steps.*
 
-. Change a fixture register record.
+. Change a fixture register record (`fixtures/cie-register.yml`).
 . Record the corresponding publication action.
 . Regenerate the exports; update the website view.
 . Verify the website shows the change.

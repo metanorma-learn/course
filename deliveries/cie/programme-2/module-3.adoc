@@ -110,7 +110,8 @@ Document terms in CIE notes draw on the CIE vocabularies; cite the source.
 
 *Steps.*
 
-. Add two clauses and a term entry to the fixture CIE note.
+. Add two clauses and a term entry to the fixture CIE note
+  (`fixtures/cie-note/sources/cie-tn-900-2025.adoc`).
 . Anchor them and reference one from the text.
 . Set the term's source.
 . Compile and verify numbering, links and the glossary.

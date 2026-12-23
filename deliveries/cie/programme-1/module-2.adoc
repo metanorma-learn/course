@@ -108,7 +108,7 @@ export, so a dataset can be traced to the record state it came from.
 
 *Steps.*
 
-. Create or edit a record in the fixture register.
+. Create or edit a record in the fixture register (`fixtures/cie-register.yml`).
 . Introduce an invalid identifier; read the validation report.
 . Fix the record and re-validate.
 . Check its version history and audit trail; export the record.

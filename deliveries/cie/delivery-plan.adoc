@@ -20,9 +20,22 @@ Official Training Course (MOTC) and the IHO programme outlines.
   (`outline.adoc` + `module-N.adoc` — units, knowledge checks, labs).
 * Worked exercises: `metanorma/mn-samples-cie` (five CIE Technical Notes) and
   the CIE flavour `metanorma/metanorma-cie` (`:mn-document-class: cie`).
-* Fixtures: the fixture Conormis CIE register (Programme 1) and the fixture CIE
-  note (Programme 2).
+* Fixtures (index: link:fixtures/README.adoc[fixtures/README.adoc]) — all
+  synthetic training data, kept with the delivery:
+** link:fixtures/cie-register.yml[fixtures/cie-register.yml] — the fixture
+   Conormis CIE Publication Register export, 9 records in YAML, one per
+   Publication ID (Programme 1);
+** link:fixtures/cie-lead-database-extract.csv[fixtures/cie-lead-database-extract.csv]
+   — the fixture Excel lead-database extract, CSV, with a duplicate and a
+   conflict seeded for the migration lab (Programme 1, Lab 3);
+** link:fixtures/cie-note/sources/cie-tn-900-2025.adoc[fixtures/cie-note/] —
+   the fixture CIE note in the CIE flavour, with the brief in
+   link:fixtures/cie-note/README.adoc[its README] (Programme 2);
+** link:fixtures/cie-note-broken/sources/cie-tn-900-2025.adoc[fixtures/cie-note-broken/]
+   — the sabotaged copy for the validation lab (Programme 2, Lab 5).
 * The runbook: link:runbook.adoc[runbook.adoc].
+* The delivery manifest: link:manifest.json[manifest.json], built by
+  `node scripts/build-delivery-manifest.mjs`.
 
 == Delivery approach
 
@@ -55,9 +68,13 @@ workshop, in the order:
 
 == Environment
 
-* Conormis CIE workspace with the fixture register data (Programme 1).
+* Conormis CIE workspace loaded with the fixture register data
+  (link:fixtures/cie-register.yml[fixtures/cie-register.yml], Programme 1),
+  and the fixture lead-database extract for the migration lab
+  (link:fixtures/cie-lead-database-extract.csv[fixtures/cie-lead-database-extract.csv]).
 * Metanorma with the CIE flavour (`metanorma-cie`), the sample repository
-  `mn-samples-cie` (Programme 2).
+  `mn-samples-cie` and the fixture note
+  (link:fixtures/cie-note/README.adoc[fixtures/cie-note/]) for Programme 2.
 * GitHub accounts for lab submissions.
 
 == Acceptance and handover

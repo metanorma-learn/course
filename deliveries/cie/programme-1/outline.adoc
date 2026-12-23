@@ -38,7 +38,10 @@ On completion the learner can:
 
 == Prerequisites
 
-* access to a Conormis CIE workspace and the fixture register dataset;
+* access to a Conormis CIE workspace and the fixture register dataset
+  (link:../fixtures/cie-register.yml[fixtures/cie-register.yml], with
+  link:../fixtures/cie-lead-database-extract.csv[the lead-database extract]
+  for the migration module);
 * basic familiarity with publication identifiers (DOI, ISBN) and metadata.
 
 == Delivery model
