@@ -15,7 +15,7 @@
 
 === Unit 3.1 — The HTML theme layer
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The theme is the presentation layer: CSS tokens, typography, colours — the
 brand applied to the HTML output without touching the document model.
@@ -30,7 +30,7 @@ Tokens over overrides: set design tokens, not ad-hoc declarations.
 
 === Unit 3.2 — Templates and components
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Templates and components shape the page: header, footer, TOC, callouts. Theme them the same way — configuration and templates, no product code.
 
@@ -42,7 +42,7 @@ Templates and components shape the page: header, footer, TOC, callouts. Theme th
 
 === Unit 3.3 — Rendering QA checklist
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The rendering QA checklist: covers, headers and footers, bilingual labels,
 stage and doctype styling. Walk it on the corpus; a failed item is a defect

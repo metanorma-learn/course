@@ -11,7 +11,7 @@ delivery plan.
 |Course artifact |e-Learning Centre object
 
 |Module |`ubstopics` topic (Course Summary = orientation)
-|Unit video lesson (MP4) |`vod` item, chapter-named (`0101 VOD`, `0102 VOD`, …)
+|Unit video (MP4; planned) |`vod` item, chapter-named (`0101 VOD`, `0102 VOD`, …)
 |Unit text |`page`
 |Knowledge check (5 items) |`quiz` (highest grade)
 |Lab |`url` → lab environment; `folder` for the offline pack
@@ -24,7 +24,7 @@ delivery plan.
 
 One `ubstopics` topic per module; inside it, in order:
 
-. the unit video lessons (`vod`) — chapter numbers `MMUU`, where `MM` is the
+. the unit videos (`vod`, planned) — chapter numbers `MMUU`, where `MM` is the
   module number and `UU` the unit number (`0101` for module 1, unit 1);
 . the unit text (`page`) — the lesson text from `module-N.adoc`;
 . the knowledge-check quiz (`quiz`);
@@ -33,13 +33,20 @@ One `ubstopics` topic per module; inside it, in order:
 Numbers, names and ordering follow the module files in
 `programme-1/module-N.adoc` and `programme-2/module-N.adoc`.
 
-== Video lessons
+== Unit videos (planned)
+
+No unit video, caption or transcript exists yet: today each unit is a text
+lesson in the module file (`programme-N/module-N.adoc`), with a knowledge check
+and a lab. This section is the production contract for the videos, which are
+produced and loaded once the programme outlines are confirmed (course issue
+#56).
 
 * One video per unit, 5–10 minutes; screen capture with a short talking-head
   intro (per the delivery plan).
 * Named by chapter: `0101 VOD` — module 1, unit 1.
 * Watch-time tracking applies to every `vod` item, so a lesson must be a
   separate `vod` item, not a page.
+* Every video carries captions and a transcript.
 * Final codec/size spec: confirmed with the IHO LMS administrator.
 
 == Knowledge checks
@@ -62,7 +69,7 @@ Numbers, names and ordering follow the module files in
 
 == Records
 
-Completion evidence comes from the platform (VOD watch time + quiz grades +
-lab assignments), exported to the D3 training records in the format agreed with
-the IHO. Live-session attendance is recorded separately and folded into the
-same records.
+Completion evidence comes from the platform (quiz grades + lab assignments,
+plus VOD watch time once the unit videos are published), exported to the D3
+training records in the format agreed with the IHO. Live-session attendance is
+recorded separately and folded into the same records.

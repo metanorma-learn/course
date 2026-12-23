@@ -15,7 +15,7 @@
 
 === Unit 1.1 — Model-driven documents: what generated from models means
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A model-driven document takes its content from a *model* — the authoritative
 description of a system — instead of from hand-written text: diagrams, tables,
@@ -32,7 +32,7 @@ the document follow.
 
 === Unit 1.2 — lutaml-model: the model layer
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 `lutaml-model` is the LutaML foundation: typed model classes declared in
 Ruby with serialization mappings (YAML, XML, JSON). It is the layer on which
@@ -49,7 +49,7 @@ A model declares attributes and a mapping; the framework does the
 
 === Unit 1.3 — LML: the modelling DSL
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 LML is the modelling DSL of the LutaML platform: it lets a model be
 declared in a declarative file and loaded into the typed model layer.
@@ -64,7 +64,7 @@ The model stays the single source: one declaration, several consumers.
 
 === Unit 1.4 — Path queries with lutaml-path
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 `lutaml-path` queries a model: select nodes by path (like a query over the
 model tree). Use it to pull the entities a document needs — a class, its

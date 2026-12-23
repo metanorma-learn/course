@@ -16,7 +16,7 @@
 
 === Unit 2.1 — Clauses and levels: numbering conventions, anchors, and why document identities never renumber
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 A clause is an AsciiDoc heading; its number is generated from its level: `==`
 gives the clause level, `===` the subclause, and so on. The editor writes the
@@ -41,7 +41,7 @@ Consequences:
 
 === Unit 2.2 — Foreword, introduction, scope: editing the boilerplate safely
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 Every standards publication opens with parts whose text is largely fixed: the
 foreword, the introduction, and the scope.
@@ -63,7 +63,7 @@ scope.
 
 === Unit 2.3 — Notes, examples, admonitions: when each applies
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 The manual defines the guidance-text types, and the editor picks the one that
 matches the role:
@@ -86,7 +86,7 @@ required, write it as a requirement clause, not as a note.
 
 === Unit 2.4 — Amendments and change marks: how revisions are expressed
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 A standards document changes by editions and amendments. An amendment says what
 changed and where:

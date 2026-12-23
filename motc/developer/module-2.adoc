@@ -15,7 +15,7 @@
 
 === Unit 2.1 — TasteConfig: attributes and defaults
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A taste is declared by its `TasteConfig`: the attributes the organisation
 overrides — document attributes, i18n strings, notices — with the base
@@ -32,7 +32,7 @@ structure or validation.
 
 === Unit 2.2 — Inheritance: base-flavor and base-taste chains
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A taste builds on a base flavor — or on another taste (`base-taste`), which
 itself names a base flavor. Inheritance is the chain: overrides at each level,
@@ -48,7 +48,7 @@ Use a base-taste chain to layer an organisation's brand over a regional one.
 
 === Unit 2.3 — Packaging the taste
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A taste is a package: the config, the stylesheets, assets, dictionaries
 and the metadata naming its base. The consuming repository references the
@@ -62,7 +62,7 @@ package — no copying into each document repository.
 
 === Unit 2.4 — Testing the taste on the corpus
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Apply the package to the fixture corpus and build every document: the
 rendering QA checklist (covers, headers, labels, stage styling) must pass on

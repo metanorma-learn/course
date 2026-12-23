@@ -15,7 +15,7 @@
 
 === Unit 9.1 — Language and script attributes, and localized labels
 
-*Video lesson — 20 min*
+*Lesson — 20 min*
 
 The document's language is a header attribute:
 
@@ -43,7 +43,7 @@ write.
 
 === Unit 9.2 — The bilingual column format
 
-*Video lesson — 20 min*
+*Lesson — 20 min*
 
 A bilingual document carries the same clause in two languages, presented so
 the reader can compare the two side by side — the parallel-column layout:
@@ -63,7 +63,7 @@ follow whichever language the passage is in.
 
 === Unit 9.3 — Locale formatting basics
 
-*Video lesson — 5 min*
+*Lesson — 5 min*
 
 Some formatting follows the written language rather than the document's
 structure: the punctuation tradition (e.g. quotation marks, space before a

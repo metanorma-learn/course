@@ -16,7 +16,7 @@
 
 === Unit 11.1 — Walk the cram sheet
 
-*Video lesson — 20 min*
+*Lesson — 20 min*
 
 The cram sheet condenses the whole blueprint into one page: the domains, the
 task shapes, the pitfalls, the syntax to remember.
@@ -33,7 +33,7 @@ corresponding units.
 
 === Unit 11.2 — Full mock: the 7 blueprint tasks under the clock
 
-*Video lesson — 60 min*
+*Lesson — 60 min*
 
 The mock is the exam rehearsal: 7 tasks on the fixture repository, under the
 exam's time limit, in the lab environment.
@@ -50,7 +50,7 @@ first — the value of the mock is the time pressure.
 
 === Unit 11.3 — Self-score against the rubric
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 After the mock, score your own artifacts against the rubric: the critical
 items first, then the points. Record where you lost points; that is the list

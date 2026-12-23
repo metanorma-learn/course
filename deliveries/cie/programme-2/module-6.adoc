@@ -15,7 +15,7 @@
 
 === Unit 6.1 — Generating HTML and PDF for a CIE document
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Compile the document to HTML and PDF:
 
@@ -33,7 +33,7 @@ the TOC, the section labels.
 
 === Unit 6.2 — The CIE HTML theme and PDF template
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The HTML engine uses the flavour's `themes/cie` theme: CIE logo, cover layout,
 palette. The PDF engine applies the CIE stylesheet over the ISO
@@ -49,7 +49,7 @@ The style comes from the flavour — you write the content.
 
 === Unit 6.3 — The capstone: transcribe and build a CIE note from the samples
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Take one of the mn-samples-cie notes: read its source, compile it, compare
 the output with the published note; correct a difference; record a

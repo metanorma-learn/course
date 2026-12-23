@@ -15,7 +15,7 @@
 
 === Unit 2.1 — Document types: technical note, report, standard, position statement, proceedings
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The CIE flavour derives the primary identifier from `:doctype:`,
 `:docnumber:` and the year (`:copyright-year:` or `:published-date:`):
@@ -37,7 +37,7 @@ Choose the document type that the publication actually is.
 
 === Unit 2.2 — The CIE identifier from doctype, docnumber and year
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The identifier is generated, not typed: the flavour builds it from the
 document type, the number and the year. `:partnumber:` adds the part
@@ -54,7 +54,7 @@ when the record says so.
 
 === Unit 2.3 — Co-publication with ISO and IEC
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 CIE documents are co-published with ISO and IEC:
 
@@ -73,7 +73,7 @@ Use the attribute the agreement names.
 
 === Unit 2.4 — Languages: en, fr, de and the language code
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The CIE official languages are English, French and German: `:language: en`,
 `fr`, `de`. The flavour ships localized labels, stage names and document-type

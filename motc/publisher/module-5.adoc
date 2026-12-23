@@ -14,7 +14,7 @@
 
 === Unit 5.1 — Adopting an external standard: embed, declared mode
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 An organisation can adopt a standard from another body: the adopted document
 is included in a collection, in a declared mode (embedded, referenced or
@@ -32,7 +32,7 @@ its provenance.
 
 === Unit 5.2 — Cross-SDO co-publication
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Two standards bodies co-publishing a document agree the identifier, the
 channels and the release schedule. The release configuration encodes both

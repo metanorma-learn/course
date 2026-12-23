@@ -15,7 +15,7 @@
 
 === Unit 3.1 — Anatomy of a term entry: term, abbreviation, source, definition, examples
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 A term entry is a small, strict structure. Its parts:
 
@@ -38,7 +38,7 @@ from them.
 
 === Unit 3.2 — Term sources: citing other standards correctly
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A term's source is a document: a standard, a guide, a publication.
 The source is given as a citation to the document — not as prose.
@@ -59,7 +59,7 @@ Rules:
 
 === Unit 3.3 — Adaptive text and nested terms: what the renderer does with what you write
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 Metanorma renders terms with conventions the editor should know, so the writing
 matches the rendering:

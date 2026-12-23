@@ -16,7 +16,7 @@
 
 === Unit 2.1 — Pull requests: opening, describing, scoping a document change
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A pull request (PR) proposes that a branch be merged into `main`. It is where a
 document change is discussed and reviewed.
@@ -37,7 +37,7 @@ sitting. A correction, a new clause and a typo sweep are three PRs.
 
 === Unit 2.2 — Reviews: requesting, giving, and addressing review comments
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 Review is a conversation on the diff. The reviewer comments on lines; the author
 answers and pushes the changes (the PR updates automatically).
@@ -59,7 +59,7 @@ Every comment is resolved before merge — by the change or by agreement.
 
 === Unit 2.3 — CI on PRs: what a green build means; required checks in the repository
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 Every Metanorma document repository runs a build for every pull request: the
 GitHub Actions workflow compiles the sources to XML, HTML and PDF, and runs the
@@ -82,7 +82,7 @@ structure.
 
 === Unit 2.4 — Merging: squash vs merge; keeping main releasable
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 When the review is approved and the checks are green, the PR is merged. Three
 merge styles change the history:

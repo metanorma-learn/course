@@ -15,7 +15,7 @@
 
 === Unit 3.1 — Clauses and levels
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Headings carry the clause structure: `==` clause, `===` subclause — numbering
 is generated. The CIE flavour follows the ISO document structure: foreword,
@@ -31,7 +31,7 @@ Write the title, not the number; get the level right or the document renumbers.
 
 === Unit 3.2 — Anchors and cross-references
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 An anchor `[[sec-…]]` is a clause's identity; a cross-reference is
 `<<anchor>>` (optionally `<<anchor,link text>>`). Never type a clause number in
@@ -44,7 +44,7 @@ a reference: the anchor follows the identity.
 
 === Unit 3.3 — Terms and definitions
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A terms and definitions clause is a list of entries: the term, its
 definition, the source. Each entry is a separate element — the renderer numbers

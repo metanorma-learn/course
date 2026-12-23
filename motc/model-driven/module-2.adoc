@@ -15,7 +15,7 @@
 
 === Unit 2.1 — Enterprise Architect and the native .qea format
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Enterprise Architect stores a model in a native `.qea` (or `.eap`) file: an
 SQLite (or Jet) database of packages, elements, relationships and diagrams.
@@ -29,7 +29,7 @@ That is the model the modeller maintains — parse it directly, not an export.
 
 === Unit 2.2 — Parsing QEA/EAP with lutaml/ea
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 `lutaml/ea` reads the native `.qea`/`.eap` files: packages, classes,
 attributes, relationships, diagrams, into the LutaML model layer. From there
@@ -43,7 +43,7 @@ the model be queried and generated.
 
 === Unit 2.3 — XMI as legacy interop
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 XMI is the interchange format Enterprise Architect has exported for years.
 It is supported as legacy interop: older models arrive in XMI and are read —
@@ -57,7 +57,7 @@ but the native format is the current path.
 
 === Unit 2.4 — The lutaml-uml bridge
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 `lutaml-uml` bridges UML models to the LutaML model layer: classes,
 associations and multiplicities as queryable entities and as generated

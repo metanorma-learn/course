@@ -15,7 +15,7 @@
 
 === Unit 5.1 — The plugin: blocks that generate content from a model
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 `metanorma-plugin-lutaml` connects a document to a model: blocks in the
 document declare what to generate from the model — a diagram, a table, a
@@ -29,7 +29,7 @@ definition — and the build fills them in.
 
 === Unit 5.2 — Diagram generation
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A diagram block takes a model query and renders the diagram: the UML view of
 the queried entities. Change the model; rebuild; the diagram follows.
@@ -41,7 +41,7 @@ the queried entities. Change the model; rebuild; the diagram follows.
 
 === Unit 5.3 — Table generation
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A table block renders model entities as a table: one row per entity, the
 columns from its attributes. Table and model stay in step through regeneration.
@@ -54,7 +54,7 @@ columns from its attributes. Table and model stay in step through regeneration.
 
 === Unit 5.4 — Document integration patterns
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The integration pattern: the document's prose is authored, the generated
 parts are declared; both share the same clause structure. Text cites the

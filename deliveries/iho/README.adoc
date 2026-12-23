@@ -10,7 +10,8 @@ link:../../motc/README.adoc): the two training programmes of Ribose 25027
 * xref:programme-2/outline.adoc[Programme 2 — Editorial skills for Product Specification maintenance (IHO WGs/PTs)] (D2) — renders the MOTC editorial track
 
 Both programmes follow the IHO e-Learning Centre delivery model (CourseMos v2
-Moodle): one `ubstopics` topic per module, one VOD video lesson per unit, one
+Moodle): one `ubstopics` topic per module, one VOD video per unit (planned —
+the units are text lessons today), one
 Exam-module quiz per module, and one lab per module, complemented by live
 online sessions (and, for Programme 2, an editorial clinic). The structural
 contract is xref:delivery-spec.adoc[the delivery spec].

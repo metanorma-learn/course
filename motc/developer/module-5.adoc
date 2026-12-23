@@ -15,7 +15,7 @@
 
 === Unit 5.1 — Fontist manifests
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Fontist declares the fonts a document needs in a manifest: family, styles,
 source. The build obtains and provisions the fonts from the manifest — no
@@ -29,7 +29,7 @@ manual install on the build machine.
 
 === Unit 5.2 — Licensing and embedding
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A brand font comes with a license. Record the license, verify it allows
 embedding, and keep the license evidence with the manifest.
@@ -42,7 +42,7 @@ embedding, and keep the license evidence with the manifest.
 
 === Unit 5.3 — Verify the font in outputs
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 After the build, verify the font is actually in the outputs: the PDF embeds
 it (check document properties), the HTML names it. A font that looks right on

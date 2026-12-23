@@ -15,7 +15,7 @@
 
 === Unit 8.1 — The reusable release workflow: triggers, permissions, secrets
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The release runs in GitHub Actions: a reusable workflow called from the
 repository's workflow file. Its parts: the triggers (push, dispatch, PR close),
@@ -32,7 +32,7 @@ dispatch when the version is chosen by a person.
 
 === Unit 8.2 — The aggregate cache and incremental runs
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Aggregation is incremental: a cache remembers the previous state, and a run
 skips repositories whose releases have not changed. The second run is fast
@@ -49,7 +49,7 @@ skipped.
 
 === Unit 8.3 — Proving the loop: push → release → registry → site
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The proof of a publishing programme is a loop that runs without manual
 steps: push the document, the workflow builds and releases it, the aggregate

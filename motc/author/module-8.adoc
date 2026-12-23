@@ -15,7 +15,7 @@
 
 === Unit 8.1 — Data-to-text: generating content from YAML and JSON
 
-*Video lesson — 30 min*
+*Lesson — 30 min*
 
 When a document repeats one structure for many records, the records belong in
 data, not in copy-paste. The `data2text` block loads a YAML or JSON file into a
@@ -46,7 +46,7 @@ output.
 
 === Unit 8.2 — The Liquid template: variables, filters, conditionals
 
-*Video lesson — 15 min*
+*Lesson — 15 min*
 
 The template body is Liquid:
 
@@ -66,7 +66,7 @@ ordinary Metanorma AsciiDoc — table rows, list items, paragraphs.
 
 === Unit 8.3 — Iteration and nested attribute patterns
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Iterate arrays with `{% for item in data.items %} … {% endfor %}`; inside a loop
 `{{ forloop.index0 }}` is the zero-based position, and `forloop.last` is true on

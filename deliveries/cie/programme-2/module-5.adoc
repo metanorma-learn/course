@@ -15,7 +15,7 @@
 
 === Unit 5.1 — Reading the validation report and fixing warnings
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The build ends with a validation report: errors stop the build; warnings
 carry classes (missing table title, hanging paragraph, unresolved reference,
@@ -29,7 +29,7 @@ fix the source, not the output.
 
 === Unit 5.2 — Reviewer comments and TODOs
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Annotate a draft with reviewer comments: anchor the start and the span,
 attach the reviewer with `[reviewer="Name",date=…,from=…,to=…]` and a
@@ -45,7 +45,7 @@ Comments render in draft outputs only; the reviewer stays named.
 
 === Unit 5.3 — Dispositions: answering review comments
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A disposition records the answer to each comment: accepted, rejected with
 reason, deferred — with the change made. Every comment gets a disposition

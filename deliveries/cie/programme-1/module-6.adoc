@@ -14,7 +14,7 @@
 
 === Unit 6.1 — Website integration
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The CIE website presents the register's data: the catalogue, the publication
 pages, the search. The site reads the register's exports — it does not keep
@@ -27,7 +27,7 @@ its own copy.
 
 === Unit 6.2 — Publication actions and their records
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A publication action is a recorded operation on a publication: publish,
 update, register a DOI, release a new edition. Each has its record — what was
@@ -40,7 +40,7 @@ done, to which publication, when — and is linked to the register record.
 
 === Unit 6.3 — End-to-end: a publication action from the register to the website
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Assemble the flow: a register record change → its publication action → the
 exports (catalogue, DOI, citation) → the website. Verify the change reaches

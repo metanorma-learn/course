@@ -16,7 +16,7 @@
 
 === Unit 5.1 — Release management on GitHub: tags, releases, and what "publication" means for standards documents
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A *tag* marks a point in the history: the exact sources of an edition. A GitHub
 *release* attaches the built outputs (HTML, PDF, XML, RXL) to a tag, with notes.
@@ -36,7 +36,7 @@ outputs, on which channel (e.g. public/standards).
 
 === Unit 5.2 — The metanorma-release workflow: inputs, version selection, gates
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 `metanorma-release` automates the release lifecycle:
 
@@ -61,7 +61,7 @@ and read its result.
 
 === Unit 5.3 — Versioning policy: editions, amendments, what never changes (anchors, identifiers)
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A standards publication has an edition (e.g. 6.3.0) and amendments. The version tells
 readers which document they hold.
@@ -84,7 +84,7 @@ The sources' history holds every published edition at its tag.
 
 === Unit 5.4 — Release verification: content assertions before publish
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 Before publishing, verify the artifact is the document you think it is:
 

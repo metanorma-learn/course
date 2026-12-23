@@ -17,7 +17,7 @@
 
 === Unit 1.1 — Version control for document work: repositories, commits, history
 
-*Video lesson — 6 min*
+*Lesson — 6 min*
 
 A standards document lives for decades. Version control gives you the whole record
 of that life: every change, who made it, when, and why.
@@ -42,7 +42,7 @@ and a review.
 
 === Unit 1.2 — Cloning and the working tree: what lives in a Metanorma document repo
 
-*Video lesson — 6 min*
+*Lesson — 6 min*
 
 To work on a document you *clone* the repository: this copies the project and its
 history to your machine. From there you edit files in the working tree.
@@ -67,7 +67,7 @@ produced by the build from the sources. Edit the sources.
 
 === Unit 1.3 — Branches: why document work branches (isolated drafts, review units)
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A branch is an independent line of work. In document work, a branch is the unit
 of review: one proposed change — a correction, a new clause, an editorial pass —
@@ -87,7 +87,7 @@ Use a descriptive name: `fix/…`, `editorial/…`, or the change request refere
 
 === Unit 1.4 — The commit discipline: messages, scope, reviewability
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A commit is the reviewer's first view of your change. Keep it small and focused:
 one logical change per commit, so the diff reads like a sentence.

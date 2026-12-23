@@ -15,7 +15,7 @@
 
 === Unit 4.1 — The catalogue and public search
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The public catalogue and search is a view of the register: each publication
 is a page driven by its record — title, identifiers, status, relations, files.
@@ -28,7 +28,7 @@ Nothing is typed again; the register record is the source.
 
 === Unit 4.2 — Crossref DOI and Google Scholar/Books metadata
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Crossref registration makes the DOI resolve: the deposit carries the
 publication's metadata (title, contributors, date, identifiers). Google
@@ -45,7 +45,7 @@ All of it derives from the register record — no second copy of the data.
 
 === Unit 4.3 — Relaton and citation exports
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Relaton is the citation model behind the exports: BibTeX, RIS, CSL, a
 Relaton XML entry. The citations are generated from the register record and
@@ -59,7 +59,7 @@ aligned with the Relaton CIE dataset.
 
 === Unit 4.4 — Open data and the first public dataset
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The register produces the first public machine-readable CIE publication
 dataset — the catalog data and its related output. The dataset is verified

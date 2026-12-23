@@ -15,7 +15,7 @@
 
 === Unit 3.1 — Identifiers in the bibliographic record
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 The document identifier is not typed on the release: it comes from the
 bibliographic record — the metadata compiled from the document header (docnumber,
@@ -33,7 +33,7 @@ drives everything downstream — tag names, registry entries, citations.
 
 === Unit 3.2 — Slug strategies: default and the version strategy
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 A *slug strategy* turns the document identifier into tag and release names.
 The default strategy covers the ordinary case: one document per identifier.
@@ -51,7 +51,7 @@ tag is the visible proof that the strategy is right.
 
 === Unit 3.3 — Non-default publisher documents
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 Occasionally a repository carries a document that does not follow the house
 convention — an internal report, a translated edition, a second publisher's

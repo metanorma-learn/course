@@ -15,7 +15,7 @@
 
 === Unit 7.1 — Branch → edit → build → PR → review: the full cycle on a real PS
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 The change cycle, end to end:
 
@@ -38,7 +38,7 @@ The cycle is the same for one clause and for a whole amendment.
 
 === Unit 7.2 — Review etiquette: responding to editorial review comments
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 Editorial review is a conversation about the document, not the person.
 
@@ -58,7 +58,7 @@ Editorial review is a conversation about the document, not the person.
 
 === Unit 7.3 — Release-awareness: how your edit reaches the published edition
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 Your merged change enters `main`, and from there the publication:
 

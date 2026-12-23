@@ -14,7 +14,7 @@
 
 === Unit 4.1 — Presentation assets: covers, notices
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A taste carries the organisation's presentation assets: the cover image,
 notices, logos, the copyright block. Assets are configured in the package and
@@ -28,7 +28,7 @@ followed through the build.
 
 === Unit 4.2 — i18n dictionaries
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A taste localizes the organization's own labels: the i18n dictionary maps a
 label key to the organization's wording and language. The dictionary is data:

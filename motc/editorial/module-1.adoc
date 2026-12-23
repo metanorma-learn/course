@@ -15,7 +15,7 @@
 
 === Unit 1.1 — How the manual maps to Metanorma structure: clause hierarchy, document elements, mandatory elements
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 The deliverable development manual is the contract between the editor and
 the published document: it defines the document elements a publication
@@ -46,7 +46,7 @@ Metanorma expresses it.
 
 === Unit 1.2 — The flavor: what `:mn-document-class:` adds (labels, branding, document types)
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A document is a Metanorma document with a flavor, selected by
 `:mn-document-class:` in the header.
