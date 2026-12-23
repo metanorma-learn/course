@@ -64,8 +64,8 @@ on. Numbering is generated — write the title, not the number.
 ----
 
 An *anchor* (`[[sec-depth]]`) gives a clause a stable identifier. A
-*cross-reference* points to it: `<<sec-depth>>` renders as "Section 3.1"; a
-custom link text is `<<sec-depth,the depth clause>>`.
+*cross-reference* points to it: `\<<sec-depth>>` renders as "Section 3.1"; a
+custom link text is `\<<sec-depth,the depth clause>>`.
 
 Rules that matter in standards:
 
@@ -80,7 +80,7 @@ same way.
 
 * Headings carry the title; numbering is generated.
 * Anchors are stable identities — never rename a published one.
-* Use `<<anchor>>`; never type clause numbers by hand in references.
+* Use `\<<anchor>>`; never type clause numbers by hand in references.
 
 === Unit 3.3 — Tables, figures, formulas (stem)
 
@@ -163,7 +163,7 @@ Relaton, given an identifier.
 * [[[iso19115,ISO 19115:2003]]]
 ----
 
-In text: `<<iso19115>>` cites the entry. Mark the bibliography normative or
+In text: `\<<iso19115>>` cites the entry. Mark the bibliography normative or
 informative, and use an in-text citation (or a footnote) for anything you quote.
 A document in a family of standards can be cited by its identifier — e.g. the
 IHO S-100 family (S-100, S-102, S-44) — and Relaton finds the bibliographic record.
@@ -252,7 +252,7 @@ document identifies itself and builds.
 
 . Add a clause with two subclauses to the training document, give each a stable
   anchor (`[[sec-…]]`), and number nothing by hand.
-. Add a cross-reference to one subclause from another clause (`<<sec-…>>`), and
+. Add a cross-reference to one subclause from another clause (`\<<sec-…>>`), and
   one with custom link text.
 . Add a table with an anchor and reference it from the text.
 . Build the document; check that the cross-references resolve with the right

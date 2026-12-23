@@ -46,7 +46,7 @@ Read the converted source and repair it, in this order:
   clauses nest as the document intends.
 * *styles to blocks* — Word styles become lists, tables, figures, notes; check
   each one became the right Metanorma element.
-* *references* — cross-references typed as text become `<<anchor>>` references
+* *references* — cross-references typed as text become `\<<anchor>>` references
   to real anchors; add the anchors; fix broken targets.
 * *metadata* — complete the document header (identifier, edition, language,
   flavor).

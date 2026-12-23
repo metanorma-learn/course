@@ -17,19 +17,19 @@
 
 *Video lesson — 8 min*
 
-A cross-reference is `<<anchor>>`. The anchor names the target: a clause
+A cross-reference is `\<<anchor>>`. The anchor names the target: a clause
 (`sec-depth`), a table (`tbl-4`), a figure (`fig-1`) or a bibliography entry.
 
-* `<<sec-depth>>` renders with the generated reference text ("clause 3.1").
-* `<<sec-depth,the depth clause>>` supplies custom link text.
-* An external reference is a bibliography entry's anchor: `<<s100>>`.
+* `\<<sec-depth>>` renders with the generated reference text ("clause 3.1").
+* `\<<sec-depth,the depth clause>>` supplies custom link text.
+* An external reference is a bibliography entry's anchor: `\<<s100>>`.
 
 Write the anchor, never a typed number: numbers move when the structure moves,
 and the anchor follows the identity.
 
 ==== Key points
 
-* Reference by anchor: `<<anchor>>`, optionally with custom text.
+* Reference by anchor: `\<<anchor>>`, optionally with custom text.
 * Tables and figures are referenced the same way as clauses.
 * Never type a clause number in a reference.
 
@@ -45,7 +45,7 @@ S-411); a part of the family is cited as its part. Standards from other bodies
 (ISO, IEC) are cited by their identifier so Relaton can resolve the record.
 
 When the citation is to a clause of another standard, give the locality rather
-than a vague reference: `<<s102,clause 4.2>>`.
+than a vague reference: `\<<s102,clause 4.2>>`.
 
 ==== Key points
 

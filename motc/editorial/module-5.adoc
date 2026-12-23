@@ -59,7 +59,7 @@ image::figure-2.png[width=70%]
 
 The image file lives under the document's images directory and is referenced by
 name. The caption gives the figure its number; the anchor lets the text
-reference it (`<<fig-2>>`).
+reference it (`\<<fig-2>>`).
 
 Keep the figure where the text needs it: reference it from the clause that
 discusses it, rather than relying on the page layout.
