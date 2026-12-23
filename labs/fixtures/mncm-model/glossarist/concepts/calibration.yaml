@@ -1,0 +1,16 @@
+---
+termid: 'M-03'
+term: calibration
+eng:
+  terms:
+    - type: expression
+      designation: calibration
+      normative_status: preferred
+  definition:
+    - content: set of operations that establishes the relation between the indication of an instrument and a reference quantity
+  language_code: eng
+  entry_status: valid
+  date_accepted: '2026-01-01T00:00:00+00:00'
+  dates:
+    - type: accepted
+      date: '2026-01-01T00:00:00+00:00'

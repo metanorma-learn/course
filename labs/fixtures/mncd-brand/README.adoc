@@ -1,0 +1,36 @@
+= MNCD brand fixture — `mncd-brand`
+
+The brand fixture for the MNCD performance exam and the taste/theme labs: a
+brand brief and a base-flavor fixture corpus.
+
+Everything here is *synthetic training data*: the organisation, the brand and
+the documents are fictional.
+
+[cols="1,3"]
+|===
+|Path |What
+
+|`brand-brief.adoc`
+|The brand brief: identity, palette, typography, notices, bilingual labels,
+stage/doctype styling, and the change request the tier decision memo answers.
+
+|`corpus/`
+|The base-flavor fixture corpus: a three-document collection (a standard, a
+technical report and a specification) in the template-repository layout, to
+be re-rendered with the candidate's taste and theme.
+|===
+
+The corpus builds pristine before any change; the taste and theme the
+candidate delivers are applied to this corpus, never to the fixture.
+
+[cols="1,3"]
+|===
+|Task |Uses
+
+|Task 1 — Decision memo |`brand-brief.adoc` (the change request)
+|Task 2 — Taste |the brand elements in `brand-brief.adoc`
+|Task 3 — Theme |the palette and typography in `brand-brief.adoc`
+|Task 4 — Fonts |the typefaces named in `brand-brief.adoc`
+|Task 5 — Apply and QA |`corpus/`
+|Task 6 — Package and version |the candidate's package and `corpus/`
+|===

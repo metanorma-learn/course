@@ -55,7 +55,10 @@ change.
 
 == Notes
 
-* The fixture is a model fixture: an EA `.qea` model, an EXPRESS schema, and a
-  document skeleton.
+* The fixture is the model fixture in link:../../labs/fixtures/mncm-model/README.adoc[`labs/fixtures/mncm-model/`]:
+  an EA XMI export (`model.xmi`), an EXPRESS schema (`schema.exp`), a
+  Glossarist concept set (`glossarist/`), the document skeleton (`skeleton/`)
+  and the supplied model change (`mutation-brief.adoc`). The Sparx EA `.qea`
+  model itself is supplied at the session.
 * See link:handbook.adoc[Candidate handbook] for the exam rules, validity,
   renewal and appeals.

@@ -86,7 +86,10 @@ the config and documented in the run log.
 
 == Notes
 
-* The fixture is a corpus of three document repositories and a registry-site
-  skeleton.
+* The fixture is the corpus of three document repositories and the
+  registry-site skeleton in
+  link:../../labs/fixtures/mncp-registry/README.adoc[`labs/fixtures/mncp-registry/`]:
+  `corpus/` (one stage-60 standard, one stage-30 draft, one non-default
+  publisher report) and `registry-site/`.
 * See link:handbook.adoc[Candidate handbook] for the exam rules, validity,
   renewal and appeals.

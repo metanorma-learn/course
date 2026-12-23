@@ -1,0 +1,15 @@
+= Registry-site skeleton — `registry-site`
+
+The skeleton the MNCP aggregate builds into. The candidate authors the
+aggregate configuration (`metanorma.aggregate.yml`) and the registry publish
+step; nothing here is pre-configured.
+
+* `documents.json` is *not* shipped: the candidate generates it with
+  `metanorma-release aggregate` and validates it against the registry index
+  JSON schema.
+* The registry index is validated before publish (`validate_schema` gate).
+
+Expected result after Task 5: the registry index lists the documents of
+`corpus/repo-standard`, `corpus/repo-draft` (only through the internal
+channel / `include_drafts` policy) and `corpus/repo-iho`, with their
+channel and identifier metadata.

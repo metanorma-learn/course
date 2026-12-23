@@ -57,6 +57,8 @@ base-flavor minor-upgrade test.
 
 == Notes
 
-* The fixture is a brand brief and a base-flavor fixture corpus.
+* The fixture is the brand brief and base-flavor fixture corpus in
+  link:../../labs/fixtures/mncd-brand/README.adoc[`labs/fixtures/mncd-brand/`]:
+  `brand-brief.adoc` and the three-document `corpus/`.
 * See link:handbook.adoc[Candidate handbook] for the exam rules, validity,
   renewal and appeals.

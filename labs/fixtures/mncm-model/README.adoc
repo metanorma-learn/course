@@ -1,0 +1,50 @@
+= MNCM model fixture — `mncm-model`
+
+The model fixture for the MNCM performance exam and the model-driven labs.
+Everything here is *synthetic training data*: the model, schema, dataset and
+document describe no real standard and use a fictional measurement domain.
+
+[cols="1,3"]
+|===
+|Path |What
+
+|`model.xmi`
+|Enterprise Architect XMI 2.1 export of the training model: package
+`Measurement model` with classes `Instrument`, `Measurement` and
+`Calibration`, the `CalibrationResult` enumeration and a `performs`
+association.
+
+|`schema.exp`
+|EXPRESS schema `measurement_model` covering the same domain (entities
+`instrument`, `measurement`, `calibration`, enumeration `calibration_result`).
+
+|`glossarist/`
+|Glossarist concept set (register + three concepts: measurement, instrument,
+calibration) for Task 3 — the document's terms resolve from this set.
+
+|`skeleton/`
+|The Metanorma document skeleton the candidate completes (collection config +
+entry document with placeholders for the generated diagrams, tables and
+terms).
+
+|`mutation-brief.adoc`
+|The supplied model change for Task 5 (add an attribute; change a schema
+type).
+|===
+
+The Sparx EA `.qea` model file is a binary and is supplied at the exam session
+(a plain training model). `model.xmi` is the same model as an XMI export — XMI
+is accepted by `lutaml/ea` as legacy interop input, so the fixture is usable
+offline.
+
+[cols="1,3"]
+|===
+|Task |Uses
+
+|Task 1 — EA integration |`model.xmi` (and the session `.qea`)
+|Task 2 — EXPRESS integration |`schema.exp`
+|Task 3 — Glossarist integration |`glossarist/`
+|Task 4 — Connecting prose |`skeleton/sources/document.adoc`
+|Task 5 — Model change and regeneration |`mutation-brief.adoc`
+|Task 6 — Build and validation |`skeleton/`
+|===

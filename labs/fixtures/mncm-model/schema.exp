@@ -1,0 +1,36 @@
+(*
+Measurement model — synthetic EXPRESS schema for the MNCM exam fixture.
+*)
+
+SCHEMA measurement_model;
+
+  TYPE calibration_result = ENUMERATION OF
+    (pass,
+     fail,
+     conditional);
+  END_TYPE;
+
+  TYPE identifier = STRING;
+  END_TYPE;
+
+  ENTITY instrument;
+    id : identifier;
+    name : STRING;
+    serial_number : STRING;
+  END_ENTITY;
+
+  ENTITY measurement;
+    id : identifier;
+    value : REAL;
+    timestamp : STRING;
+    performed_by : instrument;
+  END_ENTITY;
+
+  ENTITY calibration;
+    id : identifier;
+    calibration_date : STRING;
+    result : calibration_result;
+    calibrated_instrument : instrument;
+  END_ENTITY;
+
+END_SCHEMA; -- measurement_model

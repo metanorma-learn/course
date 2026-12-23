@@ -1,0 +1,47 @@
+= MNCP registry fixture — `mncp-registry`
+
+The publishing fixture for the MNCP performance exam and the release/registry
+labs: a corpus of three document repositories and a registry-site skeleton.
+
+Everything here is *synthetic training data*: the organisations, documents
+and identifiers are fictional.
+
+[cols="1,3"]
+|===
+|Path |What
+
+|`corpus/repo-standard/`
+|A stage-60 standard repository, default publisher (NSI), identifier
+`NSI 100:2025`.
+
+|`corpus/repo-draft/`
+|A stage-30 draft repository, default publisher (NSI), identifier
+`NSI 102:2026` — routed to the internal channel.
+
+|`corpus/repo-iho/`
+|A report repository of a *non-default publisher* (IHO-like identifier,
+edition `1.0.0`) — forcing the `version` slug strategy.
+
+|`registry-site/`
+|The registry-site skeleton: the directory the aggregate builds into and
+where the registry index is validated.
+|===
+
+Each repository is in the template-repository layout (`metanorma.yml` +
+`sources/`); the candidate authors `metanorma.release.yml` per repository,
+`metanorma.aggregate.yml` for the registry, and the CI wiring — none of
+those are shipped in the fixture.
+
+[cols="1,3"]
+|===
+|Task |Uses
+
+|Task 1 — Routing |`corpus/`
+|Task 2 — Identifiers |`corpus/repo-iho/` (the non-default publisher)
+|Task 3 — Release |`corpus/`
+|Task 4 — Aggregation |`registry-site/`
+|Task 5 — Registry |`registry-site/`
+|Task 6 — Automation |the candidate's repository configuration
+|Task 7 — Governance |`corpus/` (errata, adoption, collections)
+|Task 8 — Obsolescence |`corpus/` (withdrawal flow)
+|===

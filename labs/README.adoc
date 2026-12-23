@@ -26,6 +26,15 @@ The MNCA labs build on the fixture specification
 * Fixture B — `legacy-draft.docx`, the conversion corpus (lab 10)
 * Fixture C — `mnca-broken`, the break-fix corpus (lab 4)
 
+The other credentials' exam fixtures live under `fixtures/` as well, each with
+its own README:
+
+* `fixtures/mncm-model/` — the MNCM model fixture (EA XMI export, EXPRESS
+  schema, Glossarist concept set, document skeleton, mutation brief)
+* `fixtures/mncd-brand/` — the MNCD brand brief and base-flavor corpus
+* `fixtures/mncp-registry/` — the MNCP three-repository publishing corpus and
+  registry-site skeleton
+
 == Template and graders
 
 * `template/` — the starter repository the learner copies: a Codespace with

@@ -1,0 +1,12 @@
+= MNCM exam — supplied model change (Task 5)
+
+The supplied change to apply to the model, the schema and the document:
+
+. *Add an attribute* `measurement.location : STRING` to the class `Measurement`
+  in the EA model and to the EXPRESS entity `measurement`
+  (`location : STRING;`).
+. *Change a schema type:* change the EXPRESS type of `measurement.value` from
+  `REAL` to `NUMBER` (and the EA attribute `value` accordingly).
+
+Then regenerate the document: the rebuilt output must show both changes in
+the generated diagrams/tables and in the EXPRESS definitions.

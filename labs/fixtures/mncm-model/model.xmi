@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic training model for the MNCM exam fixture (measurement domain). -->
+<xmi:XMI xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.omg.org/spec/UML/20161101">
+  <xmi:Documentation exporter="Enterprise Architect" exporterVersion="16.1"/>
+  <uml:Model xmi:type="uml:Model" name="EA_Model">
+    <packagedElement xmi:type="uml:Package" xmi:id="EAPK_MEASUREMENT_MODEL" name="Measurement model">
+      <packagedElement xmi:type="uml:Class" xmi:id="EAID_Instrument_A1" name="Instrument">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Instrument_id" name="id" visibility="public" type="String"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Instrument_name" name="name" visibility="public" type="String"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Instrument_serial_number" name="serialNumber" visibility="public" type="String"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="EAID_Measurement_A2" name="Measurement">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Measurement_id" name="id" visibility="public" type="String"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Measurement_value" name="value" visibility="public" type="Real"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Measurement_timestamp" name="timestamp" visibility="public" type="DateTime"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Measurement_performed_by" name="performedBy" visibility="public" type="Instrument" association="EAID_Association_performs"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="EAID_Calibration_A3" name="Calibration">
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Calibration_id" name="id" visibility="public" type="String"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Calibration_date" name="calibrationDate" visibility="public" type="DateTime"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Calibration_result" name="result" visibility="public" type="CalibrationResult"/>
+        <ownedAttribute xmi:type="uml:Property" xmi:id="EAID_Calibration_instrument" name="calibratedInstrument" visibility="public" type="Instrument"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Enumeration" xmi:id="EAID_CalibrationResult_A4" name="CalibrationResult">
+        <ownedLiteral xmi:id="EAID_CalibrationResult_pass" name="pass"/>
+        <ownedLiteral xmi:id="EAID_CalibrationResult_fail" name="fail"/>
+        <ownedLiteral xmi:id="EAID_CalibrationResult_conditional" name="conditional"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Association" xmi:id="EAID_Association_performs" name="performs"/>
+    </packagedElement>
+  </uml:Model>
+</xmi:XMI>
