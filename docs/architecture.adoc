@@ -119,8 +119,11 @@ live inside `course` until a separate repository is justified.
   the deployment do not (planned, #56).
 * CIE rendering: `deliveries/cie/` — Programme 1 (CIE Publication Register and
   dissemination workflows in Conormis) and Programme 2 (CIE Metanorma authoring
-  and editorial workflows), with outline, module content, delivery plan and
-  runbook.
+  and editorial workflows), with outline, module content, delivery plan,
+  runbook, and its own fixtures (`deliveries/cie/fixtures/`: a synthetic
+  register export, a lead-database extract and the CIE note the labs author),
+  delivery manifest (`deliveries/cie/manifest.json`, built by
+  `scripts/build-delivery-manifest.mjs`) and cohort record schema.
 
 == Delivery modes
 
