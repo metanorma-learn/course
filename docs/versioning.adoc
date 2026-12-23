@@ -39,7 +39,8 @@ renewal uses the current version.
 
 == Where the version is recorded
 
-* MOTC: the track release in the repository (changelog and tag).
+* MOTC: the track release in the repository (changelog and tag); the procedure
+  is `docs/release-checklist.adoc` — the version and the tag are the owner's.
 * Certification artifacts: the top of the blueprint; the exam task set.
 * Site: the version of the course/blueprint shown on the learn-site.
 
