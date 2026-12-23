@@ -12,7 +12,7 @@
 //   node scripts/build-delivery-manifest.mjs --check            # verify only
 //
 // Parsing follows scripts/build-manifest.mjs (same AsciiDoc conventions:
-// `=== Unit <id> — <title>` + `*Video lesson — N min*`, a `== Knowledge check`
+// `=== Unit <id> — <title>` + `*Lesson — N min*`, a `== Knowledge check`
 // section of numbered items with `* A.` options and `*Answer: X.*`, and
 // `== Lab N — <title>` headings). The delivery modules differ only in their
 // title prefix (`= CIE Programme N — Module M — <title>`) and in carrying a
@@ -64,7 +64,9 @@ function parseUnits(text) {
     if (m) { cur = { id: m[1], title: m[2].trim(), minutes: null }; units.push(cur); continue; }
     if (/^=== /.test(line) || /^== /.test(line)) { cur = null; continue; }
     if (cur && cur.minutes === null) {
-      const v = /\*Video lesson\s+—\s+(\d+)\s+min\*/.exec(line);
+      // The label text is free ("Lesson", "Video lesson"); only the
+      // "*… — N min*" shape matters (same as build-manifest.mjs).
+      const v = /^\*[^*\n]+?\s+—\s+(\d+)\s+min\*$/.exec(line.trim());
       if (v) cur.minutes = Number(v[1]);
     }
   }
