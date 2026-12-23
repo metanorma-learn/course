@@ -15,7 +15,7 @@ the CIE coordinator's agreement (link:../runbook.adoc[runbook]).
 |Fixture |Programme |Used by
 
 |link:cie-register.yml[cie-register.yml] |1 |Labs 1, 2, 4, 5, 6
-|link:cie-lead-database-extract.csv[cie-lead-database-extract.csv] |1 |Lab 3
+|link:./cie-lead-database-extract.csv[cie-lead-database-extract.csv] |1 |Lab 3
 |link:cie-note/README.adoc[cie-note/] |2 |Labs 2, 3, 4, 6
 |link:cie-note-broken/README.adoc[cie-note-broken/] |2 |Lab 5
 |===

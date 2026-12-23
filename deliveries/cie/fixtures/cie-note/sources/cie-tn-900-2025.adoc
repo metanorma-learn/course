@@ -39,6 +39,11 @@
 // It is deliberately short and incomplete: the Programme 2 labs add to it
 // (Lab 2 the identifiers, Lab 3 clauses and a term entry, Lab 4 a table, a
 // figure and a formula, Lab 5 comments and dispositions).
+//
+// Citations are in the author-date text style the CIE samples use in prose
+// ("CIE 2017"), and the reference list keeps the [[[id,text]]] bibliography
+// entries. The samples' <<id>> anchor form is not used here: the repository
+// audit does not resolve bibliography anchors and warns on them.
 // ---------------------------------------------------------------------------
 
 [[foreword]]
@@ -74,27 +79,27 @@ effect of a light source on the colour appearance of objects compared with the c
 NOTE: Colour quality is not a single quantity. It is characterized by several metrics, of which fidelity and gamut are the two in most common use on luminaire data sheets.
 
 [.source]
-<<CIE2017>>, 3.1, modified: "colour quality" expressed as an effect of a light source rather than of an illuminant
+CIE 2017, 3.1, modified: "colour quality" expressed as an effect of a light source rather than of an illuminant
 
 [[clause-2-2]]
 === colour fidelity
 
 degree to which a light source renders the colours of objects as they would be rendered by a reference illuminant
 
-NOTE: Colour fidelity is quantified by the general colour fidelity index stem:[R]~f~ (<<CIE2017>>) or, in older data sheets, by the general colour rendering index stem:[R]~a~ (<<CIE1995>>).
+NOTE: Colour fidelity is quantified by the general colour fidelity index stem:[R]~f~ (CIE 2017) or, in older data sheets, by the general colour rendering index stem:[R]~a~ (CIE 1995).
 
 [.source]
-<<CIE2017>>, 3.2
+CIE 2017, 3.2
 
 [[clause-2-3]]
 === colour gamut
 
 relative range of colours that a light source renders compared with a reference illuminant
 
-NOTE: Colour gamut is quantified by the gamut index stem:[R]~g~ (<<CIE2017>>). It is not a measure of colour fidelity and must not be reported as one.
+NOTE: Colour gamut is quantified by the gamut index stem:[R]~g~ (CIE 2017). It is not a measure of colour fidelity and must not be reported as one.
 
 [.source]
-<<CIE2017>>, 3.3
+CIE 2017, 3.3
 
 [[clause-3]]
 [heading=clause]
@@ -105,7 +110,7 @@ A data sheet that states colour quality reports at least the following, in this 
 * the correlated colour temperature, to the nearest 10 K, with the chromaticity coordinates from which it was derived;
 * the general colour fidelity index stem:[R]~f~, to one decimal place, with the reference illuminant named;
 * the gamut index stem:[R]~g~, to one decimal place;
-* the chromaticity tolerance, expressed as a step of the n-step stem:[u'v'] circle (<<CIE2014>>) or as a distance from the target chromaticity in the CIE 1976 uniform chromaticity scale diagram.
+* the chromaticity tolerance, expressed as a step of the n-step stem:[u'v'] circle (CIE 2014) or as a distance from the target chromaticity in the CIE 1976 uniform chromaticity scale diagram.
 
 Where a data sheet also quotes the general colour rendering index stem:[R]~a~, the stem:[R]~f~ value is reported as well; stem:[R]~a~ alone does not satisfy this note.
 
@@ -124,7 +129,7 @@ Colour-quality metrics are only comparable when they are measured under the same
 
 The measurement is made after the luminous flux and the chromaticity have stabilized. For a luminaire that is dimmable, the metrics are reported at rated output; metrics at other dimming levels are reported separately and are labelled with the level they apply to.
 
-The reference illuminant for both stem:[R]~f~ and stem:[R]~g~ is the CIE daylight or Planckian illuminant of the same correlated colour temperature as the test source, chosen as described in <<CIE2017>>.
+The reference illuminant for both stem:[R]~f~ and stem:[R]~g~ is the CIE daylight or Planckian illuminant of the same correlated colour temperature as the test source, chosen as described in CIE 2017.
 
 [[references]]
 [bibliography]
