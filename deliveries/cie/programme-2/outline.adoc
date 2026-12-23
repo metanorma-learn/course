@@ -40,13 +40,17 @@ On completion the learner can:
 
 * the Metanorma toolchain with the CIE flavour (metanorma-cie);
 * the CIE sample repository mn-samples-cie;
+* the fixture CIE note link:../fixtures/cie-note/sources/cie-tn-900-2025.adoc[fixtures/cie-note/sources/cie-tn-900-2025.adoc]
+  and link:../fixtures/cie-note-broken/README.adoc[its sabotaged copy];
 * a GitHub account for the lab submissions.
 
 == Delivery model
 
 * *Self-paced materials* — module lessons, knowledge checks and labs.
 * *Instructor-led workshop* — worked exercises on the CIE samples.
-* *Worked exercises* — mn-samples-cie and the fixture CIE document.
+* *Worked exercises* — mn-samples-cie and the fixture CIE document
+  (link:../fixtures/cie-note/README.adoc[fixtures/cie-note/], with the brief
+  in its README).
 
 == Programme structure
 

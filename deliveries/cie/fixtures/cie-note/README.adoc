@@ -1,0 +1,73 @@
+= CIE fixture note — cie-note
+
+The CIE Technical Note that the Programme 2 labs author
+(link:../../programme-2/outline.adoc[CIE Programme 2]). Written in the CIE
+Metanorma flavour (`:mn-document-class: cie`), on the document skeleton of
+`metanorma/mn-samples-cie`.
+
+WARNING: CIE TN 900:2025 does not exist. This is synthetic training material,
+not a CIE publication. The identifiers of the real CIE publications it cites
+are real; the note itself, its committee and its content are invented.
+
+* `metanorma.yml` — collection config (single document)
+* `sources/cie-tn-900-2025.adoc` — the note; header complete, body deliberately
+  short so the labs have room to extend it
+
+The register record for this note is `CIETN9002025` in
+link:../cie-register.yml[cie-register.yml].
+
+== The brief (Lab 2)
+
+Programme 2 Module 2 (Lab 2) starts from a brief and sets the header
+attributes. This is that brief.
+
+[cols="2,3"]
+|===
+|Document type |CIE Technical Note
+|Document number |900
+|Year |2025
+|Language |English
+|Co-publication |none
+|Part number |none
+|DOI |10.25039/tn.900.2025
+|ISBN |978-3-902842-99-2
+|Title |Reporting Colour-Quality Metrics in LED Luminaire Data Sheets
+|===
+
+The identifier the brief produces is `CIE TN 900:2025`: `:doctype:
+technical-note` prints the `TN` marker between `CIE` and the number, and a
+Technical Note carries no language code in its identifier (only the
+International Standards do, as `/E`, `/F`, `/G`).
+
+Variations the lab asks learners to try on a copy of the header:
+
+* `:doctype: international-standard` with `:language: en` — prints `CIE S
+  900/E:2025`; the `S` marker and the `/E` language code belong to the
+  International Standards, not to the Technical Notes;
+* `:doctype: international-standard` with `:partnumber: 1` — prints
+  `CIE S 900-1/E:2025`;
+* `:doctype: technical-report` — prints `CIE 900:2025`, with no type marker
+  and no language code;
+* `:copublisher: ISO` on a standard or report doctype — prints the CIE-led
+  joint identifier (a Technical Note has no co-publication form);
+* `:language: fr` — the localized labels follow the document language; on a
+  standard the identifier language code follows too (`/F`).
+
+== Which lab uses what
+
+[cols="2,3"]
+|===
+|Lab 2 (Module 2) |The brief above; set and vary the header attributes, compile, check the generated identifier and the localized labels.
+|Lab 3 (Module 3) |Add two clauses and a term entry to the note; anchor them, cross-reference one, set the term's source.
+|Lab 4 (Module 4) |Add a table with a spanning cell, a figure with a caption and anchor, and a `stem` formula with an anchor; reference one of them.
+|Lab 5 (Module 5) |Build link:../cie-note-broken/README.adoc[the sabotaged copy], clear its warnings, add a reviewer comment and a TODO, record the disposition.
+|Lab 6 (Module 6) |Compile one `mn-samples-cie` note end-to-end and compare with the published output.
+|===
+
+== Build
+
+----
+metanorma compile -t cie -x html,pdf sources/cie-tn-900-2025.adoc
+----
+
+The pristine build must pass before the first lab instruction.

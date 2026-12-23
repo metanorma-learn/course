@@ -112,7 +112,8 @@ Decide, record, apply; never silently pick one.
 
 *Steps.*
 
-. Import the fixture extract one record per Publication ID with provenance.
+. Import the fixture extract (`fixtures/cie-lead-database-extract.csv`) one
+  record per Publication ID, with the `source_sheet` column as provenance.
 . Find a duplicate and a conflict; decide each.
 . Record the decisions in the reconciliation report.
 . Re-export and verify the reconciled records.

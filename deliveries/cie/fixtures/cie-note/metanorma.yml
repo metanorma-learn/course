@@ -1,0 +1,6 @@
+metanorma:
+  collection:
+    organization: "International Commission on Illumination"
+    name: "CIE TN 900:2025 — training fixture"
+    build:
+      - sources/cie-tn-900-2025.adoc

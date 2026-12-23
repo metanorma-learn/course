@@ -1,0 +1,137 @@
+= Reporting Colour-Quality Metrics in LED Luminaire Data Sheets
+:docnumber: 900
+:edition: 1
+:copyright-year: 2025
+:published-date: 2025-03
+:language: en
+:title-main-en: Reporting Colour-Quality Metrics in LED Luminaire Data Sheets
+:doctype: technical-note
+:docstage: 60
+:docsubstage: 60
+:doi: 10.25039/tn.900.2025
+:isbn: 978-3-902842-99-2
+:toc:
+:sectnumlevels: 3
+:stem:
+:xrefstyle: short
+:appendix-caption: Annex
+:appendix-refsig: Annex
+:section-refsig: Clause
+:table-caption: Table
+:example-caption: Figure
+:docfile: cie-tn-900-2025.adoc
+:imagesdir: images
+:block-unnumbered: table
+:mn-document-class: cie
+:mn-output-extensions: xml,html,pdf,rxl
+:local-cache-only:
+:data-uri-image:
+
+// ---------------------------------------------------------------------------
+// SYNTHETIC TRAINING FIXTURE — not a CIE publication.
+//
+// CIE TN 900:2025 does not exist. This document is the authoring fixture of the
+// CIE training programmes (deliveries/cie/, Programme 2), written in the CIE
+// flavour (`:mn-document-class: cie`) after the document skeleton of
+// metanorma/mn-samples-cie. It is register record CIETN9002025 in
+// ../cie-register.yml.
+//
+// It is deliberately short and incomplete: the Programme 2 labs add to it
+// (Lab 2 the identifiers, Lab 3 clauses and a term entry, Lab 4 a table, a
+// figure and a formula, Lab 5 comments and dispositions).
+// ---------------------------------------------------------------------------
+
+[[foreword]]
+.Foreword
+
+CIE Technical Notes (TN) are concise informative technical papers, which either have been prepared by a TC, in which case they will usually form only a part of the outputs from that TC, or through the auspices of a Division Reportership.
+
+This Technical Note has been prepared by CIE Technical Committee 1-90 of Division 1 "Vision and Colour". It has been approved by the Board of Administration and Division 1 of CIE. The document reports on current knowledge and experience within the specific field of light and lighting described, and is intended to be used by all with an interest in excellence in light and lighting. The information provided here is advisory, and not mandatory.
+
+Any mention of organizations or products does not imply endorsement by the CIE. Whilst every care has been taken in the compilation of any lists, up to the time of going to press, these may not be comprehensive.
+
+WARNING: This document is a synthetic training fixture. CIE TN 900:2025 does not exist and this text is not a CIE publication; it is the authoring exercise of the CIE training programmes, in the CIE Metanorma flavour.
+
+[[clause-1]]
+[heading=clause]
+== Introduction
+
+Manufacturers of LED luminaires state colour quality on data sheets in a variety of ways, and the metrics they choose are not always comparable. Two data sheets may quote the same correlated colour temperature (CCT) while reporting fidelity, gamut and colour rendition in different notations, or reporting only some of them. A reader comparing luminaires across suppliers then has to reconcile the metrics before the colour data can be used at all.
+
+This Technical Note sets out a minimum set of colour-quality metrics for LED luminaire data sheets, the notation to report each of them in, and the measurement conditions under which the values are valid. It does not define any new metric; it restates the metrics already standardized by the CIE and says how they are to be presented together.
+
+The note is advisory. It is addressed to luminaire manufacturers, to specifiers who write colour requirements, and to testing laboratories that report colour measurements on request.
+
+[[clause-2]]
+[heading=Terms and definitions]
+== Terminology
+
+[[clause-2-1]]
+=== colour quality
+
+effect of a light source on the colour appearance of objects compared with the colour appearance of the same objects under a reference illuminant
+
+NOTE: Colour quality is not a single quantity. It is characterized by several metrics, of which fidelity and gamut are the two in most common use on luminaire data sheets.
+
+[.source]
+<<CIE2017>>, 3.1, modified: "colour quality" expressed as an effect of a light source rather than of an illuminant
+
+[[clause-2-2]]
+=== colour fidelity
+
+degree to which a light source renders the colours of objects as they would be rendered by a reference illuminant
+
+NOTE: Colour fidelity is quantified by the general colour fidelity index stem:[R]~f~ (<<CIE2017>>) or, in older data sheets, by the general colour rendering index stem:[R]~a~ (<<CIE1995>>).
+
+[.source]
+<<CIE2017>>, 3.2
+
+[[clause-2-3]]
+=== colour gamut
+
+relative range of colours that a light source renders compared with a reference illuminant
+
+NOTE: Colour gamut is quantified by the gamut index stem:[R]~g~ (<<CIE2017>>). It is not a measure of colour fidelity and must not be reported as one.
+
+[.source]
+<<CIE2017>>, 3.3
+
+[[clause-3]]
+[heading=clause]
+== Minimum set of metrics for a data sheet
+
+A data sheet that states colour quality reports at least the following, in this order:
+
+* the correlated colour temperature, to the nearest 10 K, with the chromaticity coordinates from which it was derived;
+* the general colour fidelity index stem:[R]~f~, to one decimal place, with the reference illuminant named;
+* the gamut index stem:[R]~g~, to one decimal place;
+* the chromaticity tolerance, expressed as a step of the n-step stem:[u'v'] circle (<<CIE2014>>) or as a distance from the target chromaticity in the CIE 1976 uniform chromaticity scale diagram.
+
+Where a data sheet also quotes the general colour rendering index stem:[R]~a~, the stem:[R]~f~ value is reported as well; stem:[R]~a~ alone does not satisfy this note.
+
+A metric is reported only if the measurement conditions of <<clause-4>> are met. A value quoted without those conditions is not comparable with any other value and should not be presented as colour-quality data.
+
+[[clause-4]]
+[heading=clause]
+== Measurement conditions
+
+Colour-quality metrics are only comparable when they are measured under the same conditions. The data sheet states, for every value reported:
+
+* the ambient operating temperature of the luminaire, in degrees Celsius (°C);
+* the electrical input condition, including whether the luminaire was operated at its rated input or at a reduced output;
+* the photometric distance used, and whether the measurement was made in a goniophotometer or in an integrating sphere;
+* the spectral bandpass and wavelength step of the spectroradiometer.
+
+The measurement is made after the luminous flux and the chromaticity have stabilized. For a luminaire that is dimmable, the metrics are reported at rated output; metrics at other dimming levels are reported separately and are labelled with the level they apply to.
+
+The reference illuminant for both stem:[R]~f~ and stem:[R]~g~ is the CIE daylight or Planckian illuminant of the same correlated colour temperature as the test source, chosen as described in <<CIE2017>>.
+
+[[references]]
+[bibliography]
+== References
+
+* [[[CIE1995,CIE 1995]]], CIE 1995. _CIE 13.3-1995. Method of measuring and specifying colour rendering properties of light sources_. Vienna: CIE.
+
+* [[[CIE2014,CIE 2014]]], CIE 2014. _CIE TN 001:2014. Chromaticity Difference Specification for Light Sources_. Vienna: CIE. DOI 10.25039/TN.001.2014
+
+* [[[CIE2017,CIE 2017]]], CIE 2017. _CIE 224:2017. Colour Fidelity Index for accurate scientific use_. Vienna: CIE. DOI 10.25039/TR.224.2017

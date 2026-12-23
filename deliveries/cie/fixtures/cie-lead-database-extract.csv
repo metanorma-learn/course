@@ -1,0 +1,11 @@
+publication_id,pubid_cie,title,type,year,status,doi,isbn,source_sheet,row_updated,data_origin
+CIE0152018,CIE 015:2018,Colorimetry 4th Edition,Technical Report,2018,Current,10.25039/tr.015.2018,9783902842138,Publications,2026-02-11,synthetic training fixture
+CIE0152018,CIE 015:2018,Colorimetry 4th Edition,Technical Report,2017,Current,10.25039/tr.015.2018,9783902842138,Technical Reports,2025-11-19,synthetic training fixture
+CIE0152004,CIE 15:2004,Colorimetry 3rd Edition,Technical Report,2004,Superseded,,,Publications,2026-02-11,synthetic training fixture
+CIES025E2015,CIE S 025/E:2015,Test Method for LED Lamps LED Luminaires and LED Modules,International Standard,2015,Current,10.25039/s025.2015,,Standards,2026-02-11,synthetic training fixture
+CIES025SP1E2019,CIE S 025-SP1/E:2019,Test Method for OLED Luminaires and OLED Light Sources,International Standard,2019,Current,10.25039/s025-sp1.2019,,Standards,2026-02-11,synthetic training fixture
+CIE1912010,CIE 191:2010,Recommended System for Mesopic Photometry Based on Visual Performance,Technical Report,2010,Current,,9783901906886,Publications,2026-02-11,synthetic training fixture
+CIE1912010,CIE 191:2010,Recommended System for Mesopic Photometry Based on Visual Performance,Technical Report,2010,Current,,9783901906886,Technical Reports,2026-02-11,synthetic training fixture
+CIE2412020,CIE 241:2020,Recommended Reference Solar Spectra for Industrial Applications,Technical Report,2020,Current,10.25039/tr.241.2020,9783902842909,Publications,2026-02-11,synthetic training fixture
+CIEIS1166412019,ISO/CIE 11664-1:2019,Colorimetry Part 1 CIE standard colorimetric observers,International Standard,2019,Current,10.25039/ds11664-1.2019,,Standards,2026-02-11,synthetic training fixture
+CIETN0122021,CIE TN 012:2021,Guidance on the Measurement of Temporal Light Modulation of Light Sources,Technical Note,2021,Current,10.25039/tn.012.2021,,Technical Notes,2026-02-11,synthetic training fixture

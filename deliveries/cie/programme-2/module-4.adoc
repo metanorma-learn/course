@@ -111,7 +111,8 @@ the CIE conventions. Give a display formula an anchor and reference it.
 
 *Steps.*
 
-. Add a table with a header row and a spanning cell.
+. In the fixture CIE note (`fixtures/cie-note/sources/cie-tn-900-2025.adoc`),
+  add a table with a header row and a spanning cell.
 . Add a figure with caption and anchor.
 . Add a display formula with `stem` and an anchor.
 . Reference one of them from the text; compile and check.

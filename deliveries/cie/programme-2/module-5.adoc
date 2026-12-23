@@ -109,7 +109,9 @@ before the document moves forward; the disposition list is the review record.
 
 *Steps.*
 
-. Build the sabotaged CIE source; read the validation report.
+. Build the sabotaged CIE source
+  (`fixtures/cie-note-broken/sources/cie-tn-900-2025.adoc`); read the
+  validation report.
 . Fix an error and the largest warning class.
 . Add a reviewer comment on a clause and a TODO.
 . Write the disposition for the comment.

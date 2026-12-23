@@ -6,8 +6,10 @@ link:delivery-plan.adoc[delivery-plan.adoc].
 == Before the session
 
 . Confirm access: the Conormis CIE workspace with the fixture register
-  (Programme 1); the Metanorma toolchain with the CIE flavour
-  (`metanorma-cie`, current release) and `mn-samples-cie` (Programme 2).
+  (link:fixtures/cie-register.yml[fixtures/cie-register.yml], Programme 1); the
+  Metanorma toolchain with the CIE flavour (`metanorma-cie`, current release),
+  `mn-samples-cie` and the fixture note
+  (link:fixtures/cie-note/README.adoc[fixtures/cie-note/], Programme 2).
 . Install and smoke-test the toolchain: compile one CIE sample to HTML and PDF.
 
 ----
@@ -15,7 +17,12 @@ metanorma compile -t cie -x html,pdf sources/cie-tn-001-2014.adoc
 ----
 
 . Confirm each participant has the fixture repository and a GitHub account
-  where lab submissions are pushed.
+  where lab submissions are pushed. The fixtures are the four under
+  link:fixtures/README.adoc[fixtures/]: the register export (YAML), the
+  lead-database extract (CSV), the CIE note and its sabotaged copy.
+. Confirm the delivery is intact: `node scripts/build-delivery-manifest.mjs --check`
+  verifies the module, unit and knowledge-check structure and that every
+  fixture path the delivery references exists.
 . Read the programme outline (`programme-1/outline.adoc`,
   `programme-2/outline.adoc`) and the module for the session.
 
@@ -45,12 +52,19 @@ metanorma compile -t cie -x html,pdf sources/cie-tn-001-2014.adoc
   criteria.
 * Participants work in the fixture workspace (Programme 1) or on the fixture
   CIE note / mn-samples-cie (Programme 2), and submit by pushing a branch.
+  The fixtures are under link:fixtures/README.adoc[fixtures/]: the register
+  export `fixtures/cie-register.yml`, the lead-database extract
+  `fixtures/cie-lead-database-extract.csv`, the note
+  `fixtures/cie-note/sources/cie-tn-900-2025.adoc` and its sabotaged copy
+  under `fixtures/cie-note-broken/`.
 * The trainer reviews against the lab's acceptance criteria.
 
 == Records
 
 * Knowledge check results and lab submissions per participant are recorded per
-  `docs/records.adoc`.
+  `docs/records.adoc`, in the cohort record format
+  link:cohort-record.schema.json[cohort-record.schema.json] (see
+  link:cohort-record-example.json[the example]).
 * Completion evidence: all module knowledge checks passed + labs accepted.
 
 == Troubleshooting
@@ -59,7 +73,7 @@ metanorma compile -t cie -x html,pdf sources/cie-tn-001-2014.adoc
 |===
 |The CIE flavour does not load |Install the current `metanorma-cie` release; confirm `:mn-document-class: cie`.
 |A sample does not compile |Compare with the sample's `TRANSCRIPTION-NOTES.adoc`; check the toolchain version (the samples lock to a metanorma release).
-|Missing fixture data |Escalate to the CIE coordinator; do not substitute live CIE data without agreement.
+|Missing fixture data |The four fixtures are in this directory under `fixtures/`; `node scripts/build-delivery-manifest.mjs --check` reports any that is missing. Escalate to the CIE coordinator; do not substitute live CIE data without agreement.
 |===
 
 == Close-out

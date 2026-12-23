@@ -107,7 +107,8 @@ which parties. The export is derived from the register's licence metadata.
 
 *Steps.*
 
-. Generate the ONIX 3.0 record for a fixture publication with its ISBN.
+. Generate the ONIX 3.0 record for a fixture publication with its ISBN
+  (`fixtures/cie-register.yml`; `CIE0152018` and `CIE2412020` both carry one).
 . Produce a distributor price feed.
 . Generate a collective licensing export.
 . Verify all three trace to the register record.

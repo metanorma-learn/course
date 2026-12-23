@@ -1,0 +1,84 @@
+= CIE delivery fixtures
+
+The fixtures the two CIE training programmes run on. They live with the
+delivery, not under `labs/fixtures/` (which holds the MNCA track fixtures).
+
+All four are SYNTHETIC TRAINING DATA. None of them is a CIE system export, and
+CIE TN 900:2025 does not exist. The real CIE publication identifiers, English
+titles, dates, DOIs (Crossref prefix 10.25039) and ISBNs they carry are taken
+from public CIE records; everything else in them is invented. Do not use them as
+a source of CIE metadata, and do not substitute live CIE data for them without
+the CIE coordinator's agreement (link:../runbook.adoc[runbook]).
+
+[cols="3,2,2"]
+|===
+|Fixture |Programme |Used by
+
+|link:cie-register.yml[cie-register.yml] |1 |Labs 1, 2, 4, 5, 6
+|link:cie-lead-database-extract.csv[cie-lead-database-extract.csv] |1 |Lab 3
+|link:cie-note/README.adoc[cie-note/] |2 |Labs 2, 3, 4, 6
+|link:cie-note-broken/README.adoc[cie-note-broken/] |2 |Lab 5
+|===
+
+== cie-register.yml
+
+A synthetic export of the CIE Publication Register: 9 records, one per
+Publication ID, in the field set the metadata model of Programme 1 Module 1
+Unit 1.2 defines — Publication ID, PubID CIE, DOI, ISBN, titles, edition and
+dates, status, division and committee, licence and pricing, relations, and a
+version history per record.
+
+[cols="2,3"]
+|===
+|Format |YAML, one `records` list under a `register` header block
+|Records |9 (8 real CIE publications + the training note `CIETN9002025`)
+|Record key |`publication_id`, the register's record key (one record per Publication ID)
+|===
+
+The relations the labs exercise are all present: supersession
+(`CIE0152018` supersedes `CIE0152004`, which is itself superseded), a
+supplement pair (`CIES025E2015` / `CIES025SP1E2019`), a part of a series
+(`CIEIS1166412019`), and two linked datasets. Records the public sources list
+without a DOI or an ISBN carry none here either — Lab 1 asks learners to say
+which identifier applies where, so the gaps are deliberate.
+
+== cie-lead-database-extract.csv
+
+A synthetic extract of the Excel lead publications database, for the migration
+lab (Programme 1 Module 3, Lab 3). Comma-separated, one row per lead-database
+entry, with a `source_sheet` column for provenance and a constant
+`data_origin` column marking the data as synthetic.
+
+Two reconciliation problems are seeded:
+
+* a duplicate — `CIE1912010` appears identically on the `Publications` and
+  `Technical Reports` sheets;
+* a conflict — `CIE0152018` is dated 2018 on one sheet and 2017 on the other.
+
+A third difference is left for the learner to find: `CIE1912010` has a DOI in
+the register and none in the extract, and `CIETN9002025` is in the register and
+not in the extract at all.
+
+== cie-note/
+
+The CIE Technical Note the Programme 2 labs author, in the CIE flavour
+(`:mn-document-class: cie`), on the document skeleton of
+`metanorma/mn-samples-cie`. Its README carries the brief Programme 2 Module 2
+(Lab 2) starts from. link:cie-note/README.adoc[cie-note/README.adoc].
+
+== cie-note-broken/
+
+The same note with a set of authoring defects deliberately introduced, for the
+validation lab (Programme 2 Module 5, Lab 5).
+link:cie-note-broken/README.adoc[cie-note-broken/README.adoc] lists each defect
+and the report message it raises.
+
+== Manifest and records
+
+* link:../manifest.json[manifest.json] — the delivery manifest, built by
+  `node scripts/build-delivery-manifest.mjs` and checked by its `--check` mode.
+  It lists these fixture paths and checks that each exists.
+* link:../cohort-record.schema.json[cohort-record.schema.json] — the cohort
+  record format, with
+  link:../cohort-record-example.json[cohort-record-example.json] as a worked
+  example.

@@ -141,7 +141,8 @@ Wrong language = wrong labels and wrong identifier suffix.
 
 *Steps.*
 
-. From the fixture brief, choose the document type and set the header attributes (doctype, docnumber, year, language).
+. From the fixture brief (`fixtures/cie-note/README.adoc`), choose the document
+  type and set the header attributes (doctype, docnumber, year, language).
 . Compile and check the generated CIE identifier.
 . Add a partnumber or a co-publication attribute from the brief and verify.
 . Check the labels appear in the document language.

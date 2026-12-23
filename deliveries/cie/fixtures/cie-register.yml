@@ -1,0 +1,366 @@
+# -----------------------------------------------------------------------------
+# CIE Publication Register — FIXTURE EXPORT (SYNTHETIC TRAINING DATA)
+# -----------------------------------------------------------------------------
+#
+# This is NOT a CIE system export. It is a small synthetic fixture built for
+# the CIE training programmes (deliveries/cie/, Programme 1), so that learners
+# can read, edit, validate, reconcile and export register records without
+# touching live CIE data. Do not use it as a source of CIE publication
+# metadata.
+#
+# What is real: the publication identifiers (PubID CIE), English titles,
+# publication dates, DOIs (Crossref prefix 10.25039) and ISBNs are taken from
+# public CIE records (Crossref, relaton/relaton-data-cie). Verified 2026-12.
+#
+# What is invented: `publication_id` follows the record-id form used by
+# relaton/relaton-data-cie (CIE's own Excel lead-database keys are not
+# public); `division`, `committee`, `pages`, `price`, `licence`, `provenance`
+# and the record history blocks are illustrative, as are the French and German
+# title variants on CIE 015:2018 and record CIE TN 900:2025, which exists only
+# as the Programme 2 authoring fixture (fixtures/cie-note/). Records the public
+# sources list without a DOI or ISBN carry none here either.
+#
+# One record per Publication ID (deliveries/cie/programme-1/module-1.adoc,
+# Unit 1.1). The field set follows the publication metadata model of Unit 1.2:
+# identifiers, titles, editions and dates, status, committees and divisions,
+# licence and pricing metadata, relations (parts, supplements, corrigenda,
+# supersession, linked datasets).
+#
+# Companion fixtures:
+#   cie-lead-database-extract.csv  — the Excel lead-database extract that
+#                                   Programme 1 Module 3 (Lab 3) reconciles
+#                                   against this register.
+#   cie-note/                      — the CIE Technical Note that Programme 2
+#                                   authors; it is record CIETN9002025 below.
+# -----------------------------------------------------------------------------
+
+register:
+  id: cie-publication-register
+  name: CIE Publication Register
+  flavor: cie
+  export_version: 1
+  exported_at: 2026-12-01
+  record_count: 9
+  identifier_namespaces:
+    publication_id: register record key, one per publication
+    pubid_cie: CIE publication number (PubID CIE scheme)
+    doi: Crossref, CIE prefix 10.25039
+    isbn: ISBN-13, CIE publisher prefixes 978-3-901906 and 978-3-902842
+
+records:
+
+  # --- Technical Report, current, supersedes an earlier edition -------------
+  - publication_id: CIE0152018
+    pubid_cie: CIE 015:2018
+    doi: 10.25039/tr.015.2018
+    isbn: 978-3-902842-13-8
+    type: technical-report
+    status: current
+    edition: "4"
+    title:
+      en: Colorimetry, 4th Edition
+      fr: Colorimétrie, 4e édition
+      de: Colorimetrie, 4. Auflage
+    published: 2018-10
+    language: [en]
+    division: "1"
+    committee: TC 1-48
+    pages: 111
+    licence:
+      id: cie-standard-licence
+      commercial: true
+    price:
+      currency: EUR
+      amount: 132
+    relations:
+      - type: supersedes
+        to: CIE0152004
+      - type: dataset
+        to: CIE0152018-TABLES
+        note: Colorimetric tables made available to purchasers
+    provenance:
+      source: cie-webshop
+      captured_at: 2026-11-04
+    history:
+      - version: 3
+        at: 2026-11-04
+        by: registry-editor
+        change: DOI and ISBN verified against Crossref
+      - version: 2
+        at: 2026-06-18
+        by: registry-editor
+        change: German title added
+      - version: 1
+        at: 2026-03-02
+        by: migration
+        change: Record imported from the lead publications database
+
+  # --- Technical Report, superseded: kept for the citation record ----------
+  - publication_id: CIE0152004
+    pubid_cie: CIE 15:2004
+    type: technical-report
+    status: superseded
+    edition: "3"
+    title:
+      en: Colorimetry, 3rd Edition
+    published: 2004-07
+    language: [en]
+    division: "1"
+    committee: TC 1-48
+    pages: 82
+    licence:
+      id: cie-standard-licence
+      commercial: true
+    price:
+      currency: EUR
+      amount: 0
+    relations:
+      - type: superseded-by
+        to: CIE0152018
+    provenance:
+      source: lead-publications-database
+      captured_at: 2026-03-02
+    history:
+      - version: 2
+        at: 2026-06-18
+        by: registry-editor
+        change: Status set to superseded on publication of CIE 015:2018
+      - version: 1
+        at: 2026-03-02
+        by: migration
+        change: Record imported from the lead publications database
+
+  # --- International Standard with a supplement -----------------------------
+  - publication_id: CIES025E2015
+    pubid_cie: CIE S 025/E:2015
+    doi: 10.25039/s025.2015
+    type: international-standard
+    status: current
+    edition: "1"
+    title:
+      en: Test Method for LED Lamps, LED Luminaires and LED Modules
+    published: 2015-03
+    language: [en]
+    division: "2"
+    committee: TC 2-63
+    pages: 32
+    licence:
+      id: cie-standard-licence
+      commercial: true
+    price:
+      currency: EUR
+      amount: 88
+    relations:
+      - type: supplement
+        to: CIES025SP1E2019
+    provenance:
+      source: cie-webshop
+      captured_at: 2026-11-04
+    history:
+      - version: 1
+        at: 2026-03-02
+        by: migration
+        change: Record imported from the lead publications database
+
+  # --- Supplement to CIE S 025/E:2015 ---------------------------------------
+  - publication_id: CIES025SP1E2019
+    pubid_cie: CIE S 025-SP1/E:2019
+    doi: 10.25039/s025-sp1.2019
+    type: international-standard
+    status: current
+    edition: "1"
+    title:
+      en: Test Method for OLED Luminaires and OLED Light Sources
+    published: 2019-11
+    language: [en]
+    division: "2"
+    committee: TC 2-63
+    pages: 28
+    licence:
+      id: cie-standard-licence
+      commercial: true
+    price:
+      currency: EUR
+      amount: 88
+    relations:
+      - type: supplement-of
+        to: CIES025E2015
+    provenance:
+      source: cie-webshop
+      captured_at: 2026-11-04
+    history:
+      - version: 1
+        at: 2026-03-02
+        by: migration
+        change: Record imported from the lead publications database
+
+  # --- Technical Report, mesopic photometry ---------------------------------
+  - publication_id: CIE1912010
+    pubid_cie: CIE 191:2010
+    doi: 10.25039/tr.191.2010
+    isbn: 978-3-901906-88-6
+    type: technical-report
+    status: current
+    edition: "1"
+    title:
+      en: Recommended System for Mesopic Photometry Based on Visual Performance
+    published: 2010-09
+    language: [en]
+    division: "1"
+    committee: TC 1-37
+    pages: 96
+    licence:
+      id: cie-standard-licence
+      commercial: true
+    price:
+      currency: EUR
+      amount: 96
+    relations: []
+    provenance:
+      source: cie-webshop
+      captured_at: 2026-11-04
+    history:
+      - version: 2
+        at: 2026-11-04
+        by: registry-editor
+        change: DOI added; record had no DOI since migration
+      - version: 1
+        at: 2026-03-02
+        by: migration
+        change: Record imported from the lead publications database
+
+  # --- Technical Report with a linked dataset -------------------------------
+  - publication_id: CIE2412020
+    pubid_cie: CIE 241:2020
+    doi: 10.25039/tr.241.2020
+    isbn: 978-3-902842-90-9
+    type: technical-report
+    status: current
+    edition: "1"
+    title:
+      en: Recommended Reference Solar Spectra for Industrial Applications
+    published: 2020-09
+    language: [en]
+    division: "4"
+    committee: TC 4-52
+    pages: 44
+    licence:
+      id: cie-standard-licence
+      commercial: true
+    price:
+      currency: EUR
+      amount: 72
+    relations:
+      - type: dataset
+        to: CIE2412020-SPECTRA
+        note: Reference solar spectra, machine-readable
+    provenance:
+      source: cie-webshop
+      captured_at: 2026-11-04
+    history:
+      - version: 2
+        at: 2026-11-04
+        by: registry-editor
+        change: Linked dataset relation added
+      - version: 1
+        at: 2026-03-02
+        by: migration
+        change: Record imported from the lead publications database
+
+  # --- ISO/CIE dual-logo International Standard, part of a series -----------
+  - publication_id: CIEIS1166412019
+    pubid_cie: ISO/CIE 11664-1:2019
+    doi: 10.25039/ds11664-1.2019
+    type: international-standard
+    status: current
+    edition: "1"
+    partnumber: "1"
+    title:
+      en: "Colorimetry — Part 1: CIE standard colorimetric observers"
+    published: 2019-06
+    language: [en]
+    copublisher: ISO
+    division: "1"
+    committee: TC 1-48
+    pages: 20
+    licence:
+      id: cie-standard-licence
+      commercial: true
+    price:
+      currency: CHF
+      amount: 118
+    relations:
+      - type: part-of
+        to: ISO-CIE-11664-SERIES
+    provenance:
+      source: iso-copublication
+      captured_at: 2026-11-12
+    history:
+      - version: 1
+        at: 2026-11-12
+        by: registry-editor
+        change: Record created from the ISO co-publication listing
+
+  # --- Technical Note -------------------------------------------------------
+  - publication_id: CIETN0122021
+    pubid_cie: CIE TN 012:2021
+    doi: 10.25039/tn.012.2021
+    type: technical-note
+    status: current
+    edition: "1"
+    title:
+      en: Guidance on the Measurement of Temporal Light Modulation of Light Sources
+    published: 2021-04
+    language: [en]
+    division: "2"
+    committee: TC 2-89
+    pages: 22
+    licence:
+      id: cie-open-licence
+      commercial: false
+    price:
+      currency: EUR
+      amount: 0
+    relations: []
+    provenance:
+      source: cie-webshop
+      captured_at: 2026-11-04
+    history:
+      - version: 1
+        at: 2026-03-02
+        by: migration
+        change: Record imported from the lead publications database
+
+  # --- Training fixture only: the Programme 2 authoring note ---------------
+  # Not a CIE publication. This record backs deliveries/cie/fixtures/cie-note/,
+  # the note the Programme 2 labs author; Programme 1 learners use it for the
+  # edit / validate / history exercises (Labs 2 and 6).
+  - publication_id: CIETN9002025
+    pubid_cie: CIE TN 900:2025
+    doi: 10.25039/tn.900.2025
+    isbn: 978-3-902842-99-2
+    type: technical-note
+    status: current
+    edition: "1"
+    title:
+      en: Reporting Colour-Quality Metrics in LED Luminaire Data Sheets
+    published: 2025-03
+    language: [en]
+    division: "1"
+    committee: TC 1-90
+    pages: 6
+    licence:
+      id: cie-open-licence
+      commercial: false
+    price:
+      currency: EUR
+      amount: 0
+    relations: []
+    provenance:
+      source: training-fixture
+      captured_at: 2026-12-01
+    history:
+      - version: 1
+        at: 2026-12-01
+        by: trainer
+        change: Training fixture record created

@@ -124,7 +124,8 @@ against the expected records and documented: ownership, shape, export.
 
 *Steps.*
 
-. Generate a publication's catalogue page from its register record.
+. Generate a publication's catalogue page from its record in
+  `fixtures/cie-register.yml`.
 . Produce the Crossref deposit and schema.org metadata for one record.
 . Export its Relaton citation.
 . Generate the public dataset; verify it against the expected records.
