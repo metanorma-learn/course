@@ -5,4 +5,5 @@ link:../motc/README.adoc) for delivery channels.
 
 * link:iho/[IHO Metanorma Project-2] — IHO e-Learning Centre programmes 1 and 2:
   outlines, delivery spec.
-* link:cie/[CIE training programmes] — two CIE-tailored programmes: outlines, modules, delivery plan, runbook.
+* link:cie/[CIE training programmes] — two CIE-tailored programmes: outlines, modules,
+  delivery plan, runbook, fixtures, delivery manifest, cohort record format.

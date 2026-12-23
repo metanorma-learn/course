@@ -44,6 +44,10 @@ All notable changes to the metanorma-learn/course repository.
   exam tasks, 20-item practice sets, cram sheets, Open Badges 3.0 achievements.
 - Deliveries: IHO (outlines, delivery spec) and CIE (two programmes, outlines,
   modules, delivery plan, runbook).
+- CIE delivery fixtures: synthetic Publication Register export, lead-database
+  extract, the CIE note and its sabotaged copy; `deliveries/cie/manifest.json`
+  (`scripts/build-delivery-manifest.mjs`, with a `--check` mode) and the cohort
+  record schema with an example.
 - Labs: template repo, graders, fixtures A/B/C.
 - Instructor kit (bootcamps for all tracks, answer key, RC- trainer);
   versioning, governance, records and FAQ docs.
