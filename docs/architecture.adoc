@@ -60,8 +60,9 @@ metanorma-learn/
 │   ├── credentials/         Open Badges 3.0 achievement, registry schema
 │   ├── instructor-kit/      instructor-led kit + RC- training
 │   ├── labs/                lab model and fixtures
-│   ├── scripts/             build-manifest.mjs
-│   ├── manifest.json        generated MOTC manifest (tracks → modules → units)
+│   ├── scripts/             build-manifest.mjs, audit.py
+│   ├── manifest.json        generated MOTC manifest (tracks → modules → units,
+│   │                        with module outcomes and unit capability IDs)
 │   └── capability-map.yml   MNC blueprint domains ↔ MOTC units
 └── learn-site/              self-serve site, generated from course/motc
 ----
@@ -78,7 +79,8 @@ live inside `course` until a separate repository is justified.
   a lab.
 * Tracks: `author` (MNCA — 11 modules), `editorial` (IHO Programme 2 delivery — 7), `publisher` (MNCP — 9), `model-driven` (MNCM — 7), `developer` (MNCD — 7). The editorial track is delivery-specific and is not mapped to an MNC credential.
 * A *capability map* links the MNC blueprint domains to MOTC units, so
-  practice diagnostics can point back to the units to revise.
+  practice diagnostics can point back to the units to revise. The generated
+  manifest carries the mapping as per-unit capability IDs.
 * Units carry stable IDs (`motc/<track>/<module>.<unit>`) that deliveries and
   the site refer to.
 
@@ -157,9 +159,19 @@ live inside `course` until a separate repository is justified.
 
 == Cross-cutting
 
-* One source: MOTC in AsciiDoc; a generated manifest (tracks → modules →
-  units → objectives → knowledge checks → labs → capability IDs) feeds the
-  site, the LMS and the slides.
+* One source: MOTC in AsciiDoc; a generated manifest (`scripts/build-manifest.mjs`)
+  feeds the site, the LMS and the slides. Its shape today is
+  `tracks → modules → units`, where a module carries its `outcomes`, its
+  `knowledge_check` and its `labs`, and a unit carries `id`, `title`, `minutes`
+  and the `capabilities` (capability IDs, `MNCA/D1`…) that `capability-map.yml`
+  maps to it.
+* *Per-unit objectives are planned, not authored:* the module sources state
+  outcomes per module (`== Module outcomes`), so the manifest carries them per
+  module. Per-unit objectives are added once the module sources carry them —
+  they are not derived or invented at build time.
+* `scripts/audit.py` re-derives all of it from the sources on every run: the
+  manifest, the module and delivery outlines, the capability map, the practice
+  sets, the credentials, the labs and the links.
 * Versioning: semver for MOTC and certifications; changelog; deprecation and
   sunset policy.
 * Learner records: xAPI / CLR or a lean record; privacy; portable credentials.

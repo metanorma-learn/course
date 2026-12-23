@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // Build the MOTC manifest from the AsciiDoc module sources.
 // The manifest is the single machine-readable catalogue of the course:
-// tracks -> modules -> units / knowledge checks / labs.
+// tracks -> modules (outcomes) -> units (capability IDs) / knowledge checks / labs.
+// Capability IDs come from capability-map.yml; unit objectives are not authored
+// in the module sources and are therefore not emitted (see docs/architecture.adoc).
 // Usage: node scripts/build-manifest.mjs [--out manifest.json]
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -105,6 +107,79 @@ function parseLabs(text) {
   return labs;
 }
 
+// Parse the `== Module outcomes` bullets: the objectives a module states.
+// A bullet may continue on an indented line.
+function parseOutcomes(text) {
+  const out = [];
+  for (const line of section(text, 'Module outcomes').split('\n')) {
+    const m = /^\* (.*)$/.exec(line);
+    if (m) { out.push(m[1].trim()); continue; }
+    if (out.length && line.trim() && /^\s+\S/.test(line)) {
+      out[out.length - 1] += ' ' + line.trim();
+    }
+  }
+  return out;
+}
+
+// capability-map.yml is read with a deliberately small YAML subset — block
+// maps, "- item" sequences, "[a, b]" flow sequences, quoted scalars, comments —
+// because the manifest build has no dependencies. audit.py re-derives the same
+// mapping from the real file and compares it with the manifest.
+function parseYamlSubset(text) {
+  const lines = text.split('\n')
+    .map((l) => l.replace(/\s+#.*$/, ''))
+    .filter((l) => l.trim() && !l.trim().startsWith('#'));
+  let pos = 0;
+  const indentOf = (line) => line.length - line.trimStart().length;
+  const scalar = (s) => {
+    s = s.trim();
+    if (/^\[.*\]$/.test(s)) return s.slice(1, -1).split(',').map(scalar).filter((x) => x !== '');
+    if (/^(["']).*\1$/.test(s)) return s.slice(1, -1);
+    return /^\d+$/.test(s) ? Number(s) : s;
+  };
+  const node = (minIndent) => {
+    if (pos >= lines.length || indentOf(lines[pos]) <= minIndent) return null;
+    return /^-\s/.test(lines[pos].trimStart()) ? seq(indentOf(lines[pos])) : map(indentOf(lines[pos]));
+  };
+  const seq = (indent) => {
+    const out = [];
+    while (pos < lines.length && indentOf(lines[pos]) === indent && /^-\s/.test(lines[pos].trimStart())) {
+      const item = lines[pos].trimStart().slice(1).trim();
+      pos += 1;
+      out.push(item ? scalar(item) : node(indent));
+    }
+    return out;
+  };
+  const map = (indent) => {
+    const out = {};
+    while (pos < lines.length && indentOf(lines[pos]) === indent) {
+      const m = /^([A-Za-z0-9_.-]+):(.*)$/.exec(lines[pos].trimStart());
+      if (!m) break;
+      pos += 1;
+      if (m[2].trim()) { out[m[1]] = scalar(m[2]); continue; }
+      // a block sequence may sit at its key's own indent
+      out[m[1]] = (pos < lines.length && indentOf(lines[pos]) === indent && /^-\s/.test(lines[pos].trimStart()))
+        ? seq(indent) : node(indent);
+    }
+    return out;
+  };
+  return node(-1);
+}
+
+// unit id -> sorted capability IDs ("<credential>/<domain>") of that unit
+function capabilityIndex(capabilityMap) {
+  const idx = {};
+  for (const [cred, c] of Object.entries(capabilityMap.credentials || {})) {
+    for (const [dom, d] of Object.entries(c.domains || {})) {
+      for (const u of d.units || []) (idx[u] = idx[u] || []).push(`${cred}/${dom}`);
+    }
+  }
+  for (const u of Object.keys(idx)) idx[u].sort();
+  return idx;
+}
+
+const capIndex = capabilityIndex(parseYamlSubset(readFileSync(join(root, 'capability-map.yml'), 'utf8')));
+
 const manifest = {
   name: 'Metanorma Official Training Course',
   version: '0.1',
@@ -124,7 +199,10 @@ for (const track of TRACK_ORDER) {
     const moduleNo = tm ? Number(tm[1]) : Number(file.match(/\d+/)[0]);
     const attrs = {};
     for (const am of text.matchAll(/^:([a-z-]+):\s*(.+)$/gm)) attrs[am[1]] = am[2].trim();
-    const units = parseUnits(text);
+    const units = parseUnits(text).map((u) => ({
+      ...u,
+      capabilities: capIndex[`${track}/${u.id}`] || [],
+    }));
     const kc = parseKnowledgeCheck(text);
     modules.push({
       id: `${track}/${moduleNo}`,
@@ -134,6 +212,7 @@ for (const track of TRACK_ORDER) {
       units,
       knowledge_check: kc,
       labs: parseLabs(text),
+      outcomes: parseOutcomes(text),
       ...(attrs.start === 'true' ? { start: true } : {}),
       source: `motc/${track}/${file}`,
     });
@@ -145,7 +224,10 @@ writeFileSync(outFile, JSON.stringify(manifest, null, 2) + '\n');
 const nMod = manifest.tracks.reduce((a, t) => a + t.modules.length, 0);
 const nUnit = manifest.tracks.reduce((a, t) => a + t.modules.reduce((b, m) => b + m.units.length, 0), 0);
 const nKc = manifest.tracks.reduce((a, t) => a + t.modules.reduce((b, m) => b + m.knowledge_check.length, 0), 0);
-console.log(`manifest: ${nMod} modules, ${nUnit} units, ${nKc} knowledge-check items -> ${outFile}`);
+const nCap = manifest.tracks.reduce((a, t) => a + t.modules.reduce((b, m) => b + m.units.reduce((c, u) => c + u.capabilities.length, 0), 0), 0);
+const nOut = manifest.tracks.reduce((a, t) => a + t.modules.reduce((b, m) => b + m.outcomes.length, 0), 0);
+console.log(`manifest: ${nMod} modules, ${nUnit} units, ${nKc} knowledge-check items, ` +
+  `${nOut} module outcomes, ${nCap} capability mappings -> ${outFile}`);
 
 // sanity: every knowledge check has 4 options and an answer
 let bad = 0;
@@ -153,3 +235,10 @@ for (const t of manifest.tracks) for (const m of t.modules) for (const k of m.kn
   if (k.options.length !== 4 || !k.answer) bad++;
 }
 if (bad) console.error(`WARNING: ${bad} knowledge-check items malformed`);
+
+// sanity: every unit of capability-map.yml is in the manifest, and the
+// capability map yielded mappings at all (a parse that finds nothing is a bug)
+const known = new Set(manifest.tracks.flatMap((t) => t.modules.flatMap((m) => m.units.map((u) => `${t.id}/${u.id}`))));
+const unknown = Object.keys(capIndex).filter((u) => !known.has(u));
+if (unknown.length) console.error(`WARNING: capability-map.yml names units outside the manifest: ${unknown.join(', ')}`);
+if (!nCap) console.error('WARNING: no unit carries a capability ID — capability-map.yml was not read');
