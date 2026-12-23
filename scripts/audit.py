@@ -171,7 +171,7 @@ def bullets(lines):
 
 
 def parse_units(lines):
-    """`=== Unit m.n — title` headings and their video minutes."""
+    """`=== Unit m.n — title` headings and their lesson minutes."""
     units, cur = [], None
     for line in lines:
         m = re.match(r"^=== Unit ([\d.]+)\s+—\s+(.*)$", line)
@@ -183,7 +183,9 @@ def parse_units(lines):
             cur = None
             continue
         if cur and cur["minutes"] is None:
-            v = re.search(r"\*Video lesson\s+—\s+(\d+)\s+min\*", line)
+            # Same shape as build-manifest.mjs: the label text is free ("Lesson",
+            # "Video lesson"), only the "*… — N min*" form matters.
+            v = re.match(r"^\*[^*\n]+?\s+—\s+(\d+)\s+min\*$", line.strip())
             if v:
                 cur["minutes"] = int(v.group(1))
     return units
@@ -263,7 +265,7 @@ def check_module(src, kc_items=KC_ITEMS):
         if not u["title"]:
             issue(f"{where}: unit {u['id']} has no title")
         if not u["minutes"]:
-            issue(f"{where}: unit {u['id']} states no video minutes")
+            issue(f"{where}: unit {u['id']} states no lesson minutes")
     if "units" in attrs and num(attrs["units"]) != got["units"]:
         issue(f"{where}: :units: {attrs['units']} != {got['units']} unit headings")
 
