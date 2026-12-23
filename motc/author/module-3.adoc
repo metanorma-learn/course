@@ -17,7 +17,7 @@
 
 === Unit 3.1 — Document header anatomy: identifier, docnumber, edition, language, flavor attributes (examples)
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 Every Metanorma document opens with a header: the title line (`= …`) and a block
 of attributes that identify the document.
@@ -53,7 +53,7 @@ the branding, labels and document elements that flavor's publications use. The
 
 === Unit 3.2 — Sections, clause structure, cross-references and anchors
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Sections are AsciiDoc headings: `==` for a clause, `===` for a subclause, and so
 on. Numbering is generated — write the title, not the number.
@@ -84,7 +84,7 @@ same way.
 
 === Unit 3.3 — Tables, figures, formulas (stem)
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Tables are delimited blocks with a column specification:
 
@@ -126,7 +126,7 @@ TVU_max(d) = sqrt(a^2 + (b times d)^2)
 
 === Unit 3.4 — Terms and definitions clauses
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A terms and definitions clause is a list of entries. In Metanorma:
 
@@ -154,7 +154,7 @@ cross-referenced from anywhere in the document.
 
 === Unit 3.5 — Bibliography and citations with Relaton
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 References are not typed by hand: they are *entries* that Metanorma resolves with
 Relaton, given an identifier.
