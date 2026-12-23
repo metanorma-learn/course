@@ -22,6 +22,12 @@ jobs:
           node scripts/build-manifest.mjs
           node scripts/build-answer-key.mjs
           git diff --exit-code manifest.json instructor-kit/knowledge-check-answers.adoc
+      - name: Rebuild the CIE delivery manifest and check it is current
+        run: |
+          node scripts/build-delivery-manifest.mjs
+          git diff --exit-code deliveries/cie/manifest.json
+      - name: Check the CIE delivery structure
+        run: node scripts/build-delivery-manifest.mjs --check
       - name: Consistency audit
         run: python3 scripts/audit.py
       - name: Verify the credential example
