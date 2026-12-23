@@ -1,0 +1,26 @@
+Educational content license
+
+Unless a file carries its own license notice, the educational content of
+this repository is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0):
+
+  motc/            course modules of the Metanorma Official Training Course
+  deliveries/      CIE and IHO programme deliveries
+  certifications/  blueprints, handbooks, exam tasks, practice sets
+  credentials/     credential definitions and Open Badges achievements
+  instructor-kit/  slides, facilitator notes, answer keys
+  labs/            lab templates, graders and fixtures
+  docs/, README    prose documentation
+  manifest.json    generated catalogue of the above
+
+Copyright (c) 2026 Ribose Group Inc.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided that you give appropriate credit, provide a link to
+the license, and indicate if changes were made.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Legal code:       https://creativecommons.org/licenses/by/4.0/legalcode
+
+The software in this repository (scripts/, .github/) is licensed separately
+under the MIT License; see LICENSE.
