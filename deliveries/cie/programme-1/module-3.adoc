@@ -15,7 +15,7 @@
 
 === Unit 3.1 — Receiving the Excel lead database
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The CIE supplies its Excel lead publications database. The workbook is the
 starting point, not the destination: the register replaces it, and the
@@ -31,7 +31,7 @@ Every imported record carries its provenance: the workbook row it came from.
 
 === Unit 3.2 — Importing one record per Publication ID with provenance
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The import is per Publication ID: one record, with provenance, and the
 register's validation applied. Rows that do not resolve to a Publication ID
@@ -45,7 +45,7 @@ are reported, not silently dropped.
 
 === Unit 3.3 — Duplicates, conflicts and gaps — decisions recorded
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The reconciliation surfaces duplicates, conflicting values, and gaps. Each is
 decided and the decision is recorded — in the reconciliation report and in the

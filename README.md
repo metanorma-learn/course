@@ -64,7 +64,8 @@ audit with `python3 scripts/audit.py`.
 
 The canonical curriculum is the MOTC (`motc/`). Delivery formats are renderings
 of it: the self-serve site, instructor-led bootcamps, and LMS deployments
-(e.g. the IHO e-Learning Centre: one LMS topic per module, one video lesson
-per unit, unit quizzes as knowledge checks, the exam's hands-on tasks run in
-the lab environment with submissions graded against the same rubric).
+(e.g. the IHO e-Learning Centre: one LMS topic per module, one lesson per unit —
+the unit videos are planned, not yet produced — unit quizzes as knowledge
+checks, the exam's hands-on tasks run in the lab environment with submissions
+graded against the same rubric).
 Rendering specs live in `deliveries/`.

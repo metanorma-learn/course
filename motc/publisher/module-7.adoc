@@ -15,7 +15,7 @@
 
 === Unit 7.1 — The registry: index.json and the file tree
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The aggregate writes a *registry*: a directory of the published document files
 plus an `index.json` that describes every entry — identifier, title, edition,
@@ -32,7 +32,7 @@ index, without knowing the source repositories.
 
 === Unit 7.2 — Display categories
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A registry site groups documents into *display categories* by doctype or
 other metadata (standards, reports, guides). The category configuration maps
@@ -49,7 +49,7 @@ different category sets.
 
 === Unit 7.3 — File routing and output layout
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 File routing decides where each published file lands in the registry tree:
 `by-document` (one directory per document) or `flat`. Choose the layout the site
@@ -65,7 +65,7 @@ Output layout includes `output_dir` and the relative paths the site's links use.
 
 === Unit 7.4 — The schema validation gate
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The registry index is validated against a JSON Schema: `validate_schema`. The
 gate is *critical*: a registry that does not validate does not ship.

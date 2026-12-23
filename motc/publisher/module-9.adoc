@@ -15,7 +15,7 @@
 
 === Unit 9.1 — The 8 exam tasks
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The MNCP exam has 8 tasks on a fixture corpus of three document repositories
 and a registry-site skeleton: routing; identifiers; release; aggregation;
@@ -32,7 +32,7 @@ scores.
 
 === Unit 9.2 — The critical gates
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Two critical gates decide the outcome: the registry must pass schema
 validation with the expected document set, and the CI loop must be green
@@ -48,7 +48,7 @@ A critical gate failing fails the attempt regardless of points.
 
 === Unit 9.3 — Self-score against the rubric
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Score your mock artifacts against the rubric: critical gates first, then the
 points (≥80%). Record the lost points — that is the revision list before

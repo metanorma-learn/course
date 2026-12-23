@@ -15,7 +15,7 @@
 
 === Unit 2.1 — The staff editing workflow
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The staff interface is where a record is created and edited: create, edit,
 filter, export. Every change is recorded with who made it and when — the audit
@@ -28,7 +28,7 @@ trail is part of the register, not an add-on.
 
 === Unit 2.2 — Validation rules
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Validation rules check identifiers and metadata: identifier formats, required
 fields, consistency with relations. A record that fails validation is corrected
@@ -43,7 +43,7 @@ The validation report names the field and the rule.
 
 === Unit 2.3 — Version history, exports and the audit trail
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The register keeps version history for every record and offers exports —
 filtered, full, or machine-readable. The audit trail records each change and

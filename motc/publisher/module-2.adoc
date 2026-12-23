@@ -15,7 +15,7 @@
 
 === Unit 2.1 — Channels and their labels
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A *channel* is a distribution target for a document: a label that says who may
 see this release. Typical channels:
@@ -37,7 +37,7 @@ channels a site needs.
 
 === Unit 2.2 — Routing rules: slug pattern, stage, doctype
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Routing rules rule which document goes to which channel. A rule can match the
 document slug, its stage or its doctype:
@@ -64,7 +64,7 @@ non-public channel.
 
 === Unit 2.3 — Members-only channels and draft visibility
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A governance policy says who can see what:
 

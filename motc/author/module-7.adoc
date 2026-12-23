@@ -16,7 +16,7 @@
 
 === Unit 7.1 — The requirements model: requirements, permissions, recommendations
 
-*Video lesson — 25 min*
+*Lesson — 25 min*
 
 Requirements are the normative statements of a specification. The OGC Modular
 Specification (ModSpec) gives them a machine-readable model:
@@ -55,7 +55,7 @@ should hold (SHOULD); *permission* states what may be done (MAY).
 
 === Unit 7.2 — Syntax: subjects, directives, labels
 
-*Video lesson — 30 min*
+*Lesson — 30 min*
 
 A ModSpec instance carries its components in a `[%metadata]` definition list:
 
@@ -80,7 +80,7 @@ block: `[requirement,model=ogc]`. Conformance models use their own block types:
 
 === Unit 7.3 — Conformance classes and conformance targets
 
-*Video lesson — 20 min*
+*Lesson — 20 min*
 
 A conformance class groups the conformance tests that apply to one requirements
 class. Its `target` is the identifier of that requirements class. A conformance
@@ -113,7 +113,7 @@ back to the requirements it verifies.
 
 === Unit 7.4 — Cross-references and the machine-readable extraction
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A requirement is referenced like any anchored clause: by its identifier.
 

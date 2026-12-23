@@ -15,7 +15,7 @@
 
 === Unit 1.1 — What Metanorma is, and the CIE flavour
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Metanorma is a toolchain and a family of document metamodels for standards
 documents: AsciiDoc source, a document model, validated XML, many outputs.
@@ -32,7 +32,7 @@ EN/FR/DE labels.
 
 === Unit 1.2 — Installing the toolchain and compiling a CIE document
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Install Metanorma with the CIE flavour, then compile a CIE document to HTML and
 PDF:
@@ -51,7 +51,7 @@ palette) and the PDF.
 
 === Unit 1.3 — The CIE sample repository: mn-samples-cie
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 `metanorma/mn-samples-cie` carries five CIE Technical Note transcriptions
 (CIE TN 001:2014, TN 010:2019, TN 014:2023, TN 015:2023, TN 016:2026) with

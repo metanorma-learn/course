@@ -15,7 +15,7 @@
 
 === Unit 5.1 — ONIX 3.0 and ISBN
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 ONIX 3.0 is the book-trade metadata format; the ISBN identifies the book
 trade edition. Both derive from the register record: the ISBN, format, price,
@@ -31,7 +31,7 @@ The ONIX export is generated from the record, not typed.
 
 === Unit 5.2 — Distributor metadata and price feeds
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Distributors receive metadata and current price feeds in their formats. The
 price is a metadata field of the record; the feed is its export.
@@ -45,7 +45,7 @@ A price change is a register change, and the feed follows.
 
 === Unit 5.3 — Collective licensing exports
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Collective licensing bodies need a licence export: which works, which terms,
 which parties. The export is derived from the register's licence metadata.

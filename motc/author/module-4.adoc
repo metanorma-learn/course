@@ -16,7 +16,7 @@
 
 === Unit 4.1 — The build pipeline in document repositories: triggers, artifacts, where PDFs land
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 The repository builds itself. A GitHub Actions workflow in `.github/workflows/`
 runs when the trigger fires — on a push to `main`, on a pull request, or when
@@ -40,7 +40,7 @@ Where to find things:
 
 === Unit 4.2 — Reading validation errors and fixing them (break-fix method)
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 When the build fails, the log points at the source: the file, the line, and the
 error class. The break-fix method:
@@ -63,7 +63,7 @@ or the file — search the sources for it.
 
 === Unit 4.3 — Document collections and site generation (metanorma.yml)
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A repository can hold more than one document. `metanorma.yml` defines the
 *collection*: which document files are built and how the site is generated from

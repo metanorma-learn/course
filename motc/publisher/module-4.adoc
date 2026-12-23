@@ -15,7 +15,7 @@
 
 === Unit 4.1 — Stage-based routing: drafts to standards
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Documents move through stages — from a working draft to a published standard
 to a withdrawn document. Routing follows the stage: a draft goes to a non-public
@@ -32,7 +32,7 @@ the RXL metadata, so the rule routes the document without a hand edit.
 
 === Unit 4.2 — Errata, amendments and corrigenda releases
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A correction is a release of its own: an errata, an amendment or a
 corrigendum releases the corrected document under the same document identifier
@@ -50,7 +50,7 @@ original.
 
 === Unit 4.3 — Withdrawal and obsolescence
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Withdrawal is a lifecycle event, not a deletion. The document stays in the
 registry as a withdrawn entry — an identifier that was once published is not

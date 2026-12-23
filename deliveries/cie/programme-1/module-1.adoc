@@ -15,7 +15,7 @@
 
 === Unit 1.1 — What the CIE Publication Register is
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The CIE Publication Register is the authoritative structured record of every
 CIE publication — one record per Publication ID. It replaces the Excel lead
@@ -32,7 +32,7 @@ trade data and the citation records.
 
 === Unit 1.2 — The publication metadata model
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A register record carries the publication metadata model: Publication ID,
 PubID CIE identifier, DOI, ISBN; titles in their languages; editions and dates;
@@ -49,7 +49,7 @@ contract between the register and every export.
 
 === Unit 1.3 — Identifiers: Publication ID, PubID CIE, DOI, ISBN
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A CIE publication has several identifiers, each for a different purpose: the
 Publication ID (the register's record), the PubID CIE identifier (the CIE

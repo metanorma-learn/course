@@ -15,7 +15,7 @@
 
 === Unit 6.1 — Regeneration: change the model and rebuild
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The model-driven promise: change the model — add a class, change an attribute
 type — rebuild the document, and the document reflects the change. Do this on
@@ -29,7 +29,7 @@ the fixture to see the loop.
 
 === Unit 6.2 — The regeneration delta
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The *regeneration delta* is the difference between the document before and
 after the model change: the generated diagrams, tables, definitions that
@@ -44,7 +44,7 @@ MNCM exam.
 
 === Unit 6.3 — Diff discipline and change management
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Review the delta as a change: what moved, what was added, what vanished.
 A change in the document with no model reason is a defect; a model change with

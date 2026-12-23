@@ -34,4 +34,4 @@ track covers the MNCA blueprint domains.
 |---|---|
 | Self-serve site (`metanorma-learn/learn-site`) | this track: units are pages, knowledge checks are interactive |
 | Instructor-led bootcamp (`instructor-kit/author-bootcamp.adoc`) | two-day agenda over the track |
-| LMS deployment (e.g. IHO e-Learning Centre) | module → LMS topic; unit → video lesson; knowledge check → quiz; labs → assignments |
+| LMS deployment (e.g. IHO e-Learning Centre) | module → LMS topic; unit → lesson (unit videos planned, not yet produced); knowledge check → quiz; labs → assignments |

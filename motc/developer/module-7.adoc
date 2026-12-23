@@ -15,7 +15,7 @@
 
 === Unit 7.1 — The 6 exam tasks
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The MNCD exam has 6 tasks on a brand brief and fixture corpus: decision
 memo (critical); TasteConfig; theme; Fontist manifest; apply and QA
@@ -29,7 +29,7 @@ memo (critical); TasteConfig; theme; Fontist manifest; apply and QA
 
 === Unit 7.2 — The critical gates
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Two critical gates: the rendering QA is green across the corpus, and the
 product-code diff is empty — objective proof the work stayed on the extension
@@ -43,7 +43,7 @@ surface.
 
 === Unit 7.3 — Self-score against the rubric
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Score the artifacts: critical gates first, then the points (≥80%). The lost
 points are the revision list before booking.

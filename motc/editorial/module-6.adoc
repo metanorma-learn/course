@@ -15,7 +15,7 @@
 
 === Unit 6.1 — The validation workflow: build log, warning classes, triage order
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 Every build ends with a validation report. Read it in this order:
 
@@ -37,7 +37,7 @@ commit: build, commit, next.
 
 === Unit 6.2 — Common warning families in PS maintenance and their fixes
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 The warning families an editor meets most often:
 
@@ -62,7 +62,7 @@ section, then the matching Metanorma form.
 
 === Unit 6.3 — When to ask: escalating genuine flavor/tooling defects (issue pattern)
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 Some warnings are not the editor's to fix: a genuine defect in the flavor or the
 tooling. The sign: the source is correct per the manual, the build still

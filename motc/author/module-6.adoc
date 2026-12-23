@@ -18,7 +18,7 @@
 
 === Unit 6.1 — What Metanorma is (and is not)
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Metanorma is a toolchain and a family of document metamodels for standards
 documents. You write the content in Metanorma AsciiDoc; the toolchain validates
@@ -40,7 +40,7 @@ that make that structure machine-checkable.
 
 === Unit 6.2 — Flavors and tastes: the customization map
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A *flavor* is a Metanorma document model for one standards body: its required
 clauses, labels, numbering and output template (IHO, ISO, IEC, …). It is chosen
@@ -58,7 +58,7 @@ how the organisation's documents look without changing the document model.
 
 === Unit 6.3 — The Metanorma CLI: compile, formats, output selection
 
-*Video lesson — 15 min*
+*Lesson — 15 min*
 
 The CLI compiles a document:
 
@@ -81,7 +81,7 @@ to fix.
 
 === Unit 6.4 — Where the toolchain fits: edit, build, review
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The toolchain sits in a loop: you edit the source on a branch, the build
 validates the document and produces the outputs, a reviewer reads the diff and

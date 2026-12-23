@@ -15,7 +15,7 @@
 
 === Unit 6.1 — Versioning the taste
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A taste package is versioned: the version names the state of the brand
 configuration. Consumers pin the version they use; a change is a new version.
@@ -28,7 +28,7 @@ configuration. Consumers pin the version they use; a change is a new version.
 
 === Unit 6.2 — Distribution and consuming-repo instructions
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Publish the package where consumers can reference it, with instructions:
 how a repository declares the taste, which base it needs, how to update.
@@ -40,7 +40,7 @@ how a repository declares the taste, which base it needs, how to update.
 
 === Unit 6.3 — Surviving a base-flavor upgrade
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A base flavor gets a minor upgrade; the taste must still build the corpus.
 Test the upgrade: build the corpus against the new base, fix what breaks in

@@ -13,7 +13,7 @@
 |===
 |Audience | IHO Working Group and Project Team editors maintaining Product Specifications (S-100 family) in Metanorma
 |Format | Self-paced course on the IHO e-Learning Centre, with live online sessions, an editorial clinic and hands-on labs on real Product Specification repositories
-|Length | 7 modules · 21 units (video lessons) · about 9 hours
+|Length | 7 modules · 21 units · about 9 hours
 |Assessment | Per-module knowledge checks + lab PRs (capstone: a merged PR)
 |Records | IHO e-Learning Centre records (D3 training records)
 |===
@@ -51,9 +51,12 @@ On completion the learner can:
 
 The programme combines the course on the IHO e-Learning Centre with live online sessions and an editorial clinic:
 
-* *e-Learning Centre course* — one `ubstopics` topic per module, one VOD video lesson per unit, one Exam-module quiz per module, one lab per module on a real PS repository (seeded-defect model; defects documented per lab in `labs/` when produced in Task 3).
+* *e-Learning Centre course* — one `ubstopics` topic per module, one VOD video per unit, one Exam-module quiz per module, one lab per module on a real PS repository (seeded-defect model; defects documented per lab in `labs/` when produced in Task 3).
 * *Live online sessions* — two sessions per programme (orientation and closing Q&A), recorded and published with the course.
 * *Editorial clinic* — editors apply the workflow to the product specifications they maintain, with Ribose reviewing the resulting pull requests.
+
+The unit texts, knowledge checks and lab handouts exist in the MOTC source
+today; the unit videos are produced and loaded after this outline is confirmed.
 
 == Programme structure
 
@@ -181,7 +184,7 @@ This programme is the IHO rendering of that track (see <<motc-rendering>>).
 [cols="1,3"]
 |===
 |Component |Requirement
-|Video lessons |All units watched (platform watch time)
+|Unit lessons |All units studied (platform watch time, once the unit videos are published)
 |Knowledge checks |Each module quiz passed at 70% or more; retake allowed
 |Labs |All lab PRs reviewed by Ribose; the capstone lab (M7) requires a merged, review-approved PR
 |Live sessions and clinic |Attendance recorded
@@ -191,7 +194,8 @@ Training records are held on the IHO e-Learning Centre (D3).
 
 == Accessibility and localization
 
-* Every video lesson carries captions and a transcript; lab instructions are text-based.
+* Unit videos, when produced, carry captions and a transcript; the lesson
+  texts and the lab instructions are text-based today.
 * The course is delivered in English; an ES exam localization is available on the platform if wanted.
 
 == Co-development points (to resolve with IHO personnel)

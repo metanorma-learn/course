@@ -15,7 +15,7 @@
 
 === Unit 3.1 — EXPRESS: schemas and the data model
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 EXPRESS is the data-modelling language of information standards: entity
 types, attributes, relationships, rules. A schema defines a data model the
@@ -29,7 +29,7 @@ standard's clauses specify.
 
 === Unit 3.2 — Expressir: parsing and querying a schema
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Expressir parses an EXPRESS schema into a queryable model: entities,
 attributes, rules, where-used. Query it for the entities a document's tables
@@ -43,7 +43,7 @@ and definitions need.
 
 === Unit 3.3 — From schema to document: definitions and tables
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 From the queried schema, generate the document content: term definitions
 for entity types, attribute tables, rules. The schema is the source; the

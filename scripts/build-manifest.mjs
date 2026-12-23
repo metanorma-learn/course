@@ -88,7 +88,10 @@ function parseUnits(text) {
     if (m) { cur = { id: m[1], title: m[2].trim(), minutes: null }; units.push(cur); continue; }
     if (/^=== /.test(line) || /^== /.test(line)) { cur = null; continue; }
     if (cur && cur.minutes === null) {
-      const v = /\*Video lesson\s+—\s+(\d+)\s+min\*/.exec(line);
+      // The unit duration line carries a label and a length, e.g. `*Lesson — 10 min*`.
+      // Read the length whatever the label is: units are text lessons today, and the
+      // label changes again when unit videos are produced (issue #56).
+      const v = /^\*[^*\n]+?\s+—\s+(\d+)\s+min\*$/.exec(line.trim());
       if (v) cur.minutes = Number(v[1]);
     }
   }

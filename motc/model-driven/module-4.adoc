@@ -15,7 +15,7 @@
 
 === Unit 4.1 — Glossarist concept sets
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Glossarist manages vocabularies as concepts: a term, its definition, sources,
 and relations. A concept set is a managed vocabulary — not a hand-kept
@@ -28,7 +28,7 @@ terms clause.
 
 === Unit 4.2 — Datasets and vocabularies
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A Glossarist dataset carries the concepts of a vocabulary in a portable
 data form. One vocabulary is ready for several documents and standards.
@@ -40,7 +40,7 @@ data form. One vocabulary is ready for several documents and standards.
 
 === Unit 4.3 — Integrating a concept set into a document
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The document's terms resolve from the managed concept set: the term entry
 renders from the concept, with its definition and source. The document does

@@ -12,7 +12,7 @@
 |===
 |Audience | IHO Member States' hydrographic offices — document producers new to GitHub/Metanorma
 |Format | Self-paced course on the IHO e-Learning Centre, with live online sessions and hands-on labs
-|Length | 5 modules · 20 units (video lessons) · about 8 hours
+|Length | 5 modules · 20 units · about 8 hours
 |Assessment | Per-module knowledge checks + lab submissions
 |Records | IHO e-Learning Centre records (D3 training records)
 |===
@@ -47,9 +47,12 @@ On completion the learner can:
 
 The programme combines the course on the IHO e-Learning Centre with live online sessions:
 
-* *e-Learning Centre course* — one `ubstopics` topic per module, one VOD video lesson per unit (5–10 min), one Exam-module quiz per module, and one lab per module; the platform records watch time and quiz results.
+* *e-Learning Centre course* — one `ubstopics` topic per module, one VOD video per unit (5–10 min), one Exam-module quiz per module, and one lab per module; the platform records watch time and quiz results.
 * *Live online sessions* — two sessions per programme (course orientation and closing Q&A), recorded and published with the course.
 * *Labs* — completed in the training sandbox repositories agreed with the TPOC; live IHO content is not used for training without agreement.
+
+The unit texts, knowledge checks and lab handouts exist in the MOTC source
+today; the unit videos are produced and loaded after this outline is confirmed.
 
 The units are the MOTC author track (motc/author/, modules 1–5) — the official
 learning path for MNCA (certifications/mnca/syllabus.md) — contextualized to
@@ -83,7 +86,7 @@ This programme is the IHO rendering of that track (see <<motc-rendering>>).
 === Module 1 — Git version-control concepts (~75 min) → MNCA M1
 [cols="2,1,1"]
 |===
-|Unit (one video lesson each) |Lab |Knowledge check
+|Unit (one lesson each) |Lab |Knowledge check
 
 |Version control for document work: repositories, commits, history
 |— |KC 1
@@ -160,14 +163,14 @@ This programme is the IHO rendering of that track (see <<motc-rendering>>).
 - Labs graded against the same rubric as MNCA labs; submissions via PRs on
   the training repositories (sandbox repos agreed with the TPOC; live IHO
   content is not used for training without agreement).
-- Completion evidence: all modules watched + quizzes passed + labs
+- Completion evidence: all modules studied + quizzes passed + labs
   submitted (per-agreement "training records" scope).
 
 .Completion criteria
 [cols="1,3"]
 |===
 |Component |Requirement
-|Video lessons |All units watched (platform watch time)
+|Unit lessons |All units studied (platform watch time, once the unit videos are published)
 |Knowledge checks |Each module quiz passed at 70% or more; retake allowed
 |Labs |All lab submissions accepted against the rubric
 |Live sessions |Attendance recorded (orientation and closing Q&A)
@@ -177,7 +180,8 @@ Training records are held on the IHO e-Learning Centre (D3).
 
 == Accessibility and localization
 
-* Every video lesson carries captions and a transcript; lab instructions are text-based.
+* Unit videos, when produced, carry captions and a transcript; the lesson
+  texts and the lab instructions are text-based today.
 * The course is delivered in English; an ES exam localization is available on the platform if wanted.
 
 == Co-development points (to resolve with IHO personnel)

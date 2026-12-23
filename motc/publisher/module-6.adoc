@@ -14,7 +14,7 @@
 
 === Unit 6.1 — Collections and cross-links
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A *collection* groups documents that cite one another: a family, a suite of
 parts, a co-publication. The collection manifest names the members and their
@@ -32,7 +32,7 @@ repositories and releases.
 
 === Unit 6.2 — Aggregate discovery: organisations and topics
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The aggregate finds repositories by *organisation* and *topic* (e.g. the
 `metanorma-release` topic). Discovery is declared in the aggregate manifest:

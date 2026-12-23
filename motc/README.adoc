@@ -20,8 +20,13 @@ definitions; cross-references; tables and figures; build validation warnings;
 the change workflow.
 |===
 
-Each module file carries the unit lesson texts (one video lesson per unit),
-a knowledge check (5 items, per-option explanations) and a lab.
+Each module file carries:
+
+* the unit texts — a text lesson per unit, labelled `*Lesson — N min*` (unit
+  videos, captions and transcripts are planned, not produced: issue #56);
+* a knowledge check — 5 items, each with its answer and an explanation
+  (per-option explanations are an open owner decision: issue #60);
+* a lab.
 
 == Renderings
 

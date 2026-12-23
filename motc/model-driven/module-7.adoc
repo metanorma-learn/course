@@ -15,7 +15,7 @@
 
 === Unit 7.1 — The 6 exam tasks
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The MNCM exam has 6 tasks on a model fixture (EA .qea + EXPRESS schema +
 document skeleton): EA integration; EXPRESS integration; Glossarist
@@ -30,7 +30,7 @@ integration (critical); connecting prose; mutate the model and regenerate
 
 === Unit 7.2 — The critical gates
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 The Glossarist integration must resolve terms from the concept set, and the
 regeneration delta must show the model change propagated. A critical gate
@@ -44,7 +44,7 @@ fails the attempt regardless of points.
 
 === Unit 7.3 — Self-score against the rubric
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Score the mock artifacts against the rubric — critical gates first, then the
 points (≥80%). The lost points are the revision list before booking.
