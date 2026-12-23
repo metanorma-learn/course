@@ -16,6 +16,8 @@ All notable changes to the metanorma-learn/course repository.
   rather than links.
 - `docs/release-checklist.adoc`: how the first release is prepared and cut, per
   the versioning policy.
+- Per-option explanations: the docs, practice-set headers and IHO delivery
+  wording now state the decided scope — one explanation per question (#60).
 
 ## 2026-12-23 — audit coverage and manifest capability IDs
 

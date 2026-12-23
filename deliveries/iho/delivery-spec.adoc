@@ -52,7 +52,7 @@ produced and loaded once the programme outlines are confirmed (course issue
 == Knowledge checks
 
 * Five items per module (one per unit, plus a synthesis item).
-* Multiple choice, one correct option, per-option explanation (review-mode
+* Multiple choice, one correct option, one explanation per question (review-mode
   style), pass mark 70%, retake allowed.
 * Imported as the module's `quiz` (highest grade); feedback strings on the quiz
   object.

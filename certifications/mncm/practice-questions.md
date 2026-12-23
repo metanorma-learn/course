@@ -1,8 +1,8 @@
 # MNCM — Official practice question set v0.1 (20 items)
 
 Free on-ramp (AWS Skill Builder pattern). Domain-scored diagnostics: each item
-maps to a blueprint domain; review mode shows the answer + per-option
-explanation immediately; the timed mock (30 min, domain-scored) runs on the
+maps to a blueprint domain; review mode shows the answer and an explanation
+immediately; the timed mock (35 min, domain-scored) runs on the
 learn-site practice page.
 
 ## D1 — LutaML platform fundamentals

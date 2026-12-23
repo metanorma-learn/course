@@ -82,7 +82,8 @@ live inside `course` until a separate repository is justified.
 * `motc/<track>/module-N.adoc` — module content: the unit texts (one *text
   lesson* per unit — unit videos, captions and transcripts are planned, not
   produced, #56), a knowledge check (5 items, each with its answer and an
-  explanation; per-option explanations await an owner decision, #60) and a lab.
+  explanation — one explanation per question; per-option explanations are
+  not planned, #60) and a lab.
 * Tracks: `author` (MNCA — 11 modules), `editorial` (IHO Programme 2 delivery — 7), `publisher` (MNCP — 9), `model-driven` (MNCM — 7), `developer` (MNCD — 7). The editorial track is delivery-specific and is not mapped to an MNC credential.
 * A *capability map* links the MNC blueprint domains to MOTC units, so
   practice diagnostics can point back to the units to revise. The generated
@@ -136,8 +137,8 @@ The self-serve site is the `learn-site` repository, generated from
   [implemented: five tracks, one page per module]
 * Knowledge check per module; free practice set and timed mock (AWS Skill
   Builder / Tutorials Dojo practice modes). [implemented: 5 items per module
-  graded in the page, a practice set and a mock per credential; per-option
-  explanations are an owner decision pending (#60); domain-scored diagnostics
+  graded in the page, a practice set and a mock per credential, one
+  explanation per question (#60 decided); domain-scored diagnostics
   wait on manifest capability IDs (#55)]
 * Browser labs (GitHub Codespaces) with automated graders via GitHub Actions;
   "start course" copies a template repository (GitHub Skills pattern).

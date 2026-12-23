@@ -157,7 +157,7 @@ This programme is the IHO rendering of that track (see <<motc-rendering>>).
 
 == Assessment and records
 
-- Per-module knowledge check (5 items, per-option explanations; MNCA
+- Per-module knowledge check (5 items, one explanation per question; MNCA
   practice-set style), pass mark 70%, retake allowed — tracked by the
   platform watch-time + quiz results (D3 training records).
 - Labs graded against the same rubric as MNCA labs; submissions via PRs on
