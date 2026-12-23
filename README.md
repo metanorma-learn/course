@@ -21,7 +21,7 @@ doctrine, portfolio, specialty tier, supersession of the 2024 drafts (#1–#6).
 | `credentials/` | Open Badges 3.0 achievement definitions, registry schema |
 | `instructor-kit/` | Instructor-led bootcamp, answer key, RC- trainer programme |
 | `labs/` | Lab model and fixtures |
-| `docs/` | Programme architecture, versioning, governance, records |
+| `docs/` | Programme architecture, versioning, release checklist, governance, records |
 | `scripts/` | `build-manifest.mjs` (build `manifest.json`), `audit.py` (consistency audit) |
 | `manifest.json` | Generated MOTC manifest: tracks → modules → units → knowledge checks → labs |
 | `capability-map.yml` | MNC blueprint domains ↔ MOTC units |

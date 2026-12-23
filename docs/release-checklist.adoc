@@ -1,0 +1,81 @@
+= Release checklist
+
+How a release of this repository is prepared and cut, made concrete for the
+first release. The rules are the versioning and change policy
+(link:versioning.adoc[versioning.adoc]); this checklist is the procedure that
+applies them.
+
+The split is deliberate: *maintainers prepare a releasable `main`; the owner
+cuts the release*. The version number and the tag are the owner's decision —
+chosen and pushed by the owner, never by a maintainer, a workflow or an agent.
+Nothing in this repository asserts a version until the owner does.
+
+== Versioned artifacts
+
+[cols="1,3"]
+|===
+|MOTC tracks |v0.x — the content: modules, units, knowledge checks, labs
+|MNC blueprints |v1.0 — domains, weightings, task lists, scoring
+|MNC exams |v1.0 — the fixed task set and rubric of a session
+|Credentials |issued with a validity period; each references its blueprint version
+|===
+
+A release publishes the MOTC content and the certification artifacts together.
+It does not change a blueprint or exam version — that is a change event under
+the policy, announced with its own sunset — and it issues no credentials.
+
+== 1. Prepare `main` (maintainer)
+
+. Every planned change is merged; the issues the release closes are named in
+  the changelog entry.
+. `CHANGELOG.md` describes what changed, under a date heading while no version
+  is assigned (the header note stays until the first cut).
+. Generated artifacts are current — CI runs exactly this check:
++
+  node scripts/build-manifest.mjs
+  node scripts/build-answer-key.mjs
+  git diff --exit-code manifest.json instructor-kit/knowledge-check-answers.adoc
+. The consistency audit passes:
++
+  python3 scripts/audit.py
+. The credential example verifies:
++
+  python3 scripts/verify-credential.py credentials/examples/mnca-credential.example.json \
+    credentials/examples/mnca-registry-entry.example.json
+. The practice sets still parse where they are consumed: run the learn-site sync
+  against this checkout and confirm it reports no malformed practice items.
++
+  COURSE_DIR=/path/to/course node scripts/sync-content.mjs  # in the learn-site repo
+
+== 2. Cut the release (owner)
+
+. *Choose the version number.* The change class decides the bump
+  (link:versioning.adoc[versioning.adoc]): editorial — no bump; additive —
+  minor; breaking — major. The number itself is the owner's call, including for
+  the first release.
+. *Write it into the changelog:* retitle the released entries with the version
+  and the release date — the changelog entry is the release note.
+. *Commit the changelog heading* as the release commit on `main`.
+. *Create and push the tag* on that commit:
++
+  git tag -a <version> -m "<version>"
+  git push origin <version>
++
+  The tag is the release, so only the owner pushes it.
+
+== 3. After the cut (maintainer)
+
+. Confirm the tag points at the release commit and matches the changelog
+  heading.
+. The learn-site syncs from the tagged commit and shows the version
+  (link:versioning.adoc[where the version is recorded]).
+. Announce the release: what changed, the version, and — when a blueprint
+  version is superseded — the sunset date after which the old version no longer
+  applies.
+. Start the changelog entry for the next cycle.
+
+== Not part of a release
+
+* Issuing, recording or revoking credentials — `credentials/README.adoc`.
+* Bumping a blueprint or exam version — a change event, announced separately.
+* Delivery renderings (`deliveries/`), which follow their client's schedule.

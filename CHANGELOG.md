@@ -3,6 +3,20 @@
 All notable changes to the metanorma-learn/course repository.
 (The version number is not yet assigned; releases are the owner's decision.)
 
+## 2026-12-23 — content quality fixes
+
+- MNCA practice question set v0.2: all nine blueprint domains covered (D9
+  *Build, outputs & validation* added), canonical `capability-map.yml` domain
+  names in the headings, and the answer key rebalanced to 5/5/5/5.
+- Open Badges 3.0 achievements: each `alignment.targetDescription` now
+  describes its own credential (MNCD, MNCM, MNCP, MNCX) instead of repeating the
+  MNCA wording.
+- MOTC author modules 3 and 10, editorial modules 4 and 5: inline AsciiDoc
+  cross-reference examples are escaped, so they render as literal `<<…>>` text
+  rather than links.
+- `docs/release-checklist.adoc`: how the first release is prepared and cut, per
+  the versioning policy.
+
 ## 2026-12-23 — audit coverage and manifest capability IDs
 
 - `scripts/audit.py` validates the manifest against the module sources of every
