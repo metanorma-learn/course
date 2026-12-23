@@ -1,0 +1,92 @@
+= MNCP exam — task set and rubric (v1.0)
+
+Candidate-facing descriptor of the MNCP performance exam: the eight task
+families, their inputs and deliverables, and how they are scored. The concrete
+exam fixture and the exact instructions are given at the session.
+
+== Task set
+
+=== Task 1 — Routing (D2, D4)
+
+*Given:* a fixture corpus of three document repositories (template pattern).
+*Deliver:* `metanorma.release.yml` per repository — slug-pattern, stage and
+doctype rules (drafts to `internal`, stage-60 standards to `public/standards`,
+reports to `public/reports`).
+
+*Critical item.*
+
+* every document's channel assignment matches the routing spec.
+
+=== Task 2 — Identifiers (D3)
+
+*Given:* the corpus and one non-default publisher document.
+*Deliver:* configure tag/slug strategies, including the `version` strategy for
+the non-default publisher document.
+
+*Critical item.*
+
+* tag names conform to the configured slug strategies.
+
+=== Task 3 — Release (D1)
+
+*Deliver:* run `metanorma-release release`; verify the tags and the
+release-embedded channel metadata.
+
+=== Task 4 — Aggregation (D1, D7)
+
+*Deliver:* author `metanorma.aggregate.yml` — organisation+topic discovery,
+channel subscription, display categories (including amendments/corrigenda),
+file routing, `data_dir`.
+
+=== Task 5 — Registry (D7) — critical gate
+
+*Deliver:* run `metanorma-release aggregate`; verify the incremental cache
+skips unchanged repositories; pass `validate_schema` (index against the JSON
+schema).
+
+*Critical item.*
+
+* `documents.json` passes schema validation with the expected document set.
+
+=== Task 6 — Automation (D8) — critical gate
+
+*Deliver:* wire the reusable release CI workflow (path triggers, permissions,
+secrets); persist the aggregate cache; prove push → release → registry → site
+with no manual steps.
+
+*Critical item.*
+
+* CI run green end-to-end; cache persisted between runs.
+
+=== Task 7 — Governance (D2, D4, D5, D6)
+
+*Deliver:* members-only channel exclusion; `include_drafts` policy; process an
+errata/amendment release; adopt an external standard (embed, declared mode)
+into a cross-linked collection.
+
+=== Task 8 — Obsolescence (D4)
+
+*Deliver:* execute a withdrawal flow end-to-end.
+
+== Scoring
+
+[cols="1,3"]
+|===
+|Critical gates |schema validation, channel map, tag naming, CI loop green.
+|Points |At least 80% of the total rubric points.
+|Result |Pass when all critical gates pass and the points threshold is met.
+|===
+
+Sample rubric extract: every document's channel assignment matches the routing
+spec (critical); tag names conform to the configured slug strategies
+(critical); `documents.json` passes schema validation with the expected
+document set (critical); second aggregation run skips unchanged repositories;
+CI run green end-to-end with cache persisted; governance decisions present in
+the config and documented in the run log.
+
+== Notes
+
+* The fixture is a corpus of three document repositories and a registry-site
+  skeleton.
+* See link:handbook.adoc[Candidate handbook] for the exam rules, validity,
+  renewal and appeals.

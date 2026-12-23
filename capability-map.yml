@@ -204,3 +204,6 @@ supporting_units:
     - developer/7.1
     - developer/7.2
     - developer/7.3
+
+# NOTE: the MOTC editorial track (motc/editorial/) is delivery-specific (IHO
+# Programme 2) and is intentionally not mapped to an MNC credential.

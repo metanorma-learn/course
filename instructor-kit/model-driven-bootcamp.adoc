@@ -1,0 +1,38 @@
+= MOTC Model-driven track — instructor-led bootcamp
+
+Instructor-led rendering of the MOTC model-driven track: a hands-on cohort
+bootcamp. The self-serve MOTC track is the pre-work and the reference afterwards.
+
+[cols="1,3"]
+|===
+|Audience | Learners taking the MOTC model-driven track (see the credential handbook in `certifications/`)
+|Format | Instructor-led, cohort up to 20, in the fixture
+|Pre-work | the self-serve MOTC model-driven track
+|Length | about 12 hours
+|===
+
+== Agenda
+
+[cols="1,4,1"]
+|===
+|Block |Module |Duration
+
+|1 |1. The LutaML platform: models, LML DSL, path queries |120 min
+|2 |2. lutaml/ea: native QEA/EAP, XMI legacy, lutaml-uml bridge |120 min
+|3 |3. EXPRESS and Expressir |90 min
+|4 |4. Glossarist: concepts, datasets and integration |90 min
+|5 |5. metanorma-plugin-lutaml: document integration patterns |150 min
+|6 |6. Change management: regeneration and diff discipline |90 min
+|7 |7. Rehearsal: full 6-task mock |90 min
+|===
+
+== Facilitator notes
+
+* Learners type: every block has a hands-on exercise from the module's lab.
+* Knowledge-check answers: link:knowledge-check-answers.adoc[the answer key].
+* Close with the rehearsal module (Rehearsal: full 6-task mock).
+
+== Materials
+
+* The MOTC modules: `motc/model-driven/`.
+* The module labs and knowledge checks.

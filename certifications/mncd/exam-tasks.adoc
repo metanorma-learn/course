@@ -1,0 +1,62 @@
+= MNCD exam — task set and rubric (v1.0)
+
+Candidate-facing descriptor of the MNCD performance exam: the six task
+families, their inputs and deliverables, and how they are scored. The concrete
+exam fixture and the exact instructions are given at the session.
+
+== Task set
+
+=== Task 1 — Decision memo (D1) — critical
+
+*Given:* a brand brief.
+*Deliver:* the decision memo — choose the tier (taste vs theme-only vs escalate
+to flavor) and justify it against the taste limitations (no structure or
+validation changes).
+
+*Critical item.*
+
+* the tier decision is stated and justified against the taste limitations.
+
+=== Task 2 — Taste (D2)
+
+*Deliver:* implement `TasteConfig` on the correct base (or a documented
+`base-taste` chain): attribute overrides, i18n dictionaries, copyright/notice
+assets.
+
+=== Task 3 — Theme (D3)
+
+*Deliver:* implement the brand in the HTML theme/CSS layer.
+
+=== Task 4 — Fonts (D5)
+
+*Deliver:* Fontist manifest for the brand fonts; licensing accounted; embedding
+verified in the outputs.
+
+=== Task 5 — Apply and QA (D2–D5) — critical gate
+
+*Deliver:* the corpus builds with the package; the rendering QA checklist is
+green (covers, headers/footers, bilingual labels, stage/doctype styling).
+
+*Critical item.*
+
+* rendering QA green across the corpus.
+
+=== Task 6 — Package and version (D6)
+
+*Deliver:* a versioned taste and consuming-repo instructions; survive a
+base-flavor minor-upgrade test.
+
+== Scoring
+
+[cols="1,3"]
+|===
+|Critical gates |Rendering QA green across the corpus; the product-code diff is empty (objective proof the work stayed on the extension surface).
+|Points |At least 80% of the total rubric points.
+|Result |Pass when all critical gates pass and the points threshold is met.
+|===
+
+== Notes
+
+* The fixture is a brand brief and a base-flavor fixture corpus.
+* See link:handbook.adoc[Candidate handbook] for the exam rules, validity,
+  renewal and appeals.

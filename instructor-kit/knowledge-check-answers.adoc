@@ -1,7 +1,8 @@
 = MOTC — knowledge check answer key
 
 Answer key for the module knowledge checks (for the instructor only).
-Generated from `manifest.json` (re-run `node scripts/build-manifest.mjs`).
+Generated from `manifest.json` (re-run `node scripts/build-manifest.mjs` and
+`node scripts/build-answer-key.mjs`).
 
 == Author track
 
@@ -85,6 +86,14 @@ Generated from `manifest.json` (re-run `node scripts/build-manifest.mjs`).
 4. *B* — It records what was lossy, what was decided, and what needs follow-up.
 5. *B* — Build clean and verify the content against the source.
 
+=== Module 11 — Exam rehearsal
+
+1. *B* — The MNCA exam is 7 performance tasks in one 4-hour session.
+2. *A* — All critical items must pass, and the rubric points must reach 80%.
+3. *C* — One session, 4 hours.
+4. *A* — The exam is performance-based and graded on the artifacts.
+5. *B* — Two years; renewal uses the current blueprint.
+
 == Editorial track
 
 === Module 1 — The deliverable development manual as the editing contract
@@ -142,4 +151,194 @@ Generated from `manifest.json` (re-run `node scripts/build-manifest.mjs`).
 3. *B* — Build first; the review is about the change, not about build errors.
 4. *B* — A merged change flows to the next edition; identities stay permanent.
 5. *A* — Review approved, build green, threads resolved.
+
+== Publisher track
+
+=== Module 1 — Publication architecture: the release lifecycle, platforms, CLI
+
+1. *B* — Compile the document, package the outputs, release, then aggregate the releases into the registry.
+2. *B* — `release` publishes the packaged document to the platform.
+3. *B* — The release manifest holds the repository-level routing rules.
+4. *B* — Aggregation writes the registry file tree and `index.json`.
+5. *A* — The aggregate manifest is the site's discovery and display configuration.
+
+=== Module 2 — Channels and distribution governance
+
+1. *A* — Channel = distribution target label.
+2. *A* — Routing rules match slug pattern, stage or doctype.
+3. *B* — Drafts belong to a non-public channel.
+4. *A* — It keeps draft releases out of the aggregation.
+5. *A* — The site subscribes only to the channels it may show.
+
+=== Module 3 — Identifiers and slug strategies
+
+1. *B* — The identifier comes from the metadata (RXL) compiled from the document header.
+2. *A* — The slug strategy derives the tag and release names from the identifier.
+3. *B* — The version strategy adds the version component for versioned publisher documents.
+4. *A* — The conformance of the tag name to the slug strategy is the observable proof.
+5. *B* — The release configuration of the repository holds the routing and slug rules.
+
+=== Module 4 — Lifecycle: stages, routing, errata and withdrawal
+
+1. *B* — A routing rule matches the stage carried in the RXL metadata.
+2. *B* — An amendment is its own release, related to the original it corrects.
+3. *B* — Withdrawal is recorded — a published identifier is not silently reused.
+4. *A* — The release carries the relation the aggregate reads.
+5. *B* — The withdrawn document stays visible in the withdrawn category.
+
+=== Module 5 — Adoption and co-publication
+
+1. *B* — The mode declares how the adopted standard is included.
+2. *A* — The external identifier stays; the adopted edition records provenance.
+3. *A* — Co-publication records both parties' identifiers and the shared channel.
+4. *A* — The release metadata carries the co-publication relation.
+5. *A* — Adoption is a collection entry with its declared mode.
+
+=== Module 6 — Collections and cross-linking
+
+1. *A* — A collection groups related documents and their cross-links.
+2. *A* — Discovery scans organisations filtered by a topic.
+3. *A* — A repo list overrides the discovery configuration.
+4. *A* — Discovery picks the new repository up automatically.
+5. *A* — The manifest names member documents and the ordering.
+
+=== Module 7 — Registry sites and display categories
+
+1. *A* — The registry is the aggregate output.
+2. *A* — Display categories group documents for the site's sections.
+3. *A* — File routing modes include by-document, flat, by-format.
+4. *A* — validate_schema validates the registry index against the schema.
+5. *A* — Schema validation is a critical gate.
+
+=== Module 8 — CI automation and caching
+
+1. *A* — Triggers, permissions and secrets.
+2. *A* — The aggregate cache skips unchanged repositories.
+3. *A* — The log reports the skipped repositories.
+4. *A* — Path triggers tie the workflow to the document's change.
+5. *A* — The loop push → release → aggregate → site is the proof.
+
+=== Module 9 — Rehearsal: full 8-task mock
+
+1. *A* — The MNCP exam has 8 tasks.
+2. *A* — Schema-valid registry with the expected document set is critical.
+3. *A* — The CI loop must be green end to end with cache persisted.
+4. *A* — All critical gates plus at least 80% of points.
+5. *A* — The lost points name what to revise before the exam.
+
+== Model-driven track
+
+=== Module 1 — The LutaML platform: models, LML DSL, path queries
+
+1. *A* — Generated from the model; regeneration is the proof.
+2. *A* — lutaml-model provides typed model classes and mappings.
+3. *A* — LML is the modelling DSL of the LutaML platform.
+4. *A* — lutaml-path queries model nodes.
+5. *A* — The regeneration delta on model change is the proof.
+
+=== Module 2 — lutaml/ea: native QEA/EAP, XMI legacy, lutaml-uml bridge
+
+1. *A* — EA stores its model natively in .qea/.eap.
+2. *A* — lutaml/ea reads the native EA model.
+3. *A* — XMI is supported as legacy interop.
+4. *A* — lutaml-uml bridges UML models.
+5. *A* — The model supplies the generated diagrams, tables and definitions.
+
+=== Module 3 — EXPRESS and Expressir
+
+1. *A* — EXPRESS is the data-modelling language of information standards.
+2. *A* — Expressir parses and queries EXPRESS schemas.
+3. *A* — Term definitions, attribute tables, rules are generated from the schema.
+4. *A* — The schema is the source; the document is generated.
+5. *A* — The document's generated tables regenerate from the schema.
+
+=== Module 4 — Glossarist: concepts, datasets and integration
+
+1. *A* — A concept set is a managed vocabulary.
+2. *A* — The dataset is the portable form of the vocabulary.
+3. *A* — The terms resolve from the managed concept set.
+4. *A* — Definition and source come from the concept.
+5. *A* — A managed vocabulary serves several documents consistently.
+
+=== Module 5 — metanorma-plugin-lutaml: document integration patterns
+
+1. *A* — The plugin integrates model-driven content into a document.
+2. *A* — A diagram block renders the queried entities.
+3. *A* — The entity attributes become the table columns.
+4. *A* — Generated content regenerates from the model.
+5. *A* — Prose is authored; generated parts are declared as blocks.
+
+=== Module 6 — Change management: regeneration and diff discipline
+
+1. *A* — Change the model, rebuild, the document follows.
+2. *A* — The delta is the document difference caused by the model change.
+3. *A* — It proves the document really regenerates from the model.
+4. *A* — An unexplained document change is a defect.
+5. *A* — The document failed to regenerate — a missed regeneration.
+
+=== Module 7 — Rehearsal: full 6-task mock
+
+1. *A* — The MNCM exam has 6 tasks.
+2. *A* — The regeneration delta is the critical gate.
+3. *A* — Glossarist integration is a critical gate.
+4. *A* — All critical gates plus 80% of points.
+5. *A* — The fixture is an EA .qea + EXPRESS + document skeleton.
+
+== Developer track
+
+=== Module 1 — The customization tier map: what a taste can and cannot change
+
+1. *A* — A taste is a configuration overlay on a base flavor.
+2. *A* — A taste changes configuration, not structure or validation.
+3. *A* — MNCD covers the extension surface without product code.
+4. *A* — New structure escapes the taste surface: escalate to upstream or engagement.
+5. *A* — The decision memo is the first task and a critical gate.
+
+=== Module 2 — metanorma-taste deep dive: config, inheritance, packaging
+
+1. *A* — TasteConfig declares the taste's overrides and defaults.
+2. *A* — base-taste chains a taste on another taste.
+3. *A* — The nearest declaration wins.
+4. *A* — Consumers reference the taste package.
+5. *A* — Rendering QA runs on the whole corpus.
+
+=== Module 3 — HTML theming: CSS and the theme layer
+
+1. *A* — The theme is the presentation layer of the HTML output.
+2. *A* — The theme changes presentation only.
+3. *A* — Rendering QA covers cover, headers/footers, labels and stage styling.
+4. *A* — Theme via configuration and templates.
+5. *A* — A failed item is a defect until it is fixed or justified.
+
+=== Module 4 — Presentation assets and i18n dictionaries
+
+1. *A* — Covers, notices, logos and the copyright block are presentation assets.
+2. *A* — It maps label keys to the organization's localized wording.
+3. *A* — Add keys to the i18n dictionary — data, not code.
+4. *A* — Assets belong to the taste package.
+5. *A* — Localized labels follow the dictionary.
+
+=== Module 5 — Fontist: manifests, licensing and embedding
+
+1. *A* — Fontist declares fonts and styles, and the build provisions them.
+2. *A* — The font license and embedding permission must be recorded.
+3. *A* — Verify embedding in the PDF document properties.
+4. *A* — A non-embedded font is a failed delivery.
+5. *A* — The manifest makes font provisioning reproducible.
+
+=== Module 6 — Versioning, distribution and upgrade QA
+
+1. *A* — The version names the brand configuration state.
+2. *A* — Consumers need instructions: base, declaration, update path.
+3. *A* — Test the corpus with the base-flavor minor upgrade.
+4. *A* — Fix in the taste; the base flavor is not ours.
+5. *A* — Surviving the upgrade is the delivery criterion.
+
+=== Module 7 — Rehearsal: full 6-task mock
+
+1. *A* — The MNCD exam has 6 tasks.
+2. *A* — Rendering QA green across the corpus is critical.
+3. *A* — An empty product-code diff proves the work stayed on the extension surface.
+4. *A* — All critical gates plus 80% of points.
+5. *A* — The fixture is a brand brief and a fixture corpus.
 

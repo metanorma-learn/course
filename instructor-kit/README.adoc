@@ -5,6 +5,10 @@ Materials for instructor-led delivery of the MOTC author track.
 [cols="1,3"]
 |===
 |`author-bootcamp.adoc` |Two-day instructor-led bootcamp agenda and facilitator notes
+|`publisher-bootcamp.adoc` |Publisher track (MNCP) instructor-led bootcamp
+|`model-driven-bootcamp.adoc` |Model-driven track (MNCM) instructor-led bootcamp
+|`developer-bootcamp.adoc` |Developer track (MNCD) instructor-led bootcamp
+|`editorial-bootcamp.adoc` |Editorial track (IHO) instructor-led bootcamp
 |`knowledge-check-answers.adoc` |Answer key for the module knowledge checks (generated from the manifest)
 |`rc-trainer.adoc` |RC- trainer certification programme
 |===

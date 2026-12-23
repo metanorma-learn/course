@@ -1,0 +1,43 @@
+= Frequently asked questions
+
+== The course and the certification
+
+*Is the course required to take the certification exam?*
+No. The exam-only path exists: an experienced practitioner may take the exam
+directly. The course is preparation, not a prerequisite.
+
+*What is the difference between a completion certificate and a credential?*
+A completion certificate (learn-site, per track) records that you marked every
+module complete; it is a learner aid. A Metanorma Certified (MNC) credential is
+awarded only by a performance exam graded on artifacts and is issued as an
+Open Badges 3.0 verifiable credential by Ribose.
+
+*Where should I start the MOTC author track?*
+Module 6 — Orientation and toolchain is marked "Start here" (it gives the
+Metanorma concepts and the CLI); modules 1–5 follow.
+
+*Who issues the credential?*
+Ribose, steward of Metanorma. The issuer is named on every credential.
+
+*How do I verify a credential?*
+By its public credential URL (Open Badges 3.0) and its entry in the public
+credential registry.
+
+*Can I retake the exam?*
+Yes — after the published waiting period; the highest passing result is kept.
+
+*How long is a credential valid?*
+Two years; renewal is by re-examination or approved maintenance activity, using
+the current blueprint.
+
+== The programme
+
+*How do I propose a change to the course?*
+Open a pull request against the course repository; changes to modules follow
+the versioning and change policy.
+
+*Where is the improvement backlog?*
+`docs/improvements.md`, and the GitHub issues of the two repositories.
+
+*Is learn-site public?*
+Not yet: both repositories are private until the owner decides visibility.
