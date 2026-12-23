@@ -16,7 +16,7 @@
 
 === Unit 10.1 — DOCX ingestion
 
-*Video lesson — 25 min*
+*Lesson — 25 min*
 
 Legacy standards arrive as Word documents. CoraDoc — now Ceradoc — reads a
 DOCX through its `uniword` DOCX reader and converts it into Metanorma AsciiDoc
@@ -38,7 +38,7 @@ source; the editor's work starts where it ends.
 
 === Unit 10.2 — The repair workflow: structure, styles to blocks, references
 
-*Video lesson — 30 min*
+*Lesson — 30 min*
 
 Read the converted source and repair it, in this order:
 
@@ -61,7 +61,7 @@ Fix the source, not the rendered output.
 
 === Unit 10.3 — The conversion-decision report
 
-*Video lesson — 20 min*
+*Lesson — 20 min*
 
 The conversion is a set of decisions. The *conversion-decision report* records
 them:
@@ -80,7 +80,7 @@ The report is what lets a reviewer trust the converted document.
 
 === Unit 10.4 — Verification: build and comparison
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 Verification is two checks:
 

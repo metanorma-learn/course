@@ -15,7 +15,7 @@
 
 === Unit 5.1 — Table anatomy: headers, spanning, footnotes, styles that publications use
 
-*Video lesson — 10 min*
+*Lesson — 10 min*
 
 A table is an AsciiDoc delimited block, declared with its columns and its
 anchor:
@@ -47,7 +47,7 @@ The parts:
 
 === Unit 5.2 — Figures: images, captions, numbering, placement
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 A figure is an image block with an anchor and a caption:
 
@@ -72,7 +72,7 @@ discusses it, rather than relying on the page layout.
 
 === Unit 5.3 — Data-driven tables (yaml2text) for repeating PS content
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 When a table repeats the same structure for many rows — the common case in
 product specifications — the rows come from data, not from copy-paste.

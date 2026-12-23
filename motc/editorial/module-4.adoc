@@ -15,7 +15,7 @@
 
 === Unit 4.1 — Anchors and xrefs: clause, table, figure, and external references
 
-*Video lesson — 8 min*
+*Lesson — 8 min*
 
 A cross-reference is `\<<anchor>>`. The anchor names the target: a clause
 (`sec-depth`), a table (`tbl-4`), a figure (`fig-1`) or a bibliography entry.
@@ -35,7 +35,7 @@ and the anchor follows the identity.
 
 === Unit 4.2 — External citations: referencing S-100 family parts and other standards
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 External documents are cited from the document's bibliography: each reference is
 an entry with an identifier, and the text cites the entry.
@@ -55,7 +55,7 @@ than a vague reference: `\<<s102,clause 4.2>>`.
 
 === Unit 4.3 — The build as the xref validator: resolving "unresolved reference" errors
 
-*Video lesson — 7 min*
+*Lesson — 7 min*
 
 The build is a cross-reference validator: an anchor that exists nowhere is a
 document error, and the build reports it.
